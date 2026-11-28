@@ -1,7 +1,10 @@
+import json
+import re
 import unittest
 from pathlib import Path
 
 CATALOGUE = Path(__file__).resolve().parents[1] / "catalogue.html"
+ROOT = Path(__file__).resolve().parents[1]
 
 
 class CatalogueHistoryShelfTests(unittest.TestCase):
@@ -37,6 +40,17 @@ class CatalogueHistoryShelfTests(unittest.TestCase):
         self.assertIn('overflow-x:auto', source)
         self.assertIn('scroll-snap-type:x mandatory', source)
         self.assertIn('.pm-history-card{display:flex;flex:0 0 220px;', source)
+
+    def test_real_snapshot_products_have_existing_detail_pages(self):
+        feed = json.loads((ROOT / "data" / "home-deals.json").read_text(encoding="utf-8"))
+        products = feed.get("top")
+        self.assertIsInstance(products, list)
+        self.assertTrue(products)
+        for product in products:
+            slug = product.get("id", "")
+            self.assertRegex(slug, r"^[a-z0-9-]+$")
+            self.assertTrue((ROOT / "prix" / f"{slug}.html").exists(), slug)
+            self.assertGreater(int(product.get("offer_count", 0)), 1)
 
     def test_all_history_link_is_visible(self):
         source = CATALOGUE.read_text(encoding="utf-8")
