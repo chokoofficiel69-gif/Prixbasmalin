@@ -739,6 +739,72 @@ main{max-width:1180px!important;margin:0 auto!important;padding:18px 14px 100px!
   <div class="grid" id="verifiedProducts"></div>
 </section>
 <p id="pmVerifiedComparisonEmpty" class="pm-verified-comparison-empty" role="status" aria-live="polite" hidden>Aucune offre marchande en direct avec prix TTC et date récemment confirmés n’est disponible pour le moment. Les comparaisons historiques multi-marchands restent consultables dans les fiches ci-dessous et sur <a href="/prix/">la page des relevés historiques</a> : ces prix sont datés et doivent être confirmés chez le marchand. Les offres en direct ne sont signalées comme vérifiées que si l’identité, la devise, la date et la TVA sont confirmées.</p>
+<section id="pmHistoryComparisonShelf" class="pm-history-shelf" aria-labelledby="pmHistoryComparisonTitle" hidden>
+  <div class="pm-history-shelf-head">
+    <div><h2 id="pmHistoryComparisonTitle">Comparaisons historiques multi-marchands</h2>
+      <p>Les prix observés restent consultables même s’ils ne datent pas d’aujourd’hui. Vérifiez le prix final chez le vendeur.</p>
+    </div>
+  </div>
+  <div id="pmHistoryComparisonProducts" class="pm-history-rail" aria-label="Produits avec relevés historiques chez plusieurs marchands"></div>
+  <a class="pm-history-all" href="/prix/">Voir tous les relevés historiques ↗</a>
+</section>
+<style id="pm-history-comparison-shelf-style">
+#pmHistoryComparisonShelf{margin:16px 0 22px;padding:14px;background:#fff;border:1px solid #e7e7e7;border-radius:16px}
+#pmHistoryComparisonShelf[hidden]{display:none!important}
+.pm-history-shelf-head{margin-bottom:10px}
+.pm-history-shelf-head h2{margin:0;color:#172235;font-size:clamp(18px,3vw,23px)}
+.pm-history-shelf-head p{margin:4px 0 0;color:#68758a;font-size:13px;line-height:1.5}
+.pm-history-rail{display:flex;flex-flow:row nowrap;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:3px 2px 8px;-webkit-overflow-scrolling:touch}
+.pm-history-card{display:flex;flex:0 0 220px;flex-direction:column;gap:7px;min-width:0;scroll-snap-align:start;border:1px solid #e4e8ee;border-radius:13px;padding:12px;background:#f9fafb;color:#172235;text-decoration:none}
+.pm-history-card:focus-visible{outline:3px solid #f97316;outline-offset:2px}
+.pm-history-card .tag{align-self:flex-start;background:#eef2f7;color:#526078;border-radius:6px;padding:4px 7px;font-size:10px;font-weight:800}
+.pm-history-card h3{margin:0;font-size:14px;line-height:1.35;min-height:38px}
+.pm-history-card .price{font-size:20px;line-height:1.2;color:#e64b00;font-weight:850}
+.pm-history-card .meta{font-size:12px;color:#68758a;line-height:1.45}
+.pm-history-card .cta{margin-top:auto;font-size:12px;font-weight:800;color:#b9470b}
+.pm-history-all{display:inline-block;margin-top:10px;color:#b9470b;font-size:13px;font-weight:800;text-decoration:underline}
+@media(prefers-reduced-motion:reduce){.pm-history-rail{scroll-behavior:auto}}
+</style>
+<script id="pm-history-comparison-shelf-script">
+(function(){
+  const shelf=document.getElementById("pmHistoryComparisonShelf");
+  const rail=document.getElementById("pmHistoryComparisonProducts");
+  if(!shelf||!rail)return;
+  const money=value=>new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(value);
+  const dateLabel=value=>{
+    const date=new Date(String(value||"")+"T00:00:00Z");
+    return Number.isFinite(date.getTime())?date.toLocaleDateString("fr-FR",{timeZone:"UTC"}):"";
+  };
+  fetch("/data/home-deals.json",{cache:"no-cache"}).then(response=>{
+    if(!response.ok)throw new Error("historical data unavailable");
+    return response.json();
+  }).then(feed=>{
+    if(!Array.isArray(feed?.top))return;
+    const products=feed.top.filter(product=>{
+      const price=Number(product?.min_price_eur),count=Number(product?.offer_count);
+      return product&&/^[a-z0-9-]+$/.test(String(product.id||""))&&
+        String(product.name||"").trim()&&product.price_kind==="historical"&&
+        Number.isFinite(price)&&price>0&&Number.isFinite(count)&&count>1&&
+        /^\d{4}-\d{2}-\d{2}$/.test(String(product.last_date||""))&&
+        Number.isFinite(Date.parse(product.last_date+"T00:00:00Z"));
+    });
+    if(!products.length)return;
+    products.forEach(product=>{
+      const card=document.createElement("a");
+      card.className="pm-history-card";
+      card.href="/prix/"+product.id+".html";
+      const tag=document.createElement("span");tag.className="tag";tag.textContent="Relevés historiques";
+      const name=document.createElement("h3");name.textContent=product.name;
+      const price=document.createElement("span");price.className="price";price.textContent=money(Number(product.min_price_eur));
+      const count=document.createElement("span");count.className="meta";count.textContent=Number(product.offer_count)+" marchands suivis";
+      const date=document.createElement("span");date.className="meta";date.textContent="Dernier relevé : "+dateLabel(product.last_date);
+      const note=document.createElement("span");note.className="cta";note.textContent="Consulter les relevés ↗";
+      card.append(tag,name,price,count,date,note);rail.append(card);
+    });
+    shelf.hidden=false;
+  }).catch(()=>{});
+})();
+</script>
 <style id="pm-verified-comparison-empty-style">
 #pmVerifiedComparisonEmpty{margin:12px 0 18px;padding:12px 14px;border:1px solid rgba(249,115,22,.32);border-left:3px solid #f97316;border-radius:10px;background:#fff8f1;color:#5b3b24;font-size:13px;line-height:1.5}
 #pmVerifiedComparisonEmpty[hidden]{display:none!important}
