@@ -1,0 +1,31 @@
+name: Tests du carrousel de comparaisons historiques
+
+on:
+  pull_request:
+    paths:
+      - "catalogue.html"
+      - "tests/test_catalogue_history_shelf.py"
+      - ".github/workflows/test-catalogue-history-shelf.yml"
+      - "data/home-deals.json"
+  push:
+    branches: [main]
+    paths:
+      - "catalogue.html"
+      - "tests/test_catalogue_history_shelf.py"
+      - ".github/workflows/test-catalogue-history-shelf.yml"
+      - "data/home-deals.json"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tester le carrousel historique du catalogue
+        run: python3 -m unittest discover -s tests -p 'test_catalogue_history_shelf.py' -v
