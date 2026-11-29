@@ -11,7 +11,6 @@ on:
       - "data/home-deals.json"
       - ".github/workflows/rotate-home-deals.yml"
       - ".github/scripts/test_rotation_public_verification.py"
-      - ".github/scripts/test_rotation_public_verification.py"
       - ".github/workflows/test-home-deals-rotation.yml"
   pull_request:
     paths:
@@ -21,6 +20,7 @@ on:
       - "tests/test_awin_gift_images.py"
       - "data/home-deals.json"
       - ".github/workflows/rotate-home-deals.yml"
+      - ".github/scripts/test_rotation_public_verification.py"
       - ".github/workflows/test-home-deals-rotation.yml"
 
 permissions:
