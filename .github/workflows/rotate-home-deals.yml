@@ -130,29 +130,41 @@ jobs:
             if curl --fail --silent --show-error --location --connect-timeout 3 --max-time 10 \
               -H "Cache-Control: no-cache" -H "Pragma: no-cache" \
               "https://prixbasmalin.fr/data/home-deals.json?v=${EXPECTED_ROTATED_AT}" --output /tmp/home-deals-public.json; then
-              node --input-type=module <<'NODE'
+              if node --input-type=module <<'NODE'; then
           import fs from "node:fs";
           const data = JSON.parse(fs.readFileSync("/tmp/home-deals-public.json", "utf8"));
           const rotation = data.rotation || {};
-          if (data.awin_fetched_at !== process.env.EXPECTED_AWIN_FETCHED_AT ||
+          const mismatch = data.awin_fetched_at !== process.env.EXPECTED_AWIN_FETCHED_AT ||
               rotation.last_rotated_at !== process.env.EXPECTED_ROTATED_AT ||
               rotation.status !== process.env.EXPECTED_ROTATION_STATUS ||
-              !Array.isArray(data.gifts) || data.gifts.length !== 48) {
-            throw new Error("La vitrine publique ne correspond pas au snapshot validé.");
+              !Array.isArray(data.gifts) || data.gifts.length !== 48;
+          if (mismatch) {
+            console.log("Snapshot public pas encore propagé :", {
+              awin_fetched_at: data.awin_fetched_at,
+              last_rotated_at: rotation.last_rotated_at,
+              status: rotation.status,
+              gifts: Array.isArray(data.gifts) ? data.gifts.length : null
+            });
+            process.exit(1);
           }
           const verified = data.gifts.filter(g => g.image_verified === true);
           const unique = new Set(verified.map(g => g.image)).size;
           if (rotation.status === "rotated" && (verified.length !== 48 || unique !== 48)) {
-            throw new Error("La nouvelle rotation publique ne contient pas 48 images uniques vérifiées.");
+            console.log("Rotation publique incomplète :", verified.length, "images vérifiées,", unique, "images uniques.");
+            process.exit(1);
           }
           if (data.gifts.some(g => g.image_verified === true &&
               (!/^https:\/\//i.test(String(g.image || "")) || !g.image_verified_at ||
                g.image_provenance !== "Flux marchand Awin autorisé"))) {
-            throw new Error("Une image publique n'a pas sa provenance vérifiée.");
+            console.log("Une image publique n'a pas sa provenance vérifiée.");
+            process.exit(1);
           }
           console.log("Vitrine publique vérifiée :", rotation.status, unique, "images vérifiées.");
           NODE
-              exit 0
+                exit 0
+              else
+                echo "::notice::Snapshot public pas encore conforme (tentative $attempt/60) ; nouvelle vérification."
+              fi
             fi
             sleep 5
           done
