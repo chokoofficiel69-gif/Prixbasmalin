@@ -572,6 +572,20 @@ async function loadStandardAwinFeeds(rawOffers) {
     return accessible && french && (!format || format === "awin");
   });
   log(joined.length+" flux standard(s) français accessibles dans la liste Awin.");
+  // Diagnostic : flux de programmes acceptés écartés uniquement pour leur langue/région.
+  // Permet de voir quels partenaires (ex. OutIn, EINSTAR) ont un catalogue non français.
+  const skippedLanguage = feedRows.filter(row => {
+    const membership = norm(row.membership_status || row.membership);
+    const accessible = /joined|soft member|soft_member|auto.?join|^active$/.test(membership);
+    const language = norm(row.language || row.feed_language);
+    const region = norm(row.primary_region || row.region);
+    return accessible && !(/^(fr|french|fr_fr)$/.test(language) || region === "fr");
+  });
+  for (const row of skippedLanguage.slice(0, 40)) {
+    log("Flux accepté mais non français (non importé) : " + (row.advertiser_name || row.advertiser || "?") +
+      " · langue " + (row.language || row.feed_language || "?") + " · région " + (row.primary_region || row.region || "?") +
+      " · " + (row.no_of_products || row.products || "?") + " produits");
+  }
   let cursor = 0;
   let imported = 0;
   async function standardWorker() {
