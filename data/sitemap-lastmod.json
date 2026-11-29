@@ -3,10 +3,6 @@
   "hash": "45b43a35f707a573",
   "lastmod": "2026-11-23"
  },
- "assistant.html": {
-  "hash": "85dcd289c9890cbd",
-  "lastmod": "2026-11-23"
- },
  "black-friday.html": {
   "hash": "263386fa62c6b615",
   "lastmod": "2026-11-27"
@@ -19,16 +15,8 @@
   "hash": "8ed367f5cefbc3c3",
   "lastmod": "2026-11-28"
  },
- "comparateur-historique.html": {
-  "hash": "d5f4e3b3bd335bb0",
-  "lastmod": "2026-11-23"
- },
  "confidentialite.html": {
   "hash": "64b69e2b7e071264",
-  "lastmod": "2026-11-23"
- },
- "credits-photos.html": {
-  "hash": "6df7385125f66b26",
   "lastmod": "2026-11-23"
  },
  "cyber-monday.html": {
@@ -40,36 +28,40 @@
   "lastmod": "2026-11-23"
  },
  "guide-air-fryer-pas-cher.html": {
-  "hash": "1f3060517c29819e",
-  "lastmod": "2026-11-23"
+  "hash": "59529b33a4fdbc4e",
+  "lastmod": "2026-11-29"
  },
  "guide-black-friday-2026.html": {
-  "hash": "b1cc00704eea5d64",
-  "lastmod": "2026-11-23"
+  "hash": "22cbb97e775dad8d",
+  "lastmod": "2026-11-29"
  },
  "guide-cadeaux.html": {
   "hash": "cd858f88b7756643",
   "lastmod": "2026-11-23"
  },
  "guide-choisir-aspirateur-robot.html": {
-  "hash": "4059a8820d0c6b24",
-  "lastmod": "2026-11-23"
+  "hash": "5477dd2fc94b61fb",
+  "lastmod": "2026-11-29"
  },
  "guide-choisir-smartphone.html": {
   "hash": "0e8c1c6c0bfa9d1a",
   "lastmod": "2026-11-23"
  },
  "guide-ecouteurs-sans-fil-petit-prix.html": {
-  "hash": "09f7f9d68d25b3b9",
-  "lastmod": "2026-11-23"
+  "hash": "43141b1b89552842",
+  "lastmod": "2026-11-29"
  },
  "guide-payer-moins-cher-en-ligne.html": {
-  "hash": "f7236a3d08336447",
-  "lastmod": "2026-11-23"
+  "hash": "870cfcd4c54b2181",
+  "lastmod": "2026-11-29"
+ },
+ "guide-quelle-ps5-choisir.html": {
+  "hash": "2e39586740c444ff",
+  "lastmod": "2026-11-29"
  },
  "guides.html": {
-  "hash": "fe71d1aab01aef09",
-  "lastmod": "2026-11-23"
+  "hash": "3d88c6e3fac2b959",
+  "lastmod": "2026-11-29"
  },
  "high-tech.html": {
   "hash": "d2b2128e5eeb5409",
@@ -110,10 +102,6 @@
  "partenaires.html": {
   "hash": "a49c639e388e8045",
   "lastmod": "2026-11-23"
- },
- "prix/accessoire-ps5-jeu.html": {
-  "hash": "08e2a012ff77b6ac",
-  "lastmod": "2026-11-26"
  },
  "prix/accessoires-ps5.html": {
   "hash": "faa5b0d98718fbd7",
@@ -179,28 +167,12 @@
   "hash": "25c3c500d601d444",
   "lastmod": "2026-11-26"
  },
- "prix/casque-vr.html": {
-  "hash": "77c971c3b7c4482b",
-  "lastmod": "2026-11-26"
- },
- "prix/casque.html": {
-  "hash": "ee5d7fbf273e78ca",
-  "lastmod": "2026-11-26"
- },
- "prix/coiffure.html": {
-  "hash": "1485102749abb0a8",
-  "lastmod": "2026-11-26"
- },
  "prix/consoles.html": {
-  "hash": "f2d3352aae476306",
-  "lastmod": "2026-11-26"
+  "hash": "7d3edd8dd1b1f32d",
+  "lastmod": "2026-11-29"
  },
  "prix/cookeo-touch-pro.html": {
   "hash": "a0b5d4c962d86f19",
-  "lastmod": "2026-11-26"
- },
- "prix/cuisine.html": {
-  "hash": "d1770e49545c3232",
   "lastmod": "2026-11-26"
  },
  "prix/dreame-l40s-pro-ultra.html": {

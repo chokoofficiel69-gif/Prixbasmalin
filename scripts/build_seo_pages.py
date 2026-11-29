@@ -165,7 +165,7 @@ dl{margin:0}dt{font-weight:800;margin-top:10px}dd{margin:2px 0 0;color:#374151}.
 @media(max-width:560px){.hero{grid-template-columns:1fr 110px}th.h,td.h{display:none}}"""
 
 
-def layout(title, description, canonical, body, breadcrumbs, extra_head="", og_image="/assets/og-prix-malin.jpg"):
+def layout(title, description, canonical, body, breadcrumbs, extra_head="", og_image="/assets/og-prix-malin.jpg", noindex=False):
     crumbs_ld = {
         "@context": "https://schema.org", "@type": "BreadcrumbList",
         "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(breadcrumbs)],
@@ -176,7 +176,7 @@ def layout(title, description, canonical, body, breadcrumbs, extra_head="", og_i
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1">{'<meta name="robots" content="noindex, follow">' if noindex else ''}
 <meta name="theme-color" content="#080d14">
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
@@ -452,6 +452,9 @@ GENERIC_LABELS = {"cuisine": "Cuisine high-tech", "casque-vr": "Casques VR", "co
                   "accessoire-ps5-jeu": "Jeux PS5", "casque": "Casques audio"}
 
 
+MIN_INDEXABLE_CATEGORY_ITEMS = 3
+
+
 def category_page(cat, label, items):
     slug = CATEGORY_SLUGS.get(cat, cat)
     if label == "High-Tech" and cat in GENERIC_LABELS:
@@ -464,12 +467,16 @@ def category_page(cat, label, items):
     guide = {"smartphone": ("/guide-choisir-smartphone.html", "Comment choisir un smartphone sans payer trop cher"),
              "audio": ("/guide-ecouteurs-sans-fil-petit-prix.html", "Bien choisir des écouteurs sans fil à petit prix"),
              "enceinte": ("/guide-ecouteurs-sans-fil-petit-prix.html", "Guide audio : écouteurs et enceintes"),
-             "aspirateur": ("/guide-choisir-aspirateur-robot.html", "Comment choisir un aspirateur robot")}.get(cat, ("/guide-black-friday-2026.html", "Black Friday 2026 : repérer les vraies bonnes affaires"))
+             "aspirateur": ("/guide-choisir-aspirateur-robot.html", "Comment choisir un aspirateur robot"),
+             "console": ("/guide-quelle-ps5-choisir.html", "Quelle PS5 choisir : Slim, Digital ou Pro ?")}.get(cat, ("/guide-black-friday-2026.html", "Black Friday 2026 : repérer les vraies bonnes affaires"))
     body = f"""<section class="panel"><p style="margin:0 0 10px">📘 Notre guide : <a href="{guide[0]}">{e(guide[1])}</a> · <a href="/guides.html">tous les guides</a></p><h1>Historique des prix : {e(label)}</h1>
 <p>{len(items)} produits avec relevés historiques PrixTracker. Les montants affichés sont des observations passées, pas des offres actuelles ni des prix en temps réel.</p>
 <div class="grid pm-cards">{''.join(product_card(s) for s in items)}</div></section>
 <p class="source">Source : PrixTracker via data.gouv.fr, Licence Ouverte 2.0. Relevés historiques à vérifier chez le marchand ; aucune disponibilité ou livraison actuelle n’est garantie.</p>{ART_SCRIPT}"""
-    return slug, layout(title, description, f"/prix/{slug}.html", body, [("Accueil", "/"), ("Historique des prix", "/prix/"), (label, f"/prix/{slug}.html")])
+    # Catégorie d'une ou deux fiches : page trop mince pour l'index Google (refus AdSense « contenu à faible valeur »).
+    # Elle reste accessible et suivie (follow) ; les fiches produits restent indexables.
+    thin = len(items) < MIN_INDEXABLE_CATEGORY_ITEMS
+    return slug, layout(title, description, f"/prix/{slug}.html", body, [("Accueil", "/"), ("Historique des prix", "/prix/"), (label, f"/prix/{slug}.html")], noindex=thin)
 
 
 def index_page(groups, total):
