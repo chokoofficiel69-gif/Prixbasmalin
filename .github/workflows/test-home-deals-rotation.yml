@@ -10,6 +10,7 @@ on:
       - "tests/test_awin_gift_images.py"
       - "data/home-deals.json"
       - ".github/workflows/rotate-home-deals.yml"
+      - ".github/scripts/test_rotation_public_verification.py"
       - ".github/workflows/test-home-deals-rotation.yml"
   pull_request:
     paths:
@@ -49,3 +50,6 @@ jobs:
 
       - name: Tester la validation et le repli des images
         run: python3 -m unittest discover -s tests -p 'test_awin_gift_images.py' -v
+
+      - name: Tester les retries de vérification publique
+        run: python3 .github/scripts/test_rotation_public_verification.py -v
