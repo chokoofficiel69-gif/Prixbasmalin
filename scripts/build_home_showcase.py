@@ -240,8 +240,10 @@ CSS = """<style id="pm-showcase-style">
 
 # Coups de cœur partenaires : photos de studio fournies par les marchands dans leurs flux autorisés
 # (image vérifiée par data/home-deals.json) et prix du flux marchand, daté et « à confirmer ».
-PARTNER_PRIORITY = ["Ecovacs FR", "Jowissa", "Mibro FR", "Imou FR", "Perfumeria Comas FR",
-                    "Al Jazeera Perfumes EU", "BlazeVideo FR", "Fiido Technology Development Co., Ltd"]
+# Ordre = gain moyen par clic (EPC) relevé dans le répertoire Awin le 29/11/2026 :
+# Jowissa 2,19 $, Fiido 1,41 $, Imou 0,33 € ; les autres viennent ensuite.
+PARTNER_PRIORITY = ["Jowissa", "Fiido Technology Development Co., Ltd", "Imou FR", "Ecovacs FR", "Mibro FR",
+                    "Perfumeria Comas FR", "Al Jazeera Perfumes EU", "BlazeVideo FR"]
 PARTNER_MAX_AGE_DAYS = 7
 PARTNER_AUTH_MAX_AGE_HOURS = 72
 

@@ -71,7 +71,7 @@ class SeoAuditTests(unittest.TestCase):
 
     def test_guides_are_generated_and_substantial(self):
         files = guides.build()
-        self.assertEqual(len(files), 7)
+        self.assertEqual(len(files), 8)
         for rel, text in files.items():
             self.assertEqual((ROOT / rel).read_text(encoding="utf-8"), text, f"{rel} à régénérer")
             if rel != "guides.html":
