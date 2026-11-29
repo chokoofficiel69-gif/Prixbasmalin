@@ -6,11 +6,8 @@ https://prixbasmalin.fr/idees-cadeaux/
 https://prixbasmalin.fr/guides.html
 https://prixbasmalin.fr/catalogue.html
 https://prixbasmalin.fr/a-propos.html
-https://prixbasmalin.fr/assistant.html
 https://prixbasmalin.fr/boutiques-partenaires.html
-https://prixbasmalin.fr/comparateur-historique.html
 https://prixbasmalin.fr/confidentialite.html
-https://prixbasmalin.fr/credits-photos.html
 https://prixbasmalin.fr/grossistes.html
 https://prixbasmalin.fr/guide-air-fryer-pas-cher.html
 https://prixbasmalin.fr/guide-black-friday-2026.html
@@ -19,6 +16,7 @@ https://prixbasmalin.fr/guide-choisir-aspirateur-robot.html
 https://prixbasmalin.fr/guide-choisir-smartphone.html
 https://prixbasmalin.fr/guide-ecouteurs-sans-fil-petit-prix.html
 https://prixbasmalin.fr/guide-payer-moins-cher-en-ligne.html
+https://prixbasmalin.fr/guide-quelle-ps5-choisir.html
 https://prixbasmalin.fr/high-tech.html
 https://prixbasmalin.fr/historique-prix.html
 https://prixbasmalin.fr/maison-deco.html
@@ -27,7 +25,6 @@ https://prixbasmalin.fr/mode.html
 https://prixbasmalin.fr/nouveautes.html
 https://prixbasmalin.fr/offres.html
 https://prixbasmalin.fr/partenaires.html
-https://prixbasmalin.fr/prix/accessoire-ps5-jeu.html
 https://prixbasmalin.fr/prix/accessoires-ps5.html
 https://prixbasmalin.fr/prix/accessoires-switch.html
 https://prixbasmalin.fr/prix/airpods-3.html
@@ -44,12 +41,8 @@ https://prixbasmalin.fr/prix/apple-watch-ultra-3.html
 https://prixbasmalin.fr/prix/apple-watch-ultra-4.html
 https://prixbasmalin.fr/prix/aspirateurs.html
 https://prixbasmalin.fr/prix/bose-soundlink-flex-2.html
-https://prixbasmalin.fr/prix/casque-vr.html
-https://prixbasmalin.fr/prix/casque.html
-https://prixbasmalin.fr/prix/coiffure.html
 https://prixbasmalin.fr/prix/consoles.html
 https://prixbasmalin.fr/prix/cookeo-touch-pro.html
-https://prixbasmalin.fr/prix/cuisine.html
 https://prixbasmalin.fr/prix/dreame-l40s-pro-ultra.html
 https://prixbasmalin.fr/prix/dreame-x50-ultra.html
 https://prixbasmalin.fr/prix/dualsense-edge.html

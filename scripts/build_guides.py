@@ -27,6 +27,52 @@ def amazon(q):
 
 GUIDES = [
     {
+        "slug": "guide-quelle-ps5-choisir",
+        "title": "Quelle PS5 choisir : Slim, Digital ou Pro | Prix Bas Malin",
+        "h1": "Quelle PS5 choisir en 2026 : Slim, Digital ou Pro ?",
+        "description": "PS5 Slim avec lecteur, PS5 Digital ou PS5 Pro : lecteur de disque, puissance, téléviseur, stockage et accessoires pour choisir la bonne console.",
+        "eyebrow": "Guide d'achat · Consoles",
+        "crumb": ("High-Tech", "/high-tech.html"),
+        "lead": "Trois PS5 sont vendues aujourd'hui : la PS5 Slim avec lecteur, la PS5 Slim Digital et la PS5 Pro. Elles lancent toutes les mêmes jeux, GTA 6 compris. Ce qui change, c'est le lecteur de disque, la puissance et le prix. Voici comment choisir selon votre façon de jouer et votre téléviseur.",
+        "sections": [
+            ("Les trois PS5 en un coup d'œil", """<div class="tablewrap"><table><thead><tr><th>Modèle</th><th>Lecteur de disque</th><th>Pour qui ?</th></tr></thead><tbody>
+<tr><td><a href="/prix/ps5-slim.html">PS5 Slim (standard)</a></td><td>Oui, intégré</td><td>Ceux qui achètent, revendent ou prêtent des jeux en boîte.</td></tr>
+<tr><td><a href="/prix/ps5-slim-digital.html">PS5 Slim Digital</a></td><td>Non (lecteur détachable vendu à part)</td><td>Ceux qui achètent tous leurs jeux sur le PlayStation Store ou jouent surtout avec un abonnement.</td></tr>
+<tr><td><a href="/prix/ps5-pro.html">PS5 Pro</a></td><td>Non (même lecteur détachable)</td><td>Joueurs exigeants avec un téléviseur 4K récent, qui veulent l'image la plus fine et la plus fluide.</td></tr>
+</tbody></table></div>"""),
+            ("1. Avec ou sans lecteur de disque ?", """<p>C'est la première question, et elle pèse plus sur votre budget que le prix de la console. Un jeu en boîte se revend, se prête et se trouve souvent moins cher d'occasion ou en promotion quelques mois après sa sortie. Un jeu dématérialisé ne se revend pas : vous dépendez des promotions du PlayStation Store.</p>
+<p>Si vous hésitez, la PS5 Slim standard est le choix le plus sûr. Choisir la Digital pour économiser à l'achat, puis acheter le lecteur détachable plus tard, revient généralement plus cher que de prendre directement le modèle avec lecteur.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> comptez le coût total sur deux ou trois ans (console + jeux), pas seulement le prix de la console. Pour quelqu'un qui achète cinq ou six jeux par an, la possibilité de revendre ses disques change vraiment la note.</div>"""),
+            ("2. PS5 Slim ou PS5 Pro : la puissance, ça sert à quoi ?", """<p>La PS5 Pro dispose d'un processeur graphique plus puissant, d'un ray tracing amélioré et d'une technique d'agrandissement d'image par IA (PSSR). Concrètement, dans les jeux optimisés « PS5 Pro Enhanced », vous obtenez une image plus nette en conservant une meilleure fluidité, là où la PS5 Slim impose souvent de choisir entre mode qualité et mode performance.</p>
+<p>Ce gain ne se voit vraiment que sur un <strong>téléviseur 4K</strong>, idéalement compatible <strong>120 Hz</strong> (HDMI 2.1). Sur un téléviseur Full HD ou un petit écran, la différence est faible, et l'écart de prix sera mieux investi dans des jeux, une deuxième manette ou du stockage.</p>"""),
+            ("3. Le stockage : vérifiez avant d'acheter", """<p>Les jeux récents dépassent souvent 100 Go. La PS5 Slim offre 1 To et la PS5 Pro 2 To, mais une partie est occupée par le système. Toutes les PS5 acceptent un SSD M.2 NVMe compatible en interne : c'est l'extension la plus utile si vous gardez plusieurs gros jeux installés. Un disque dur USB suffit pour archiver vos jeux PS5 et lancer vos jeux PS4.</p>"""),
+            ("4. Les accessoires qui comptent vraiment", """<ul class="checklist">
+<li><strong>Une deuxième <a href="/prix/dualsense.html">manette DualSense</a></strong> si vous jouez à deux sur le même canapé.</li>
+<li><strong>La <a href="/prix/dualsense-edge.html">DualSense Edge</a></strong> seulement pour les joueurs compétitifs : boutons arrière et réglages fins, mais une autonomie plus courte.</li>
+<li><strong>Le <a href="/prix/playstation-vr2.html">PlayStation VR2</a></strong> fonctionne sur toutes les PS5 ; c'est un achat à part entière, pas un indispensable.</li>
+<li><strong>Le <a href="/prix/playstation-portal.html">PlayStation Portal</a></strong> permet de jouer à distance à sa PS5 sur un écran portable, à condition d'avoir une bonne connexion Wi-Fi à la maison.</li>
+</ul>"""),
+            ("5. Notre conseil selon votre profil", """<ul class="checklist">
+<li><strong>Première console, budget serré, jeux en famille</strong> : PS5 Slim standard.</li>
+<li><strong>Tout en dématérialisé, abonnement PlayStation Plus</strong> : PS5 Slim Digital.</li>
+<li><strong>Téléviseur 4K 120 Hz, gros joueur qui attend <a href="/prix/gta-6-ps5.html">GTA 6</a> et les grosses sorties</strong> : PS5 Pro, en prévoyant le lecteur si vous voulez des disques.</li>
+</ul>"""),
+            ("6. Les pièges à éviter", """<ol class="checklist">
+<li><strong>Confondre les éditions</strong> : vérifiez la mention « Digital » ou « Pro » et la présence du lecteur dans le titre de l'annonce.</li>
+<li><strong>Les packs qui gonflent le prix</strong> : un pack avec un jeu déjà possédé ou un accessoire inutile n'est pas une bonne affaire.</li>
+<li><strong>Les vendeurs tiers des marketplaces</strong> : regardez qui vend et qui expédie, la garantie et les frais de port.</li>
+<li><strong>Les « promotions » non vérifiables</strong> : comparez avec <a href="/prix/ps5-slim.html">l'historique des prix de la PS5</a> avant de craquer.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("La PS5 Digital peut-elle lire des disques ?", "Pas telle quelle. Sony vend un lecteur de disque détachable compatible avec la PS5 Slim Digital et la PS5 Pro ; une fois installé, la console lit les jeux sur disque."),
+            ("GTA 6 fonctionne-t-il sur toutes les PS5 ?", "Oui, GTA 6 est un jeu PS5 : il tourne sur la PS5 Slim, la PS5 Digital et la PS5 Pro. La Pro peut offrir une image plus fine ou plus fluide selon les réglages proposés par le jeu."),
+            ("La PS5 Pro vaut-elle le coup sans téléviseur 4K ?", "Rarement. Ses gains se voient surtout sur un téléviseur 4K, idéalement compatible 120 Hz. Sur un écran Full HD, une PS5 Slim offre l'essentiel pour bien moins cher."),
+            ("Peut-on ajouter du stockage à une PS5 ?", "Oui. Toutes les PS5 acceptent un SSD M.2 NVMe compatible dans un emplacement interne, et un disque USB pour stocker et lancer les jeux PS4 ou archiver les jeux PS5."),
+        ],
+        "links": [("Historique des prix PS5 Slim", "/prix/ps5-slim.html"), ("Historique des prix PS5 Pro", "/prix/ps5-pro.html"), ("Voir les PS5 sur Amazon", amazon("console ps5"))],
+    },
+    {
         "slug": "guide-air-fryer-pas-cher",
         "title": "Meilleur air fryer pas cher : bien choisir | Prix Bas Malin",
         "h1": "Meilleur air fryer pas cher : comment bien le choisir ?",
