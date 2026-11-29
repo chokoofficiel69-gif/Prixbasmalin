@@ -39,6 +39,49 @@ def out(label, url):
 
 GUIDES = [
     {
+        "slug": "guide-quelle-montre-offrir",
+        "title": "Quelle montre offrir à Noël : bien choisir | Prix Bas Malin",
+        "h1": "Quelle montre offrir à Noël ? Le guide pour bien choisir",
+        "description": "Montre pour homme ou femme : taille du boîtier, quartz ou automatique, verre saphir, étanchéité, bracelet. Le guide pour offrir la bonne montre à Noël.",
+        "eyebrow": "Guide cadeaux · Montres",
+        "crumb": ("Idées cadeaux", "/idees-cadeaux/"),
+        "lead": "Une montre se porte tous les jours pendant des années : c'est l'un des cadeaux les plus durables qui soient. Encore faut-il choisir la bonne taille, le bon mouvement et un bracelet adapté. Voici les critères simples pour ne pas se tromper, même sans connaître l'horlogerie.",
+        "sections": [
+            ("1. La taille du boîtier : le critère n°1", """<p>Une montre trop grande ou trop petite ne sera pas portée. Le diamètre du boîtier se mesure en millimètres :</p>
+<ul class="checklist">
+<li><strong>28 à 34 mm</strong> : petits poignets, style discret et élégant.</li>
+<li><strong>35 à 39 mm</strong> : la taille polyvalente, qui convient à la plupart des poignets.</li>
+<li><strong>40 à 44 mm</strong> : poignets larges, style sport ou plus affirmé.</li>
+</ul>
+<div class="tip"><strong>L'astuce :</strong> empruntez discrètement une montre que la personne porte déjà et regardez son diamètre (souvent gravé au dos ou indiqué sur le site de la marque). C'est le meilleur repère.</div>"""),
+            ("2. Quartz, automatique ou connectée ?", f"""<p><strong>La montre à quartz</strong> fonctionne avec une pile : elle est très précise, ne demande presque aucun entretien et reste la plus abordable. C'est le choix idéal pour un premier beau cadeau.</p>
+<p><strong>La montre automatique</strong> se remonte avec les mouvements du poignet. Elle plaît aux amateurs d'horlogerie pour son mécanisme, mais elle est moins précise et doit être révisée régulièrement.</p>
+<p><strong>La montre connectée</strong> suit l'activité, les notifications et le sommeil, mais elle doit être rechargée souvent et se démode plus vite. Pour ce type de cadeau, voyez notre <a href="/high-tech.html">rubrique high-tech</a>.</p>"""),
+            ("3. Le verre et l'étanchéité", """<p>Le <strong>verre saphir</strong> résiste beaucoup mieux aux rayures que le verre minéral : c'est un vrai plus pour une montre portée au quotidien. Côté <strong>étanchéité</strong>, retenez trois repères :</p>
+<ul class="checklist">
+<li><strong>3 ATM (30 m)</strong> : supporte les éclaboussures et la pluie, pas la douche.</li>
+<li><strong>5 ATM (50 m)</strong> : supporte la douche et une baignade courte.</li>
+<li><strong>10 ATM (100 m) et plus</strong> : pour nager régulièrement.</li>
+</ul>"""),
+            ("4. Le bracelet : confort et style", f"""<p>Le <strong>bracelet en métal</strong> est solide et élégant, mais il faut souvent le raccourcir chez un horloger. Le <strong>cuir</strong> est confortable et chic, mais craint l'eau. Le <strong>silicone</strong> ou le tissu conviennent au sport. Les montres à <strong>bracelets interchangeables</strong> permettent de changer de style en quelques secondes : un bon choix quand on hésite.</p>
+<p>Notre partenaire {out("Jowissa", awin("59933"))}, horloger suisse, propose des montres à quartz pour femme et homme, dont des modèles à bracelets interchangeables.</p>"""),
+            ("5. Où acheter et comment comparer", f"""<p>Achetez de préférence chez la marque ou un revendeur officiel : vous profitez de la <strong>garantie constructeur</strong> et d'un service après-vente. Sur les marketplaces, vérifiez toujours qui est le vendeur réel et méfiez-vous des réductions spectaculaires sur des marques de luxe.</p>
+<p>Pour comparer : {out("montres homme sur Amazon", amazon("montre homme"))} · {out("montres femme sur Amazon", amazon("montre femme"))} · {out("la boutique Jowissa", awin("59933"))}.</p>"""),
+            ("6. Les pièges à éviter", """<ol class="checklist">
+<li><strong>Oublier la taille du poignet</strong> : demandez si le bracelet peut être raccourci ou échangé après les fêtes.</li>
+<li><strong>Croire qu'automatique veut dire meilleur</strong> : pour un usage quotidien sans contrainte, le quartz est souvent plus pratique.</li>
+<li><strong>Négliger l'écrin et le ticket cadeau</strong> : une présentation soignée et un échange possible font partie du cadeau.</li>
+<li><strong>Les fausses promotions</strong> : comparez chez plusieurs vendeurs avant de craquer.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("Quelle taille de montre choisir pour une femme ?", "La plupart des montres femme mesurent entre 28 et 36 mm. Une taille autour de 32 à 34 mm convient à un poignet moyen ; au-delà de 36 mm, le style devient plus affirmé."),
+            ("Une montre à quartz est-elle de moins bonne qualité qu'une automatique ?", "Non. Le quartz est même plus précis. L'automatique séduit par son mécanisme et son savoir-faire, mais demande plus d'entretien. Pour un cadeau porté tous les jours, le quartz est un excellent choix."),
+            ("Peut-on se doucher avec une montre étanche 3 ATM ?", "Non. 3 ATM protège des éclaboussures et de la pluie. Pour la douche, choisissez au moins 5 ATM, et 10 ATM pour nager."),
+        ],
+        "links": [("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Toutes nos idées cadeaux", "/idees-cadeaux/"), ("Montres sur Amazon", amazon("montre"))],
+    },
+    {
         "slug": "guide-cadeaux-noel-2026",
         "title": "Idées cadeaux de Noël 2026 qui font plaisir | Prix Bas Malin",
         "h1": "Idées cadeaux de Noël 2026 : montres, cuisine, maison et mobilité",
@@ -49,6 +92,7 @@ GUIDES = [
         "sections": [
             ("1. Une montre : le cadeau qui se garde des années", f"""<p>Une montre reste l'un des rares cadeaux qu'on porte tous les jours pendant des années. Pour bien choisir, regardez d'abord le <strong>diamètre du boîtier</strong> (autour de 36 mm pour un poignet fin, 40 mm et plus pour un poignet large), puis le <strong>verre</strong> : le verre saphir résiste bien mieux aux rayures que le verre minéral. Vérifiez enfin l'<strong>étanchéité</strong> : 3 ATM supporte les éclaboussures, 10 ATM permet de nager.</p>
 <p>Les montres suisses à quartz offrent un excellent compromis : précises, sans entretien et faciles à offrir. Notre partenaire {out("Jowissa", awin("59933"))}, horloger suisse, propose des modèles femme et homme, dont des bracelets interchangeables pratiques pour varier les styles.</p>
+<p>Tous nos conseils détaillés sont dans le guide <a href="/guide-quelle-montre-offrir.html">quelle montre offrir à Noël</a>.</p>
 <div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> notez la taille du poignet (ou empruntez discrètement une montre déjà portée) et vérifiez que le bracelet se raccourcit facilement, ou qu'un échange est possible après les fêtes.</div>"""),
             ("2. Cuisine : les appareils qu'on utilise vraiment", f"""<p>Les appareils de cuisine les plus appréciés sont ceux qui font gagner du temps au quotidien : <strong>air fryer</strong> (friteuse sans huile), <strong>multicuiseur</strong>, <strong>robot pâtissier</strong> ou <strong>machine à café</strong>. Avant d'acheter, mesurez la place disponible sur le plan de travail et vérifiez que les pièces passent au lave-vaisselle : un appareil difficile à nettoyer finit au placard.</p>
 <p>Pour l'air fryer, notre <a href="/guide-air-fryer-pas-cher.html">guide complet</a> détaille les bonnes capacités selon la taille du foyer. Vous pouvez aussi comparer les {out("air fryers", amazon("air fryer"))}, les {out("multicuiseurs", amazon("multicuiseur"))} et les {out("robots pâtissiers", amazon("robot pâtissier"))} sur Amazon.</p>"""),
