@@ -1,0 +1,38 @@
+name: Tests du carrousel de comparaisons historiques
+
+on:
+  pull_request:
+    paths:
+      - "catalogue.html"
+      - ".github/scripts/test_catalogue_history_shelf.py"
+      - ".github/workflows/test-catalogue-history-shelf.yml"
+      - "data/home-deals.json"
+  push:
+    branches: [main]
+    paths:
+      - "catalogue.html"
+      - ".github/scripts/test_catalogue_history_shelf.py"
+      - ".github/workflows/test-catalogue-history-shelf.yml"
+      - "data/home-deals.json"
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Vérifier la syntaxe du script de la vitrine
+        run: |
+          node -e "const fs=require('fs');const html=fs.readFileSync('catalogue.html','utf8');const m=html.match(/<script id=\"pm-history-comparison-shelf-script\">([\\s\\S]*?)<\\/script>/);if(!m)throw new Error('Script vitrine absent');fs.writeFileSync('/tmp/pm-history-shelf.js',m[1]);"
+          node --check /tmp/pm-history-shelf.js
+      - name: Tester le carrousel historique du catalogue
+        run: python3 .github/scripts/test_catalogue_history_shelf.py -v
