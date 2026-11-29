@@ -11,7 +11,7 @@ on:
     branches: [main]
     paths:
       - "catalogue.html"
-      - "tests/test_catalogue_history_shelf.py"
+      - ".github/scripts/test_catalogue_history_shelf.py"
       - ".github/workflows/test-catalogue-history-shelf.yml"
       - "data/home-deals.json"
 
