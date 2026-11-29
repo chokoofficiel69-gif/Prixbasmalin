@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-11-29T09:25:37.193Z",
+  "fetched_at": "2026-11-29T09:48:25.252Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 26,
+  "joined_advertisers_checked": 27,
   "pending_advertisers_detected": 23,
   "joined_advertisers": [
     {
@@ -102,6 +102,10 @@
       "name": "Anthbot Denmark"
     },
     {
+      "id": "129769",
+      "name": "Cybercart EE"
+    },
+    {
       "id": "131716",
       "name": "Ecovacs FR"
     },
@@ -116,7 +120,7 @@
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 26,
+    "joined_advertisers_checked": 27,
     "pending_advertisers_detected": 23,
     "additional_authorized_offers_imported": 25000,
     "products": 22515,
