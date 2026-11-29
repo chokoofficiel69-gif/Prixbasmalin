@@ -44,6 +44,7 @@ GUIDES = [
         "h1": "Idées cadeaux de Noël 2026 : montres, cuisine, maison et mobilité",
         "description": "Montre suisse, robot de cuisine, déco, vélo électrique, caméra : des idées de cadeaux de Noël 2026 utiles, avec les critères pour bien choisir.",
         "eyebrow": "Guide cadeaux · Noël 2026",
+        "og_image": "/assets/og-noel-2026.jpg",
         "crumb": ("Idées cadeaux", "/idees-cadeaux/"),
         "lead": "Un bon cadeau de Noël, c'est un objet qu'on utilise vraiment après les fêtes. Voici nos familles de cadeaux qui plaisent à coup sûr, avec pour chacune les critères qui évitent la déception et les boutiques partenaires où comparer.",
         "sections": [
