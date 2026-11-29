@@ -25,7 +25,53 @@ def amazon(q):
     return "https://www.amazon.fr/s?" + urlencode({"k": q, "tag": TAG})
 
 
+AWIN_PUBLISHER = "3137386"
+
+
+def awin(mid):
+    """Lien Awin vers la page d'accueil d'un marchand dont le programme est accepté (lien standard Awin)."""
+    return f"https://www.awin1.com/cread.php?awinmid={mid}&awinaffid={AWIN_PUBLISHER}"
+
+
+def out(label, url):
+    return f'<a href="{e(url)}" target="_blank" rel="sponsored nofollow noopener">{e(label)}</a>'
+
+
 GUIDES = [
+    {
+        "slug": "guide-cadeaux-noel-2026",
+        "title": "Idées cadeaux de Noël 2026 qui font plaisir | Prix Bas Malin",
+        "h1": "Idées cadeaux de Noël 2026 : montres, cuisine, maison et mobilité",
+        "description": "Montre suisse, robot de cuisine, déco, vélo électrique, caméra : des idées de cadeaux de Noël 2026 utiles, avec les critères pour bien choisir.",
+        "eyebrow": "Guide cadeaux · Noël 2026",
+        "crumb": ("Idées cadeaux", "/idees-cadeaux/"),
+        "lead": "Un bon cadeau de Noël, c'est un objet qu'on utilise vraiment après les fêtes. Voici nos familles de cadeaux qui plaisent à coup sûr, avec pour chacune les critères qui évitent la déception et les boutiques partenaires où comparer.",
+        "sections": [
+            ("1. Une montre : le cadeau qui se garde des années", f"""<p>Une montre reste l'un des rares cadeaux qu'on porte tous les jours pendant des années. Pour bien choisir, regardez d'abord le <strong>diamètre du boîtier</strong> (autour de 36 mm pour un poignet fin, 40 mm et plus pour un poignet large), puis le <strong>verre</strong> : le verre saphir résiste bien mieux aux rayures que le verre minéral. Vérifiez enfin l'<strong>étanchéité</strong> : 3 ATM supporte les éclaboussures, 10 ATM permet de nager.</p>
+<p>Les montres suisses à quartz offrent un excellent compromis : précises, sans entretien et faciles à offrir. Notre partenaire {out("Jowissa", awin("59933"))}, horloger suisse, propose des modèles femme et homme, dont des bracelets interchangeables pratiques pour varier les styles.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> notez la taille du poignet (ou empruntez discrètement une montre déjà portée) et vérifiez que le bracelet se raccourcit facilement, ou qu'un échange est possible après les fêtes.</div>"""),
+            ("2. Cuisine : les appareils qu'on utilise vraiment", f"""<p>Les appareils de cuisine les plus appréciés sont ceux qui font gagner du temps au quotidien : <strong>air fryer</strong> (friteuse sans huile), <strong>multicuiseur</strong>, <strong>robot pâtissier</strong> ou <strong>machine à café</strong>. Avant d'acheter, mesurez la place disponible sur le plan de travail et vérifiez que les pièces passent au lave-vaisselle : un appareil difficile à nettoyer finit au placard.</p>
+<p>Pour l'air fryer, notre <a href="/guide-air-fryer-pas-cher.html">guide complet</a> détaille les bonnes capacités selon la taille du foyer. Vous pouvez aussi comparer les {out("air fryers", amazon("air fryer"))}, les {out("multicuiseurs", amazon("multicuiseur"))} et les {out("robots pâtissiers", amazon("robot pâtissier"))} sur Amazon.</p>"""),
+            ("3. Maison et déco : faire plaisir sans se tromper", f"""<p>Linge de lit de qualité, plaid, bougies parfumées, petits meubles ou objets de décoration : ces cadeaux plaisent à presque tout le monde, à condition de rester sobre dans les couleurs. Préférez les matières naturelles (coton, lin, laine) et les tons neutres, faciles à intégrer dans n'importe quel intérieur.</p>
+<p>Idées à comparer : {out("plaids", amazon("plaid"))}, {out("linge de lit", amazon("parure de lit coton"))}, {out("bougies parfumées", amazon("bougie parfumée"))}, {out("lampes d'ambiance", amazon("lampe d'ambiance"))}.</p>"""),
+            ("4. Sécurité de la maison : la caméra connectée", f"""<p>Une caméra Wi-Fi permet de surveiller son logement, un animal ou l'entrée depuis son téléphone. Les critères qui comptent : la <strong>résolution</strong> (2K ou plus pour lire une plaque ou un visage), la <strong>vision nocturne</strong>, la <strong>détection de personnes</strong> (qui évite les alertes inutiles) et le <strong>stockage</strong> : carte microSD locale ou abonnement cloud. Pour l'extérieur, vérifiez l'indice d'étanchéité (IP65 ou plus).</p>
+<p>Notre partenaire {out("Imou", awin("122426"))} propose des caméras intérieures et extérieures, avec stockage local possible sans abonnement.</p>"""),
+            ("5. Mobilité : le vélo électrique, gros cadeau à plusieurs", f"""<p>Pour un cadeau commun, le vélo électrique change vraiment le quotidien. Regardez l'<strong>autonomie réelle</strong> (souvent inférieure à l'annonce en hiver ou en côte), le <strong>poids</strong> si le vélo doit monter des escaliers, le type de <strong>cadre</strong> (pliant pour le train ou l'appartement) et la disponibilité des <strong>pièces détachées</strong>. En France, un vélo à assistance électrique doit couper l'assistance à 25 km/h.</p>
+<p>Notre partenaire {out("Fiido", awin("85523"))} propose notamment des modèles pliants et urbains.</p>"""),
+            ("6. Les pièges à éviter à Noël", """<ol class="checklist">
+<li><strong>Commander trop tard</strong> : vérifiez la date de livraison garantie avant le 24 décembre.</li>
+<li><strong>Oublier le ticket cadeau</strong> : beaucoup de boutiques prolongent le délai de retour pour les achats de fin d'année, mais pas toutes.</li>
+<li><strong>Se fier à une fausse promotion</strong> : comparez avec <a href="/prix/">l'historique des prix</a> et chez plusieurs marchands.</li>
+<li><strong>Négliger les frais de port</strong> : sur un petit cadeau, ils peuvent changer le meilleur choix.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("Quel cadeau de Noël offrir à quelqu'un qui a déjà tout ?", "Un objet de qualité qui remplace un objet du quotidien (montre, linge de lit, appareil de cuisine plus pratique) ou une expérience. Mieux vaut un seul bel objet utile que plusieurs gadgets."),
+            ("Jusqu'à quand commander pour être livré avant Noël ?", "Cela dépend de chaque boutique : la plupart annoncent une date limite de commande pour une livraison avant le 24 décembre. Vérifiez-la sur la fiche produit avant de valider."),
+            ("Peut-on retourner un cadeau de Noël ?", "Pour un achat en ligne auprès d'un professionnel, vous disposez en principe de 14 jours de rétractation après réception. Beaucoup de boutiques allongent ce délai pour les achats de fin d'année : vérifiez leurs conditions."),
+        ],
+        "links": [("Toutes nos idées cadeaux", "/idees-cadeaux/"), ("Guide air fryer", "/guide-air-fryer-pas-cher.html"), ("Idées cadeaux sur Amazon", amazon("idée cadeau noël"))],
+    },
     {
         "slug": "guide-quelle-ps5-choisir",
         "title": "Quelle PS5 choisir : Slim, Digital ou Pro | Prix Bas Malin",
