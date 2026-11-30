@@ -59,7 +59,7 @@ class HomepageOffersTests(unittest.TestCase):
         self.assertIn("TVA non confirmée", self.source)
         self.assertIn("Livraison ", self.source)
         self.assertIn("Stock indiqué", self.source)
-        self.assertIn('Number(product.feedPriceValue)>0?"Vérifier le prix chez"', self.source)
+        self.assertIn('Number(product.feedPriceValue)>0?"Vérifier le prix chez "', self.source)
         self.assertIn('link.href=safeUrl(product.liveUrl||product.sourceUrl)', self.source)
 
     def test_rakuten_partner_deals_require_product_level_price_timestamp(self):
