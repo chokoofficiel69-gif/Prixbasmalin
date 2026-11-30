@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-11-29T13:59:38.392Z",
+  "fetched_at": "2026-11-30T08:57:06.376Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 27,
-  "pending_advertisers_detected": 22,
+  "joined_advertisers_checked": 28,
+  "pending_advertisers_detected": 21,
   "joined_advertisers": [
     {
       "id": "22619",
@@ -102,6 +102,10 @@
       "name": "Anthbot Denmark"
     },
     {
+      "id": "129491",
+      "name": "DREO FR"
+    },
+    {
       "id": "129769",
       "name": "Cybercart EE"
     },
@@ -120,21 +124,21 @@
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 27,
-    "pending_advertisers_detected": 22,
+    "joined_advertisers_checked": 28,
+    "pending_advertisers_detected": 21,
     "additional_authorized_offers_imported": 25000,
-    "products": 22514,
+    "products": 22533,
     "merchant_offers": 25000,
-    "merchants": 17,
-    "brands": 319,
-    "products_with_gtin": 16740,
-    "products_with_mpn": 15203,
-    "products_with_brand_mpn": 15182,
+    "merchants": 18,
+    "brands": 320,
+    "products_with_gtin": 16754,
+    "products_with_mpn": 15223,
+    "products_with_brand_mpn": 15202,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 16043,
-    "offers_with_availability": 17400,
+    "offers_with_shipping": 16013,
+    "offers_with_availability": 17405,
     "offers_with_tax_included": 0,
-    "products_other_category": 934,
+    "products_other_category": 942,
     "offers_fresh_last_48h": 0,
     "offers_missing_timestamp": 25000,
     "offers_stale": 0,
