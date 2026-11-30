@@ -88,6 +88,13 @@ class ProductionMonitorWorkflowTests(unittest.TestCase):
         self.assertNotIn("featured-prices.json", (root / "index.html").read_text(encoding="utf-8"))
         self.assertNotIn("featured-prices.json", (root / "offres.html").read_text(encoding="utf-8"))
 
+    def test_post_deploy_guard_distinguishes_discovery_timestamp_from_live_timestamp(self):
+        workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "monitor-production.yml").read_text(encoding="utf-8")
+        self.assertIn("feedPriceObservedAt:p.sourceCreatedAt||rakuten.generated_at", workflow)
+        self.assertIn("liveCheckedAt:p.merchantUpdatedAt||p.priceUpdatedAt", workflow)
+        self.assertNotIn('! grep -Fq "p.sourceCreatedAt||rakuten.generated_at"', workflow)
+        self.assertIn("! grep -Fq 'liveCheckedAt:p.sourceCreatedAt' /tmp/home-after.html", workflow)
+
     def test_rakuten_price_freshness_never_uses_snapshot_timestamp(self):
         workflow = (Path(__file__).resolve().parents[1] / ".github" / "workflows" / "monitor-production.yml").read_text(encoding="utf-8")
         self.assertIn("const rakutenSnapshotRecent", workflow)
