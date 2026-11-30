@@ -47,6 +47,19 @@ class HomepageOffersTests(unittest.TestCase):
         discovery = self.source[discovery_start:discovery_end]
         self.assertIn("fresh(p.sourceCreatedAt)", discovery)
 
+    def test_rakuten_source_prices_are_visible_with_observation_status_not_live_claims(self):
+        discovery_start = self.source.index("const rakutenDiscovery=")
+        discovery_end = self.source.index("const discoveryFallback", discovery_start)
+        discovery = self.source[discovery_start:discovery_end]
+        self.assertIn("feedPriceValue:Number(p.priceValue)", discovery)
+        self.assertIn("feedPriceObservedAt:p.sourceCreatedAt||rakuten.generated_at", discovery)
+        self.assertIn("feedPriceTaxVerified:rakuten.priceTaxStatusVerified===true", discovery)
+        self.assertIn("const feedPricePool=fallbackPool.filter(p=>Number(p.feedPriceValue)>0&&p.feedPriceObservedAt);", self.source)
+        self.assertIn("date individuelle du prix non fournie", self.source)
+        self.assertIn("TVA non confirmée", self.source)
+        self.assertIn("Livraison ", self.source)
+        self.assertIn("Stock indiqué", self.source)
+
     def test_rakuten_partner_deals_require_product_level_price_timestamp(self):
         loader_start = self.source.index('<script id="pm-partner-deals-loader">')
         loader_end = self.source.index("</script>", loader_start)
@@ -68,7 +81,9 @@ class HomepageOffersTests(unittest.TestCase):
         self.assertIn("const seenFallbackImages=new Set();", self.source)
         self.assertIn("!seenFallbackImages.has(p.image)", self.source)
         self.assertIn("const rotationSlot=Math.floor(now/maxAge);", self.source)
-        self.assertIn("const fallbackBatchSize=Math.min(6,fallbackPool.length);", self.source)
+        self.assertIn("const feedPricePool=fallbackPool.filter(p=>Number(p.feedPriceValue)>0&&p.feedPriceObservedAt);", self.source)
+        self.assertIn("const selectedPool=feedPricePool.length?feedPricePool:fallbackPool;", self.source)
+        self.assertIn("const fallbackBatchSize=Math.min(6,selectedPool.length);", self.source)
         self.assertIn('list.dataset.pmRotationProductIds=chosen.map(p=>p.id).join(",");', self.source)
 
     def test_all_seasonal_campaigns_share_the_paris_calendar_and_requested_ranges(self):
