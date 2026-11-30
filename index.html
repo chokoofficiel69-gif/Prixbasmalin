@@ -418,10 +418,15 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
    ).map(p=>({...p,livePrice:Number(p.priceValue),liveMerchant:p.merchant,liveUrl:p.sourceUrl,liveCheckedAt:p.merchantUpdatedAt||p.priceUpdatedAt,liveSource:"Rakuten"})):[];
    const live=[...liveAwin,...liveRakuten].sort((a,b)=>String(b.liveCheckedAt||"").localeCompare(String(a.liveCheckedAt||""))||String(a.name||"").localeCompare(String(b.name||""),"fr"));
    const fallback=Array.isArray(home?.products)?home.products:[];
-   // Les fiches Rakuten restent découvrables même si la TVA n'est pas confirmée.
-   // Elles ne rejoignent jamais "live" et aucun prix n'est donc affiché dans cette sélection.
+   // Les fiches Rakuten restent hors des comparaisons live sans date individuelle/TVA confirmée.
+   // Leur prix source est toutefois affiché dans la vitrine avec statut, livraison et date d'observation.
    const rakutenDiscovery=rakutenFresh&&Array.isArray(rakuten?.products)
-    ?rakuten.products.filter(p=>p&&p.comparison_authorized===true&&fresh(p.sourceCreatedAt)):[];
+    ?rakuten.products.filter(p=>p&&p.comparison_authorized===true&&Number(p.priceValue)>0&&fresh(p.sourceCreatedAt)).map(p=>({...p,
+      feedPriceValue:Number(p.priceValue),
+      feedPriceObservedAt:p.sourceCreatedAt||rakuten.generated_at,
+      feedPriceTaxVerified:rakuten.priceTaxStatusVerified===true,
+      feedPriceSource:"Rakuten Product Catalog"
+    })):[];
    const discoveryFallback=[...fallback,...rakutenDiscovery];
    const fallbackPool=[];
    const seenFallbackImages=new Set();
@@ -434,9 +439,11 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
    });
    // Deux lots distincts de photos vérifiées : rotation déterministe à chaque fenêtre de 48 h.
    const rotationSlot=Math.floor(now/maxAge);
-   const fallbackBatchSize=Math.min(6,fallbackPool.length);
-   const fallbackStart=fallbackPool.length?(rotationSlot*fallbackBatchSize)%fallbackPool.length:0;
-   const fallbackSelection=Array.from({length:fallbackBatchSize},(_,index)=>fallbackPool[(fallbackStart+index)%fallbackPool.length]);
+   const feedPricePool=fallbackPool.filter(p=>Number(p.feedPriceValue)>0&&p.feedPriceObservedAt);
+   const selectedPool=feedPricePool.length?feedPricePool:fallbackPool;
+   const fallbackBatchSize=Math.min(6,selectedPool.length);
+   const fallbackStart=selectedPool.length?(rotationSlot*fallbackBatchSize)%selectedPool.length:0;
+   const fallbackSelection=Array.from({length:fallbackBatchSize},(_,index)=>selectedPool[(fallbackStart+index)%selectedPool.length]);
    // Alterne les marchands pour une vitrine variée (sinon un seul flux occupe toute la sélection).
    const byMerchant=new Map();live.forEach(p=>{const k=p.liveMerchant||"";if(!byMerchant.has(k))byMerchant.set(k,[]);byMerchant.get(k).push(p);});
    const mixed=[];const queues=[...byMerchant.values()];
@@ -450,7 +457,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
    }
    status.textContent=live.length
     ?"Offres marchandes TTC récentes, avec date de mise à jour fournie par le marchand. Livraison et disponibilité affichées uniquement lorsqu'elles sont renseignées."
-    :"Sélection de produits avec photos vérifiées. Aucun prix TTC frais et confirmé n'est actuellement disponible dans les flux marchands.";
+    :"Sélection de produits avec photos vérifiées. Les prix de flux sont affichés avec statut et date d'observation lorsqu'ils sont disponibles; Aucun prix TTC frais et confirmé n'est actuellement disponible dans les flux marchands.";
    const fragment=document.createDocumentFragment();
    chosen.forEach(product=>{
     const card=document.createElement("article");card.className="pm-history-card pm-discovery-card";
@@ -470,10 +477,20 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
      const checkedDate=product.liveCheckedAt?new Date(String(product.liveCheckedAt).replace(" ","T")):null;
      const checked=checkedDate&&Number.isFinite(checkedDate.getTime())?checkedDate.toLocaleDateString("fr-FR"):"date non précisée";
      note.textContent=euroFormat.format(product.livePrice)+" chez "+product.liveMerchant+" · "+taxLabel+" · "+shippingLabel+" · "+stockLabel+" · prix marchand daté du "+checked;
+    }else if(Number(product.feedPriceValue)>0){
+     const euroFormat=new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"});
+     const taxLabel=product.feedPriceTaxVerified?"TVA confirmée par la source":"TVA non confirmée";
+     const shippingKnown=product.shippingPriceValue!==null&&product.shippingPriceValue!==undefined&&Number.isFinite(Number(product.shippingPriceValue))&&Number(product.shippingPriceValue)>=0;
+     const shippingLabel=shippingKnown?"Livraison "+euroFormat.format(Number(product.shippingPriceValue)):"Livraison non renseignée";
+     const availability=String(product.availability||"").toLowerCase().replace(/[\s_]+/g,"-");
+     const stockLabel=availability==="in-stock"||availability==="available"?"Stock indiqué : disponible":availability==="out-of-stock"?"Stock indiqué : indisponible":"Stock non renseigné";
+     const observedDate=product.feedPriceObservedAt?new Date(String(product.feedPriceObservedAt).replace(" ","T")):null;
+     const observed=observedDate&&Number.isFinite(observedDate.getTime())?observedDate.toLocaleDateString("fr-FR"):"date d'observation non précisée";
+     note.textContent=euroFormat.format(Number(product.feedPriceValue))+" · prix du flux "+(product.feedPriceSource||product.merchant||"marchand")+" · "+taxLabel+" · "+shippingLabel+" · "+stockLabel+" · observation du flux "+observed+" · date individuelle du prix non fournie";
     }else{
      note.textContent="Sélection produit · découvrez les offres en boutique.";
     }
-    const link=document.createElement("a");link.className="pm-discovery-link";link.href=safeUrl(product.liveUrl||product.sourceUrl);link.target="_blank";link.rel="sponsored nofollow noopener noreferrer";link.textContent=Number(product.livePrice)>0?"Voir l’offre chez "+(product.liveMerchant||"le marchand")+" ↗":"Découvrir chez le marchand ↗";
+    const link=document.createElement("a");link.className="pm-discovery-link";link.href=safeUrl(product.liveUrl||product.sourceUrl);link.target="_blank";link.rel="sponsored nofollow noopener noreferrer";link.textContent=Number(product.livePrice)>0?"Voir l’offre chez "+(product.liveMerchant||"le marchand")+" ↗":Number(product.feedPriceValue)>0?"Vérifier le prix chez "+(product.merchant||"le marchand")+" ↗":"Découvrir chez le marchand ↗";
     card.append(img,brand,title,note,link);fragment.append(card);
    });
    list.replaceChildren(fragment);
