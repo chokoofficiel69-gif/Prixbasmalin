@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-11-30T16:03:32.823Z",
+  "fetched_at": "2026-12-01T14:28:41.772Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 28,
-  "pending_advertisers_detected": 21,
+  "joined_advertisers_checked": 29,
+  "pending_advertisers_detected": 19,
   "joined_advertisers": [
     {
       "id": "22619",
@@ -94,6 +94,10 @@
       "name": "Imou FR"
     },
     {
+      "id": "123894",
+      "name": "Goodwheel FR"
+    },
+    {
       "id": "124120",
       "name": "PRM Coupons Couture FR"
     },
@@ -124,21 +128,21 @@
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 28,
-    "pending_advertisers_detected": 21,
+    "joined_advertisers_checked": 29,
+    "pending_advertisers_detected": 19,
     "additional_authorized_offers_imported": 25000,
-    "products": 22532,
+    "products": 22597,
     "merchant_offers": 25000,
-    "merchants": 18,
-    "brands": 332,
-    "products_with_gtin": 16864,
-    "products_with_mpn": 14226,
-    "products_with_brand_mpn": 14205,
+    "merchants": 19,
+    "brands": 405,
+    "products_with_gtin": 17012,
+    "products_with_mpn": 14422,
+    "products_with_brand_mpn": 14401,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 16001,
-    "offers_with_availability": 17395,
+    "offers_with_shipping": 16008,
+    "offers_with_availability": 17402,
     "offers_with_tax_included": 0,
-    "products_other_category": 935,
+    "products_other_category": 1099,
     "offers_fresh_last_48h": 0,
     "offers_missing_timestamp": 25000,
     "offers_stale": 0,
