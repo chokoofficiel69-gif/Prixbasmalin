@@ -39,6 +39,65 @@ def out(label, url):
 
 GUIDES = [
     {
+        "slug": "guide-velo-electrique-choisir",
+        "title": "Quel vélo électrique choisir ? | Prix Bas Malin",
+        "h1": "Quel vélo électrique choisir ? Pliant, urbain ou VTT",
+        "description": "Vélo électrique pliant, urbain ou VTT : autonomie réelle, batterie, moteur, poids, freins et règles en France. Le guide pour bien choisir son VAE.",
+        "eyebrow": "Guide d'achat · Mobilité",
+        "crumb": ("Idées cadeaux", "/idees-cadeaux/"),
+        "lead": "Un vélo électrique peut remplacer la voiture ou les transports pour la plupart des trajets du quotidien. Mais entre un modèle pliant pour le train, un vélo urbain et un VTT électrique, les besoins n'ont rien à voir. Voici les critères qui comptent vraiment avant d'acheter.",
+        "sections": [
+            ("1. Quel type de vélo pour quel usage ?", """<ul class="checklist">
+<li><strong>Pliant</strong> : idéal si vous prenez le train ou le métro, ou si vous rangez le vélo dans un petit appartement. Petites roues, moins confortable sur les longues distances.</li>
+<li><strong>Urbain (VTC)</strong> : le plus polyvalent pour aller au travail, avec garde-boue, porte-bagages et éclairage.</li>
+<li><strong>VTT électrique</strong> : pour les chemins et les fortes pentes, avec suspensions et pneus larges, mais plus lourd.</li>
+<li><strong>Cargo</strong> : pour transporter des enfants ou des courses, encombrant mais très pratique.</li>
+</ul>"""),
+            ("2. Batterie et autonomie : lisez entre les lignes", """<p>L'autonomie annoncée est mesurée dans des conditions idéales. En réalité, elle baisse avec le froid, les côtes, le poids du cycliste et le niveau d'assistance utilisé. Comptez souvent 30 à 50 % de moins que le chiffre annoncé en usage hivernal ou vallonné.</p>
+<p>Regardez la capacité de la batterie en <strong>Wh</strong> (wattheures) : c'est le vrai réservoir. Vérifiez aussi qu'elle est <strong>amovible</strong> pour la recharger chez vous, et que la marque vend des batteries de rechange.</p>"""),
+            ("3. Moteur, freins et poids", """<p>Le <strong>moteur dans la roue arrière</strong> est simple et abordable, idéal en ville. Le <strong>moteur pédalier</strong> (au centre) donne une assistance plus naturelle et grimpe mieux les côtes, mais coûte plus cher. Préférez les <strong>freins à disque</strong>, plus efficaces sous la pluie, surtout hydrauliques. Enfin, vérifiez le <strong>poids</strong> si vous devez porter le vélo dans des escaliers : beaucoup de modèles dépassent 20 kg.</p>"""),
+            ("4. Ce que dit la loi en France", """<p>Un vélo à assistance électrique (VAE) doit respecter trois règles : un moteur de <strong>250 W</strong> de puissance nominale maximum, une assistance qui <strong>se coupe à 25 km/h</strong>, et une assistance qui ne fonctionne <strong>que si l'on pédale</strong>. Au-delà, c'est un cyclomoteur, avec immatriculation, assurance et casque homologué obligatoires.</p>
+<div class="tip"><strong>Bon à savoir :</strong> des aides à l'achat existent parfois au niveau de l'État, de la région ou de la commune. Renseignez-vous avant d'acheter, certaines doivent être demandées dans un délai précis après l'achat.</div>"""),
+            ("5. Où acheter et comparer", f"""<p>Privilégiez une marque qui assure le <strong>service après-vente</strong> et vend des <strong>pièces détachées</strong> en France. Notre partenaire {out("Fiido", awin("85523"))} propose notamment des vélos électriques pliants et urbains. Vous pouvez aussi comparer les {out("vélos électriques pliants", amazon("vélo électrique pliant"))} et les {out("vélos électriques urbains", amazon("vélo électrique ville"))}.</p>"""),
+            ("6. Les pièges à éviter", """<ol class="checklist">
+<li><strong>Se fier à l'autonomie annoncée</strong> sans regarder les Wh de la batterie.</li>
+<li><strong>Acheter un modèle non conforme</strong> (plus de 25 km/h ou accélérateur sans pédaler) : il n'est pas autorisé sur la voie publique comme un vélo.</li>
+<li><strong>Oublier l'antivol</strong> : prévoyez un bon antivol en U ou une chaîne homologuée.</li>
+<li><strong>Négliger le SAV</strong> : une batterie ou un moteur introuvable, et le vélo devient inutilisable.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("Quelle autonomie pour un vélo électrique ?", "Elle dépend de la batterie (en Wh), du terrain, de la météo et du niveau d'assistance. En pratique, prévoyez une marge de 30 à 50 % sous l'autonomie annoncée."),
+            ("Faut-il une assurance pour un vélo électrique ?", "Pour un VAE conforme (250 W, 25 km/h, assistance au pédalage), l'assurance n'est pas obligatoire, mais une responsabilité civile et une assurance vol sont recommandées."),
+            ("Vélo pliant ou vélo urbain ?", "Pliant si vous combinez avec le train ou le métro, ou si la place manque. Urbain pour les trajets plus longs et plus de confort."),
+        ],
+        "links": [("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Vélos électriques sur Amazon", amazon("vélo électrique")), ("Boutique Fiido", awin("85523"))],
+    },
+    {
+        "slug": "guide-camera-surveillance-choisir",
+        "title": "Quelle caméra de surveillance choisir ? | Prix Bas Malin",
+        "h1": "Quelle caméra de surveillance Wi-Fi choisir pour la maison ?",
+        "description": "Caméra intérieure ou extérieure, résolution, vision nocturne, détection, stockage local ou cloud, vie privée : le guide pour choisir sa caméra Wi-Fi.",
+        "eyebrow": "Guide d'achat · Maison connectée",
+        "crumb": ("Maison & déco", "/maison-deco.html"),
+        "lead": "Une caméra Wi-Fi permet de surveiller son logement, un animal ou l'entrée depuis son téléphone. Mais entre la résolution, le stockage des vidéos et le respect de la vie privée, il y a quelques pièges à éviter. Voici l'essentiel pour bien choisir.",
+        "sections": [
+            ("1. Intérieur ou extérieur ?", """<p>Une caméra <strong>intérieure</strong> est souvent motorisée (elle pivote pour suivre un mouvement) et se branche sur une prise. Une caméra <strong>extérieure</strong> doit résister à la pluie et à la poussière : vérifiez l'indice <strong>IP65 ou plus</strong>. Pour l'extérieur sans prise à proximité, il existe des modèles sur batterie ou avec panneau solaire.</p>"""),
+            ("2. Image : résolution et vision nocturne", """<p>La <strong>résolution 2K</strong> (ou plus) permet de mieux distinguer un visage ou un détail qu'une caméra Full HD. La <strong>vision nocturne</strong> infrarouge filme en noir et blanc dans le noir ; certains modèles proposent la vision nocturne en couleur grâce à un projecteur intégré. Un <strong>grand angle</strong> couvre plus de surface avec une seule caméra.</p>"""),
+            ("3. Détection intelligente et alertes", """<p>Une simple détection de mouvement déclenche des alertes pour un rideau qui bouge ou un chat qui passe. La <strong>détection de personnes</strong> (voire de véhicules ou d'animaux) réduit fortement les fausses alertes. Vérifiez aussi la présence d'un <strong>micro et d'un haut-parleur</strong> pour parler à distance, et d'une <strong>sirène</strong> pour dissuader.</p>"""),
+            ("4. Où sont stockées les vidéos ?", """<p>Deux possibilités : le <strong>stockage local</strong> sur carte microSD, sans abonnement, ou le <strong>cloud</strong>, pratique si la caméra est volée mais souvent payant chaque mois. Le meilleur choix : un modèle qui accepte une carte microSD, avec le cloud en option.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> avant d'acheter, regardez le prix de l'abonnement cloud sur un an. Une caméra bon marché peut finir par coûter cher.</div>"""),
+            ("5. Vie privée : les règles à connaître", """<p>Vous pouvez filmer l'intérieur de votre logement et votre propriété, mais <strong>pas la voie publique ni le terrain de vos voisins</strong>. Si une personne travaille chez vous (nounou, aide à domicile), elle doit en être informée. Protégez enfin l'accès à la caméra avec un <strong>mot de passe solide</strong> et la double authentification quand elle existe.</p>"""),
+            ("6. Où acheter et comparer", f"""<p>Notre partenaire {out("Imou", awin("122426"))} propose des caméras intérieures et extérieures, avec stockage sur carte microSD possible sans abonnement. Vous pouvez aussi comparer les {out("caméras de surveillance intérieures", amazon("caméra surveillance intérieure wifi"))} et {out("extérieures", amazon("caméra surveillance extérieure wifi"))}.</p>"""),
+        ],
+        "faq": [
+            ("Faut-il un abonnement pour une caméra de surveillance ?", "Pas forcément : de nombreuses caméras enregistrent sur une carte microSD sans abonnement. Le cloud payant est une option pour garder les vidéos en cas de vol de la caméra."),
+            ("Ai-je le droit de filmer devant chez moi ?", "Vous pouvez filmer votre propriété, mais pas la voie publique ni le terrain des voisins. Orientez la caméra en conséquence."),
+            ("Quelle résolution choisir ?", "La 2K offre un bon compromis entre netteté et espace de stockage. La Full HD suffit pour surveiller une pièce ou un animal."),
+        ],
+        "links": [("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Caméras sur Amazon", amazon("caméra surveillance wifi")), ("Boutique Imou", awin("122426"))],
+    },
+    {
         "slug": "guide-quelle-machine-a-cafe-choisir",
         "title": "Quelle machine à café choisir ? | Prix Bas Malin",
         "h1": "Quelle machine à café choisir ? Dosettes, capsules, broyeur ou expresso",
@@ -140,9 +199,9 @@ GUIDES = [
             ("3. Maison et déco : faire plaisir sans se tromper", f"""<p>Linge de lit de qualité, plaid, bougies parfumées, petits meubles ou objets de décoration : ces cadeaux plaisent à presque tout le monde, à condition de rester sobre dans les couleurs. Préférez les matières naturelles (coton, lin, laine) et les tons neutres, faciles à intégrer dans n'importe quel intérieur.</p>
 <p>Idées à comparer : {out("plaids", amazon("plaid"))}, {out("linge de lit", amazon("parure de lit coton"))}, {out("bougies parfumées", amazon("bougie parfumée"))}, {out("lampes d'ambiance", amazon("lampe d'ambiance"))}.</p>"""),
             ("4. Sécurité de la maison : la caméra connectée", f"""<p>Une caméra Wi-Fi permet de surveiller son logement, un animal ou l'entrée depuis son téléphone. Les critères qui comptent : la <strong>résolution</strong> (2K ou plus pour lire une plaque ou un visage), la <strong>vision nocturne</strong>, la <strong>détection de personnes</strong> (qui évite les alertes inutiles) et le <strong>stockage</strong> : carte microSD locale ou abonnement cloud. Pour l'extérieur, vérifiez l'indice d'étanchéité (IP65 ou plus).</p>
-<p>Notre partenaire {out("Imou", awin("122426"))} propose des caméras intérieures et extérieures, avec stockage local possible sans abonnement.</p>"""),
+<p>Notre partenaire {out("Imou", awin("122426"))} propose des caméras intérieures et extérieures, avec stockage local possible sans abonnement. Tous les critères sont dans notre <a href="/guide-camera-surveillance-choisir.html">guide caméra de surveillance</a>.</p>"""),
             ("5. Mobilité : le vélo électrique, gros cadeau à plusieurs", f"""<p>Pour un cadeau commun, le vélo électrique change vraiment le quotidien. Regardez l'<strong>autonomie réelle</strong> (souvent inférieure à l'annonce en hiver ou en côte), le <strong>poids</strong> si le vélo doit monter des escaliers, le type de <strong>cadre</strong> (pliant pour le train ou l'appartement) et la disponibilité des <strong>pièces détachées</strong>. En France, un vélo à assistance électrique doit couper l'assistance à 25 km/h.</p>
-<p>Notre partenaire {out("Fiido", awin("85523"))} propose notamment des modèles pliants et urbains.</p>"""),
+<p>Notre partenaire {out("Fiido", awin("85523"))} propose notamment des modèles pliants et urbains. Voir aussi notre <a href="/guide-velo-electrique-choisir.html">guide vélo électrique</a>.</p>"""),
             ("6. Les pièges à éviter à Noël", """<ol class="checklist">
 <li><strong>Commander trop tard</strong> : vérifiez la date de livraison garantie avant le 24 décembre.</li>
 <li><strong>Oublier le ticket cadeau</strong> : beaucoup de boutiques prolongent le délai de retour pour les achats de fin d'année, mais pas toutes.</li>
