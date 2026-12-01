@@ -12,3 +12,9 @@
 .pm-related-links a{display:block;padding:10px 12px;border-radius:10px;background:#162235;color:#ffd2b0;text-decoration:none;font-weight:700}
 .pm-related-links a:hover,.pm-related-links a:focus-visible{background:#1d2c44;color:#fff}
 @media(max-width:640px){.pm-related-links{margin:14px 12px 0}}
+
+/* Bouton flottant « Soutenir » (page /soutenir.html, Tipeee) */
+.pm-tip-fab{position:fixed;right:12px;bottom:max(16px,env(safe-area-inset-bottom));z-index:260;display:inline-flex;align-items:center;gap:4px;padding:10px 14px;border-radius:999px;background:#ff7a1a;color:#fff!important;font:800 14px/1 Inter,system-ui,sans-serif;text-decoration:none!important;box-shadow:0 6px 18px #0007}
+.pm-tip-fab:hover{background:#ff8f3d}
+body:has(.pm-old-bottom) .pm-tip-fab{bottom:calc(92px + env(safe-area-inset-bottom))}
+@media print{.pm-tip-fab{display:none}}

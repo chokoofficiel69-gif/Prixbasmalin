@@ -20,5 +20,16 @@ class SoutenirPageTest(unittest.TestCase):
         self.assertEqual(len(re.findall(r'class="pm-soutien"', home)), 1)
 
 
+    def test_floating_support_button_on_every_public_page(self):
+        skip = {"stats.html", "verification.html", "maquette-noire.html", "design-accueil-v2.html"}
+        missing = [
+            str(p.relative_to(ROOT)) for p in ROOT.rglob("*.html")
+            if "node_modules" not in p.parts and not p.name.startswith("google") and p.name not in skip
+            and "pm-tip-fab" not in p.read_text(encoding="utf-8")
+        ]
+        self.assertEqual(missing, [])
+        self.assertIn("pm-tip-fab", (ROOT / "scripts/partials/site-footer.html").read_text(encoding="utf-8"))
+
+
 if __name__ == "__main__":
     unittest.main()
