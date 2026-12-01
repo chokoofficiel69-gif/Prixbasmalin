@@ -169,6 +169,21 @@ class HomeShowcaseTests(unittest.TestCase):
             self.assertIn(marker, text)
         self.assertNotIn('giftRail.innerHTML=rotated.map(giftCard).join("")', text)
 
+    def test_home_hero_cta_changes_with_the_season(self):
+        page = (ROOT / "index.html").read_text(encoding="utf-8")
+        for marker in ('id="pm-seasonal-cta"',
+                       'const seasonalCta={',
+                       'noel:{href:"/guide-cadeaux-noel-2026.html"',
+                       '"nouvel-an":{href:"/guide-cadeaux.html"',
+                       'hiver:{href:"/guide-cadeaux.html"',
+                       'printemps:{href:"/idees-cadeaux/"',
+                       'ete:{href:"/idees-cadeaux/"',
+                       'rentree:{href:"/guides.html"',
+                       'halloween:{href:"/idees-cadeaux/"',
+                       'cta.href=selected.href;',
+                       'cta.textContent=selected.label;'):
+            self.assertIn(marker, page)
+
     def test_seasonal_theme_uses_paris_calendar_and_preserves_brand(self):
         page = (ROOT / "index.html").read_text(encoding="utf-8")
         for marker in ('id="pm-seasonal-theme-style"', 'id="pm-seasonal-theme-script"',
