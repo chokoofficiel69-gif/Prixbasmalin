@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-01T15:46:49.382Z",
+  "fetched_at": "2026-12-01T16:51:35.744Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
@@ -142,7 +142,7 @@
     "offers_with_shipping": 16006,
     "offers_with_availability": 17400,
     "offers_with_tax_included": 0,
-    "products_other_category": 1098,
+    "products_other_category": 1097,
     "offers_fresh_last_48h": 0,
     "offers_missing_timestamp": 25000,
     "offers_stale": 0,
