@@ -39,6 +39,47 @@ def out(label, url):
 
 GUIDES = [
     {
+        "slug": "guide-quelle-machine-a-cafe-choisir",
+        "title": "Quelle machine à café choisir ? | Prix Bas Malin",
+        "h1": "Quelle machine à café choisir ? Dosettes, capsules, broyeur ou expresso",
+        "description": "Machine à dosettes, à capsules, à grain avec broyeur ou expresso manuelle : coût par tasse, entretien, goût. Le guide pour choisir la bonne machine à café.",
+        "eyebrow": "Guide d'achat · Cuisine",
+        "crumb": ("Maison & déco", "/maison-deco.html"),
+        "lead": "Le prix d'une machine à café se joue surtout après l'achat : une machine bon marché peut coûter très cher en capsules, et une machine plus chère peut faire économiser chaque année. Voici comment choisir selon votre consommation, votre goût et le temps que vous voulez y passer.",
+        "sections": [
+            ("Les 4 grandes familles en un coup d'œil", """<div class="tablewrap"><table><thead><tr><th>Type</th><th>Pour qui ?</th><th>Coût par tasse</th></tr></thead><tbody>
+<tr><td>Capsules</td><td>Une à deux tasses par jour, sans effort ni nettoyage.</td><td>Le plus élevé</td></tr>
+<tr><td>Dosettes souples</td><td>Café long, budget serré à l'achat.</td><td>Moyen</td></tr>
+<tr><td>Expresso broyeur (automatique)</td><td>Gros buveurs, amateurs de café en grain fraîchement moulu.</td><td>Le plus bas</td></tr>
+<tr><td>Expresso manuelle (bras)</td><td>Passionnés qui aiment préparer et ajuster leur café.</td><td>Bas</td></tr>
+</tbody></table></div>"""),
+            ("1. Comptez le coût par tasse, pas seulement le prix de la machine", """<p>Le café en grain revient nettement moins cher à la tasse que les capsules. Pour quelqu'un qui boit trois ou quatre cafés par jour, l'écart sur une année peut dépasser le prix d'une machine à broyeur. À l'inverse, pour une tasse de temps en temps, une machine à capsules reste simple et raisonnable.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> multipliez votre nombre de tasses par jour par 365, puis comparez le coût annuel des capsules et du café en grain avant de choisir la machine.</div>"""),
+            ("2. Le goût : ce qui fait vraiment la différence", """<p>Un café moulu juste avant l'extraction garde beaucoup plus d'arômes. C'est le grand avantage des machines à broyeur intégré. Les capsules offrent un résultat régulier, mais le choix dépend de la marque compatible. Regardez aussi la <strong>pression</strong> (15 bars suffisent largement pour un expresso), la possibilité de régler la <strong>mouture</strong> et la <strong>température</strong>.</p>"""),
+            ("3. Lait, cappuccino et latte", """<p>Si vous aimez les boissons lactées, deux options : une <strong>buse vapeur</strong>, qui demande un peu de pratique mais donne une mousse onctueuse, ou un <strong>système automatique</strong> (carafe ou tuyau) qui prépare cappuccino et latte en un bouton, mais qui doit être nettoyé après chaque utilisation.</p>"""),
+            ("4. Entretien et place disponible", """<p>Toutes les machines doivent être <strong>détartrées</strong> régulièrement, surtout dans les régions où l'eau est calcaire. Les machines à broyeur demandent aussi de vider le bac à marc et de rincer le groupe café. Mesurez la place sous les meubles hauts : certaines machines automatiques sont hautes et profondes.</p>"""),
+            ("5. Notre conseil selon votre profil", f"""<ul class="checklist">
+<li><strong>Un café le matin, pas de temps à perdre</strong> : machine à capsules compacte.</li>
+<li><strong>Plusieurs cafés par jour à la maison</strong> : expresso automatique avec broyeur, rentabilisé en quelques années.</li>
+<li><strong>Amateur qui aime préparer son café</strong> : expresso manuelle avec un bon moulin.</li>
+<li><strong>Café nomade (voiture, camping, bureau)</strong> : une machine à expresso portable fait l'affaire.</li>
+</ul>
+<p>Pour comparer : {out("machines à café à grain", amazon("machine à café grain broyeur"))} · {out("machines à capsules", amazon("machine à café capsules"))} · {out("machines expresso manuelles", amazon("machine expresso manuelle"))}.</p>"""),
+            ("6. Les pièges à éviter", """<ol class="checklist">
+<li><strong>Acheter la machine la moins chère sans regarder le prix des capsules</strong>.</li>
+<li><strong>Oublier le détartrage</strong> : une machine entartrée fait un café tiède et s'use plus vite.</li>
+<li><strong>Choisir une machine trop grande</strong> pour le plan de travail.</li>
+<li><strong>Croire qu'une pression très élevée fait un meilleur café</strong> : au-delà de 15 bars, c'est surtout un argument marketing.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("Quelle machine à café est la plus économique à l'usage ?", "Les machines à grain (avec broyeur ou expresso manuelle avec moulin) ont le coût par tasse le plus bas. Les capsules sont les plus chères à l'usage."),
+            ("Faut-il détartrer une machine à café ?", "Oui, régulièrement : en général toutes les quelques semaines à quelques mois selon la dureté de l'eau et l'usage. Suivez les indications du fabricant."),
+            ("Une machine à grain fait-elle un meilleur café ?", "En général oui, car le café est moulu juste avant l'extraction et garde ses arômes. Le résultat dépend aussi du café choisi et des réglages."),
+        ],
+        "links": [("Guide air fryer", "/guide-air-fryer-pas-cher.html"), ("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Machines à café sur Amazon", amazon("machine à café"))],
+    },
+    {
         "slug": "guide-quelle-montre-offrir",
         "title": "Quelle montre offrir à Noël : bien choisir | Prix Bas Malin",
         "h1": "Quelle montre offrir à Noël ? Le guide pour bien choisir",
@@ -95,7 +136,7 @@ GUIDES = [
 <p>Tous nos conseils détaillés sont dans le guide <a href="/guide-quelle-montre-offrir.html">quelle montre offrir à Noël</a>.</p>
 <div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> notez la taille du poignet (ou empruntez discrètement une montre déjà portée) et vérifiez que le bracelet se raccourcit facilement, ou qu'un échange est possible après les fêtes.</div>"""),
             ("2. Cuisine : les appareils qu'on utilise vraiment", f"""<p>Les appareils de cuisine les plus appréciés sont ceux qui font gagner du temps au quotidien : <strong>air fryer</strong> (friteuse sans huile), <strong>multicuiseur</strong>, <strong>robot pâtissier</strong> ou <strong>machine à café</strong>. Avant d'acheter, mesurez la place disponible sur le plan de travail et vérifiez que les pièces passent au lave-vaisselle : un appareil difficile à nettoyer finit au placard.</p>
-<p>Pour l'air fryer, notre <a href="/guide-air-fryer-pas-cher.html">guide complet</a> détaille les bonnes capacités selon la taille du foyer. Vous pouvez aussi comparer les {out("air fryers", amazon("air fryer"))}, les {out("multicuiseurs", amazon("multicuiseur"))} et les {out("robots pâtissiers", amazon("robot pâtissier"))} sur Amazon.</p>"""),
+<p>Pour la machine à café, voyez notre <a href="/guide-quelle-machine-a-cafe-choisir.html">guide machine à café</a> ; pour l'air fryer, notre <a href="/guide-air-fryer-pas-cher.html">guide complet</a> détaille les bonnes capacités selon la taille du foyer. Vous pouvez aussi comparer les {out("air fryers", amazon("air fryer"))}, les {out("multicuiseurs", amazon("multicuiseur"))} et les {out("robots pâtissiers", amazon("robot pâtissier"))} sur Amazon.</p>"""),
             ("3. Maison et déco : faire plaisir sans se tromper", f"""<p>Linge de lit de qualité, plaid, bougies parfumées, petits meubles ou objets de décoration : ces cadeaux plaisent à presque tout le monde, à condition de rester sobre dans les couleurs. Préférez les matières naturelles (coton, lin, laine) et les tons neutres, faciles à intégrer dans n'importe quel intérieur.</p>
 <p>Idées à comparer : {out("plaids", amazon("plaid"))}, {out("linge de lit", amazon("parure de lit coton"))}, {out("bougies parfumées", amazon("bougie parfumée"))}, {out("lampes d'ambiance", amazon("lampe d'ambiance"))}.</p>"""),
             ("4. Sécurité de la maison : la caméra connectée", f"""<p>Une caméra Wi-Fi permet de surveiller son logement, un animal ou l'entrée depuis son téléphone. Les critères qui comptent : la <strong>résolution</strong> (2K ou plus pour lire une plaque ou un visage), la <strong>vision nocturne</strong>, la <strong>détection de personnes</strong> (qui évite les alertes inutiles) et le <strong>stockage</strong> : carte microSD locale ou abonnement cloud. Pour l'extérieur, vérifiez l'indice d'étanchéité (IP65 ou plus).</p>
