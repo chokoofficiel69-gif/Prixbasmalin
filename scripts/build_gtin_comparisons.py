@@ -20,7 +20,12 @@ import html
 import json
 import os
 import re
+import sys
 import unicodedata
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from awin_program_authorization import affiliate_link_enabled, load_joined_ids
 
 UTC = dt.timezone.utc
 DEFAULT_MAX_AGE_HOURS = 48
@@ -141,7 +146,7 @@ def money(value):
     return number if number >= 0 else None
 
 
-def awin_offers(feed):
+def awin_offers(feed, joined_ids=None):
     for product in feed.get("products") or []:
         offers = [o for o in product.get("offers") or [] if isinstance(o, dict)] or [product]
         for offer in offers:
@@ -149,6 +154,9 @@ def awin_offers(feed):
             price = money(offer.get("priceValue"))
             url = str(offer.get("url") or offer.get("sourceUrl") or product.get("sourceUrl") or "")
             if not gtin or not price or not url.startswith("https://"):
+                continue
+            # Une URL Awin n'est commissionnable que si le MID est dans un statut récent et vérifié.
+            if not affiliate_link_enabled(url, joined_ids):
                 continue
             # Seule une date propre à cette offre/fiche peut dater le prix.
             # feedUpdatedAt provient de feed_last_imported : il date le flux, pas le prix du produit.
@@ -302,14 +310,16 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--awin", default="data/awin-products.json")
     parser.add_argument("--rakuten", default="data/rakuten-products.json")
+    parser.add_argument("--awin-status", default="data/awin-sync-status.json")
     parser.add_argument("--output", default="data/gtin-comparisons.json")
     parser.add_argument("--max-age-hours", type=int, default=DEFAULT_MAX_AGE_HOURS)
     args = parser.parse_args()
 
     offers = []
+    joined_ids = load_joined_ids(args.awin_status)
     awin = load(args.awin)
     if awin:
-        offers.extend(awin_offers(awin))
+        offers.extend(awin_offers(awin, joined_ids))
     rakuten = load(args.rakuten)
     if rakuten:
         offers.extend(rakuten_offers(rakuten))
