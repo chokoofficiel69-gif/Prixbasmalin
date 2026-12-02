@@ -3,7 +3,7 @@
  "awin_fetched_at": "2026-12-01T23:04:07.485Z",
  "sheets_period": {
   "from": "2026-10-09",
-  "to": "2026-11-30"
+  "to": "2026-12-01"
  },
  "price_policy": "Les prix listés des flux marchands sont affichés avec la date du flux et « à confirmer » pendant 7 jours (hors marchands HT). Seuls les prix vérifiés exigent une date marchande de moins de 48 h et une TVA TTC explicitement confirmée. Les données PrixTracker sont historiques, jamais des offres en direct.",
  "top": [
@@ -17,27 +17,8 @@
    "image_credit": null,
    "min_price_eur": 128.0,
    "max_price_eur": 161.79,
-   "offer_count": 19,
-   "last_date": "2026-11-29",
-   "price_kind": "historical"
-  },
-  {
-   "id": "manette-switch-pro",
-   "name": "Manette Switch Pro",
-   "brand": "Nintendo",
-   "category": "accessoire-switch",
-   "category_label": "Accessoires Switch",
-   "image": "/assets/produits/manette-switch-pro.jpg",
-   "image_credit": {
-    "author": "Evan-Amos",
-    "license": "Public domain",
-    "file_page": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-BR.jpg",
-    "match": "verifie_visuellement"
-   },
-   "min_price_eur": 49.99,
-   "max_price_eur": 98.28,
-   "offer_count": 19,
-   "last_date": "2026-11-29",
+   "offer_count": 20,
+   "last_date": "2026-11-30",
    "price_kind": "historical"
   },
   {
@@ -55,8 +36,27 @@
    },
    "min_price_eur": 1085.59,
    "max_price_eur": 1369.49,
-   "offer_count": 18,
-   "last_date": "2026-11-29",
+   "offer_count": 20,
+   "last_date": "2026-12-01",
+   "price_kind": "historical"
+  },
+  {
+   "id": "manette-switch-pro",
+   "name": "Manette Switch Pro",
+   "brand": "Nintendo",
+   "category": "accessoire-switch",
+   "category_label": "Accessoires Switch",
+   "image": "/assets/produits/manette-switch-pro.jpg",
+   "image_credit": {
+    "author": "Evan-Amos",
+    "license": "Public domain",
+    "file_page": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-BR.jpg",
+    "match": "verifie_visuellement"
+   },
+   "min_price_eur": 54.99,
+   "max_price_eur": 98.28,
+   "offer_count": 19,
+   "last_date": "2026-11-30",
    "price_kind": "historical"
   },
   {
@@ -75,7 +75,7 @@
    "min_price_eur": 633.22,
    "max_price_eur": 1147.69,
    "offer_count": 16,
-   "last_date": "2026-11-29",
+   "last_date": "2026-12-01",
    "price_kind": "historical"
   },
   {
@@ -86,10 +86,10 @@
    "category_label": "Smartphones",
    "image": "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-iPhone-18-Pro-Max-black-iPhone-18-Pro-black_inline.jpg.large.jpg",
    "image_credit": null,
-   "min_price_eur": 1329.0,
+   "min_price_eur": 1379.0,
    "max_price_eur": 1479.0,
-   "offer_count": 12,
-   "last_date": "2026-11-29",
+   "offer_count": 14,
+   "last_date": "2026-12-01",
    "price_kind": "historical"
   },
   {
@@ -108,7 +108,7 @@
    "min_price_eur": 2319.0,
    "max_price_eur": 3354.85,
    "offer_count": 8,
-   "last_date": "2026-11-29",
+   "last_date": "2026-12-01",
    "price_kind": "historical"
   }
  ],
