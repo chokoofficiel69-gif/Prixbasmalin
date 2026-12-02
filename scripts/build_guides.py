@@ -39,6 +39,42 @@ def out(label, url):
 
 GUIDES = [
     {
+        "slug": "guide-cadeaux-derniere-minute",
+        "title": "Cadeaux de Noël de dernière minute | Prix Bas Malin",
+        "h1": "Cadeaux de Noël de dernière minute : nos idées pour être à l'heure",
+        "description": "Plus que quelques jours avant Noël ? Livraison rapide, retrait en magasin, idées par budget et pièges à éviter : trouvez un vrai cadeau à temps.",
+        "eyebrow": "Guide cadeaux · Dernière minute",
+        "crumb": ("Idées cadeaux", "/idees-cadeaux/"),
+        "lead": "Noël approche et il manque encore un cadeau ? Pas de panique : avec les bons réflexes, on trouve encore un cadeau utile et bien choisi, livré à temps. Voici la méthode, des idées par budget et les pièges à éviter quand on achète dans l'urgence.",
+        "sections": [
+            ("1. Le bon réflexe : vérifier la date de livraison d'abord", """<p>Avant de regarder le prix, regardez la <strong>date de livraison garantie</strong> affichée sur la fiche produit. Elle change selon le vendeur, l'adresse et le mode de livraison. Trois options pour gagner du temps :</p>
+<ul class="checklist">
+<li><strong>La livraison express</strong> : souvent payante, mais elle peut sauver un cadeau. Comparez son coût au prix du produit.</li>
+<li><strong>Le retrait en magasin ou en point relais</strong> : beaucoup d'enseignes proposent de commander en ligne et de récupérer le jour même ou le lendemain.</li>
+<li><strong>Le vendeur expédiant depuis la France</strong> : un produit envoyé de l'étranger peut arriver après les fêtes, même s'il est moins cher.</li>
+</ul>
+<div class="tip"><strong>L'astuce :</strong> si la livraison n'est pas garantie avant le 24 décembre, imprimez une photo du cadeau à glisser sous le sapin : le vrai cadeau arrivera quelques jours plus tard.</div>"""),
+            ("2. Petit budget : les cadeaux qui font plaisir", f"""<p>Un petit prix n'empêche pas de faire plaisir, à condition de viser l'utile ou le gourmand : un <strong>plaid</strong> tout doux, une <strong>bougie parfumée</strong>, un <strong>coffret de thés ou de chocolats</strong>, une <strong>batterie externe</strong>, des <strong>écouteurs</strong> sans fil d'entrée de gamme (voir notre <a href="/guide-ecouteurs-sans-fil-petit-prix.html">guide écouteurs</a>).</p>
+<p>À comparer : {out("plaids", amazon("plaid"))} · {out("coffrets gourmands", amazon("coffret cadeau gourmand"))} · {out("batteries externes", amazon("batterie externe"))}.</p>"""),
+            ("3. Budget moyen : les valeurs sûres", f"""<p>Pour un cadeau plus marquant : un <strong>bijou</strong> simple (voir <a href="/guide-quel-bijou-offrir.html">quel bijou offrir</a>), une <strong>montre</strong> (voir <a href="/guide-quelle-montre-offrir.html">quelle montre offrir</a>), un <strong>air fryer</strong> (voir <a href="/guide-air-fryer-pas-cher.html">notre guide</a>) ou une <strong>machine à café</strong> (voir <a href="/guide-quelle-machine-a-cafe-choisir.html">notre guide</a>).</p>
+<p>À comparer : {out("bijoux", amazon("bijoux femme"))} · {out("montres", amazon("montre"))} · {out("air fryers", amazon("air fryer"))}.</p>"""),
+            ("4. Gros cadeau à plusieurs", """<p>Une console (voir <a href="/guide-quelle-ps5-choisir.html">quelle PS5 choisir</a>), un <a href="/guide-velo-electrique-choisir.html">vélo électrique</a> ou un <a href="/guide-choisir-aspirateur-robot.html">aspirateur robot</a> : en dernière minute, vérifiez surtout le <strong>stock</strong> et la <strong>date de livraison</strong>, car les modèles les plus demandés partent vite en décembre. Consultez aussi <a href="/prix/">l'historique des prix</a> pour éviter de payer une « fausse promo ».</p>"""),
+            ("5. Les cadeaux sans livraison", """<p>Quand il est vraiment trop tard pour une livraison, il reste les cadeaux <strong>dématérialisés</strong> : carte cadeau d'une enseigne que la personne aime, abonnement (musique, vidéo, magazine), place de concert ou de spectacle, bon pour une activité ou un restaurant. Ajoutez un petit mot écrit à la main : c'est ce qui fait la différence.</p>"""),
+            ("6. Les pièges de l'achat en urgence", """<ol class="checklist">
+<li><strong>Payer plus cher sans le voir</strong> : ajoutez les frais de livraison express avant de comparer.</li>
+<li><strong>Les vendeurs inconnus</strong> : sur une marketplace, vérifiez qui vend réellement et ses avis.</li>
+<li><strong>Les fausses réductions</strong> : un prix barré n'est pas une preuve, comparez chez plusieurs marchands.</li>
+<li><strong>Oublier le ticket cadeau</strong> : demandez-le pour permettre un échange après les fêtes.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("Jusqu'à quand peut-on commander pour Noël ?", "Chaque boutique annonce sa propre date limite selon le mode de livraison. Fiez-vous à la date de livraison garantie affichée sur la fiche produit, et privilégiez le retrait en magasin si elle est trop juste."),
+            ("Quel cadeau offrir quand il est trop tard pour la livraison ?", "Une carte cadeau, un abonnement, une place de spectacle ou un bon pour une activité. Vous pouvez aussi offrir une photo imprimée du cadeau commandé, qui arrivera après les fêtes."),
+            ("Peut-on échanger un cadeau acheté en dernière minute ?", "Pour un achat en ligne auprès d'un professionnel, vous disposez en principe de 14 jours de rétractation après réception, et beaucoup de boutiques allongent ce délai pour les fêtes. Vérifiez leurs conditions."),
+        ],
+        "links": [("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Toutes nos idées cadeaux", "/idees-cadeaux/"), ("Idées cadeaux sur Amazon", amazon("idée cadeau noël"))],
+    },
+    {
         "slug": "guide-quel-bijou-offrir",
         "title": "Quel bijou offrir à Noël : bien choisir | Prix Bas Malin",
         "h1": "Quel bijou offrir à Noël ? Le guide pour ne pas se tromper",
@@ -244,7 +280,7 @@ GUIDES = [
             ("5. Mobilité : le vélo électrique, gros cadeau à plusieurs", f"""<p>Pour un cadeau commun, le vélo électrique change vraiment le quotidien. Regardez l'<strong>autonomie réelle</strong> (souvent inférieure à l'annonce en hiver ou en côte), le <strong>poids</strong> si le vélo doit monter des escaliers, le type de <strong>cadre</strong> (pliant pour le train ou l'appartement) et la disponibilité des <strong>pièces détachées</strong>. En France, un vélo à assistance électrique doit couper l'assistance à 25 km/h.</p>
 <p>Notre partenaire {out("Fiido", awin("85523"))} propose notamment des modèles pliants et urbains. Voir aussi notre <a href="/guide-velo-electrique-choisir.html">guide vélo électrique</a>.</p>"""),
             ("6. Les pièges à éviter à Noël", """<ol class="checklist">
-<li><strong>Commander trop tard</strong> : vérifiez la date de livraison garantie avant le 24 décembre.</li>
+<li><strong>Commander trop tard</strong> : vérifiez la date de livraison garantie avant le 24 décembre (et voyez nos <a href="/guide-cadeaux-derniere-minute.html">idées de dernière minute</a>).</li>
 <li><strong>Oublier le ticket cadeau</strong> : beaucoup de boutiques prolongent le délai de retour pour les achats de fin d'année, mais pas toutes.</li>
 <li><strong>Se fier à une fausse promotion</strong> : comparez avec <a href="/prix/">l'historique des prix</a> et chez plusieurs marchands.</li>
 <li><strong>Négliger les frais de port</strong> : sur un petit cadeau, ils peuvent changer le meilleur choix.</li>
