@@ -47,6 +47,23 @@ class BuildRakutenHomeTest(unittest.TestCase):
         out = mod.build({"products": [approved, unapproved]})
         self.assertEqual([p["id"] for p in out["products"]], ["Decathlon National-1"])
 
+    def test_home_rail_deduplicates_repeated_image_urls_without_mutating_the_full_feed(self):
+        items = [
+            product(1, image="https://img.example/shared.jpg"),
+            product(2, image="https://img.example/shared.jpg"),
+            product(3, image="https://img.example/unique.jpg"),
+        ]
+        feed = {"products": items, "source_stats": {"M": {}}}
+        out = mod.build(feed, per_merchant=5)
+        self.assertEqual([p["id"] for p in out["products"]], ["M-1", "M-3"])
+        self.assertEqual(out["source_stats"]["M"]["public_home_products"], 2)
+        self.assertEqual(len(feed["products"]), 3)
+
+    def test_committed_public_home_has_no_duplicate_image_urls(self):
+        data = __import__("json").loads((ROOT / "data" / "rakuten-home.json").read_text(encoding="utf-8"))
+        images = [p.get("image") for p in data["products"]]
+        self.assertEqual(len(images), len(set(images)))
+
     def test_committed_public_home_contains_only_authorized_products(self):
         data = __import__("json").loads((ROOT / "data" / "rakuten-home.json").read_text(encoding="utf-8"))
         self.assertTrue(all(p.get("comparison_authorized") is True for p in data["products"]))
