@@ -45,7 +45,7 @@ jobs:
           import re
           from pathlib import Path
           html = Path("catalogue.html").read_text(encoding="utf-8")
-          scripts = re.findall(r"<script(?:\\s[^>]*)?>(.*?)</script>", html, re.S | re.I)
+          scripts = re.findall(r"<script(?:\s[^>]*)?>(.*?)</script>", html, re.S | re.I)
           target = next((script for script in scripts if "pmAwinJoinedIdsFromStatus" in script), None)
           if target is None:
               raise SystemExit("Script du catalogue contenant le contrôle Awin introuvable.")
