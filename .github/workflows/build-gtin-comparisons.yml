@@ -12,12 +12,16 @@ on:
     branches: [main]
     paths:
       - "scripts/build_gtin_comparisons.py"
+      - "scripts/awin_program_authorization.py"
       - "tests/test_build_gtin_comparisons.py"
+      - "tests/test_awin_program_authorization.py"
       - ".github/workflows/build-gtin-comparisons.yml"
   pull_request:
     paths:
       - "scripts/build_gtin_comparisons.py"
+      - "scripts/awin_program_authorization.py"
       - "tests/test_build_gtin_comparisons.py"
+      - "tests/test_awin_program_authorization.py"
       - ".github/workflows/build-gtin-comparisons.yml"
 
 permissions:
@@ -36,8 +40,10 @@ jobs:
         uses: actions/checkout@v4
         with:
           ref: ${{ github.event_name == 'pull_request' && github.head_ref || 'main' }}
-      - name: Tester le rapprochement strict par GTIN
-        run: python3 -m unittest discover -s tests -p 'test_build_gtin_comparisons.py' -v
+      - name: Tester le rapprochement strict par GTIN et les programmes Awin
+        run: |
+          python3 -m unittest discover -s tests -p 'test_build_gtin_comparisons.py' -v
+          python3 -m unittest discover -s tests -p 'test_awin_program_authorization.py' -v
       - name: Construire les comparaisons à partir des flux autorisés déjà importés
         run: python3 scripts/build_gtin_comparisons.py
       - name: Publier seulement si les comparaisons ont changé
