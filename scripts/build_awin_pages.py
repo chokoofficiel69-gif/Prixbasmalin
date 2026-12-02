@@ -29,6 +29,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from build_seo_pages import date_fr, e, euro, fit_description, fit_title, layout  # noqa: E402
+from awin_program_authorization import affiliate_link_enabled, affiliate_link_status, load_joined_ids  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
 FEED = ROOT / "data" / "awin-catalogue.json"
@@ -64,7 +65,7 @@ def parse_feed_time(value):
     return moment.replace(tzinfo=timezone.utc) if moment.tzinfo is None else moment.astimezone(timezone.utc)
 
 
-def eligible(p, now, feed_fetched_at=None):
+def eligible(p, now, feed_fetched_at=None, joined_ids=None):
     try:
         price = float(p.get("priceValue"))
     except (TypeError, ValueError):
@@ -100,6 +101,8 @@ def eligible(p, now, feed_fetched_at=None):
         "merchant": clean(p.get("merchant")),
         "image": image,
         "url": url,
+        "affiliate_link_enabled": affiliate_link_enabled(url, joined_ids),
+        "affiliate_link_status": affiliate_link_status(url, joined_ids),
         "price": round(price, 2) if price_is_fresh else None,
         "price_date": merchant_time.date().isoformat() if price_is_fresh else None,
         "price_time": merchant_time if price_is_fresh else None,
@@ -145,11 +148,17 @@ def card(p):
             f"Livraison {euro(p['shipping'])}" if p["shipping"] is not None else "Livraison à vérifier")
         price_note += " · " + shipping
     brand = f"{e(p['brand'])} · " if p["brand"] else ""
-    return (f'<a class="card pm-card" href="{e(p["url"])}" target="_blank" rel="sponsored nofollow noopener">'
-            f'<div class="visual"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"></div>'
-            f'<div class="c"><small>{brand}{e(p["merchant"])}</small><b>{e(p["name"])}</b>'
-            f'{price_html}'
-            f'<small>{e(price_note)}</small></div></a>')
+    linked = p.get("affiliate_link_enabled") is True
+    wrapper = (f'<a class="card pm-card" href="{e(p["url"])}" target="_blank" rel="sponsored nofollow noopener">'
+               if linked else '<article class="card pm-card pm-card-unlinked">')
+    link_note = "" if linked else (
+        '<small>Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé</small>'
+    )
+    closing = "</a>" if linked else "</article>"
+    return (wrapper
+            + f'<div class="visual"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"></div>'
+            + f'<div class="c"><small>{brand}{e(p["merchant"])}</small><b>{e(p["name"])}</b>'
+            + f'{price_html}<small>{e(price_note)}</small>{link_note}</div>{closing}')
 
 
 AWIN_MOBILE_CSS = """<style>
@@ -163,6 +172,7 @@ NOTICE = ('<p class="source">Sélection de produits issus des flux Awin accessib
           'Un prix source n’est affiché que si le marchand fournit une date individuelle de mise à jour de moins de 48 h. '
           'Si la TVA n’est pas explicitement confirmée, la mention « TVA non confirmée » apparaît : ce montant ne constitue pas un prix TTC vérifié ni une comparaison multi-marchands. '
           'Les frais de livraison inconnus sont à vérifier. Le prix et la disponibilité peuvent changer : vérifiez-les chez le marchand. '
+          'Les liens Awin sont activés uniquement pour les programmes rejoints dans un statut récent et vérifié ; sinon, la carte reste sans lien affilié. '
           'Liens affiliés : Prix Bas Malin peut percevoir une commission, sans surcoût pour vous.</p>')
 
 
@@ -212,12 +222,12 @@ def index_page(groups):
         f"/{FOLDER}/", body, [("Accueil", "/"), ("Sélection produits", f"/{FOLDER}/")], extra_head=AWIN_MOBILE_CSS)
 
 
-def build(feed, now=None):
+def build(feed, now=None, joined_ids=None):
     if feed.get("image_policy") != IMAGE_POLICY:
         raise ValueError("Flux Awin sans politique d’image marchande vérifiée.")
     now = now or datetime.now(timezone.utc)
     feed_fetched_at = feed.get("fetched_at")
-    rows = [(p.get("category"), eligible(p, now, feed_fetched_at)) for p in feed.get("products") or []]
+    rows = [(p.get("category"), eligible(p, now, feed_fetched_at, joined_ids)) for p in feed.get("products") or []]
     groups = []
     for slug, (label, intro) in CATEGORIES.items():
         items = select([p for cat, p in rows if cat == slug and p])
@@ -238,7 +248,8 @@ def main():
     if feed.get("status") != "ok" or feed.get("image_policy") != IMAGE_POLICY:
         print("Flux Awin non exploitable ou images non vérifiées : pages précédentes conservées.")
         return 0
-    files = build(feed)
+    joined_ids = load_joined_ids()
+    files = build(feed, joined_ids=joined_ids)
     if not files:
         print("Aucun produit Awin récent : pages précédentes conservées.")
         return 0
