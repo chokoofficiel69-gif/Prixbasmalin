@@ -90,5 +90,9 @@ class CatalogueProductCardTests(unittest.TestCase):
         self.assertIn('listedStatusText+" · non classé « meilleur prix »"', self.source)
         self.assertIn('price.textContent=hasVerifiedPrice?money(p.priceValue):listedPrice!==null?money(listedPrice)', self.source)
 
+    def test_unapproved_nicchia_is_not_named_as_public_partner(self):
+        # Nicchia Luxury reste exclu de l'affichage public tant que l'autorisation écrite n'est pas confirmée.
+        self.assertNotIn("<strong>Nicchia Luxury</strong>", self.source)
+
 if __name__ == "__main__":
     unittest.main()
