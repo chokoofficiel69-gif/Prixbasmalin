@@ -77,7 +77,7 @@ function classifyCategory(text) {
   if (/gants? de boxe|boxing gloves|gants? de sport/.test(text)) return "sport";
   if (/baby|toys|toy|toys games|children|bebe|enfant|jouet|puericulture|nursery|kids/.test(text)) return "kids";
   if (/vehicle|automotive|auto|moto|car parts|car accessories|automobile|alcootest|breathalyzer|alcohol tester/.test(text)) return "auto";
-  if (/sock|chaussette|hosiery|collant|culotte|lingerie|underwear|tights|bas de |chausson|vetement|apparel|clothing|shoes|footwear|mode|chaussure|chemise|shirt|sweat|sweatshirt|blouse|veste|jupe|pantalon|robe|t[- ]?shirt|tshirt|polo|fashion|backpack|back pack|rucksack|luggage|travel bag|sac de voyage|valise|bagage|bijou|jewelry|jewellery|earrings?|boucles? d.?oreilles|bague|collier|bracelet|pendentif|gants?|gloves|mittens|fleece|polaire/.test(text)) return "fashion";
+  if (/sock|chaussette|hosiery|collant|culotte|lingerie|underwear|tights|bas de |chausson|vetement|apparel|clothing|shoes|footwear|mode|chaussure|chemise|shirt|sweat|sweatshirt|blouse|veste|jupe|pantalon|robe|t[- ]?shirt|tshirt|polo|fashion|backpack|back pack|rucksack|luggage|travel bag|sac de voyage|sac banane|tote bag|waist bag|fanny pack|valise|bagage|bijou|jewelry|jewellery|earrings?|boucles? d.?oreilles|bague|collier|bracelet|pendentif|gants?|gloves|mittens|fleece|polaire/.test(text)) return "fashion";
   if (/beauty|cosmetic|personal care|health|beaute|soin|parfum|perfume|fragrance|maquillage|makeup|skincare|cosmetique|eau de parfum|eau de toilette|shampoo|shampoing|conditioner|haircare|hair care|cheveux|capillaire|parapharmacie|supplement|nutrition|complement alimentaire|vitamin|vitamine|glucose|glycemie|ketone|cetone|bandelette|lancette|blood sugar|blood glucose|test strips|uric acid|acide urique|massage|masseur|massager|phototherapie|phototherapy|thermotherapy|vibrotherapy|anti[- ]?age|raffermissant|soin visage|eye care/.test(text)) return "beauty";
   if (/home|garden|furniture|kitchen|household|maison|jardin|cuisine|bathroom|bath|salle de bain|soap|lotion dispenser|bathroom accessory|bedding|literie|decoration|deco|home decor|candle|bougie|diffuser|diffuseur|home fragrance|parfum d.?ambiance|wax melt|tool|outil|bricolage|scie|saw|drill|perceuse|encens|incense|sauge|palo santo|fondue|raclette|sandwich.?maker|presse legumes|food processor|appareil de cuisine|kitchen appliance|aide au sommeil|sleep aid|relaxation|aspirateur|vacuum|ventilateur|robinet|faucet|armoire|cave a vin|wine cooler|refrigerateur|frigo|congelateur|chauffage|radiateur|convecteur|heater|convector|heating|climatiseur|humidificateur|dehumidificateur|purificateur|air purifier|attrape.?soleil|feng shui|cristal|ornement|amulette|objet decoratif|porte bonheur|suspension|barbecue|bbq|grill|plancha|balai brosse|broom|dust removal|cleaning brush|pese.?personne|balance pese.?personne|bathroom scale|personal scale|bidet|toilettes?|toilet seat|toilet bowl|accroche.?porte|chevalet de table|produit d.?entretien|lave.?verres|flute|carafe|coupelle|vaisselle|tableware|glassware|porcelaine|hotel supplies|hotel equipment|horeca|restaurant supplies|catering equipment|art de la table|linge de table|sac a linge|service a table|cuillere|fourchette|couteau|couverts|cutlery|set de table|porte.?gobelets|couvercle|planchette|ardoise|accumulateur de froid|gobelet|bocaux|deebot/.test(text)) return "home";
   if (/electronics|electronic|computer|phone|mobile|esim|sim card|data plan|mobile data|roaming|telecom|audio|camera|television|informatique|electronique|video|gaming|laptop|smartphone|casque|ecouteur|smartwatch|smart watch|montre connectee|montre intelligente|wearable/.test(text)) return "tech";
@@ -119,8 +119,8 @@ function categoryFor(row, merchantName = "") {
   if (/fiido technology development/.test(merchant) && metadataCategory === "other") return "sport";
   if (/prm coupons couture/.test(merchant) && metadataCategory === "other") {
     const title = norm([row.product_name, row.title, row.name].join(" "));
-    if (/\b(?:ameublement|rideau|coussin|linge de maison|nappe|decoration|tissu d ameublement)\b/.test(title)) return "home";
-    if (/\b(?:jersey|denim|doublure|popeline|maille|viscose|molleton|drap de laine|mousseline|tulle|lycra|elastane|patron|blouse|veste|robe|pantalon|chemise|jupe|couture|agrafe|agrafes|crochet|crochets|aiguille|aiguilles|fil|fils|fermeture|fermetures|bouton|boutons|ciseaux|canette|canettes|bobine|bobines|mercerie|broderie|machine a coudre|pied presseur|tirette|zip|rivet|oeillet|biais|ruban|passepoil|epingle|epingles|aimant en acier|baleine(?:s)? de col|bouclette de laine|craie|tailleur|de a coudre|brosse.*tissus?|brosse.*laine|colle textile|feutre.*marquage|papier carbone|regle japonaise|regles courbes|regle metallique|confection|porte-mine|marquage sur etiquettes|gommes? de rechange)\b/.test(title)) return "fashion";
+    if (/\b(?:ameublement|rideau|coussin|linge de maison|nappe|decoration|tissu d ameublement|ouate de rembourrage|rembourrage)\b/.test(title)) return "home";
+    if (/\b(?:jersey|denim|doublure|popeline|maille|viscose|molleton|drap de laine|mousseline|tulle|lycra|elastane|patron|blouse|veste|robe|pantalon|chemise|jupe|couture|agrafe|agrafes|crochet|crochets|aiguille|aiguilles|fil|fils|fermeture|fermetures|bouton|boutons|ciseaux|canette|canettes|bobine|bobines|mercerie|broderie|machine a coudre|pied presseur|tirette|zip|rivet|oeillet|biais|ruban|passepoil|epingle|epingles|aimant en acier|baleine(?:s)? de col|bouclette de laine|craie|tailleur|de a coudre|brosse.*tissus?|brosse.*laine|colle textile|feutre.*marquage|feutre.*effacable|papier carbone|papier de soie|regle.*ourlet|reglet(?: en metal)?|renforts? (?:coudes?|genoux)|stretchfix|tissu de protection|ourlet parfait|regle japonaise|regles courbes|regle metallique|confection|porte-mine|marquage sur etiquettes|gommes? de rechange)\b/.test(title)) return "fashion";
   }
   if (metadataCategory !== "other") return metadataCategory;
   // Certains flux Awin placent le nom dans "title" après normalisation CSV.
@@ -711,6 +711,8 @@ function offerFromRow(row, program, advertiser, { allowUnknownAvailability = fal
   if (EXCLUDED_ADVERTISERS.has(String(advertiser))) return null;
   const name = String(row.title || row.product_name || "").trim().replace(/\s+/g, " ");
   const brand = firstField(row, BRAND_FIELDS);
+  const description = String(row.description || row.product_short_description || "").trim();
+  if (norm(brand) === "seel" && /worry[- ]free (?:purchase|protection)/.test(norm([name, description].join(" ")))) return null;
   const gtin = normalizedGtin(row);
   const mpn = normalizedMpn(row);
   const images = imageList(row);
@@ -731,7 +733,7 @@ function offerFromRow(row, program, advertiser, { allowUnknownAvailability = fal
     merchant,
     name,
     brand,
-    description: String(row.description || row.product_short_description || "").trim(),
+    description,
     category: categoryFor(row, program?.name || row.merchant || row.merchant_name || ""),
     product_type: String(row.product_type || row.google_product_category || "").trim(),
     color: String(row.color || row.colour || "").trim(),
@@ -1079,6 +1081,16 @@ async function runSelfTests() {
       aliasOffer.identity !== "gtin:4006381333931") {
     throw new Error("TEST ÉCHEC : les alias EAN-13/GTIN et manufacturer_part_no doivent être reconnus.");
   }
+  const seelProtectionOffer = offerFromRow({
+    title: "Worry-Free Purchase, EUR0.98 / This purchase is backed by Seel’s worry-free protection.",
+    brand: "Seel",
+    description: "This purchase is backed by Seel's worry-free protection.",
+    image_link: "https://cdn.example/seel.png",
+    aw_deep_link: "https://shop.example/seel",
+    price: "0.98 EUR",
+    availability: "in_stock"
+  }, {name:"Imou FR"}, "122426");
+  if (seelProtectionOffer) throw new Error("TEST ÉCHEC : les options de protection Seel ne sont pas des produits comparables.");
   const multiImageOffer = offerFromRow({
     ...aliasRow,
     image_link:"https://cdn.example/one.jpg, https://cdn.example/two.jpg",
@@ -1218,10 +1230,21 @@ async function runSelfTests() {
     [{ title: "Worry-Free Purchase, EUR0.98" }, "other", "Imou FR"],
     [{ title: "Chemise en coton coupe droite" }, "fashion", "Erverte Paris"],
     [{ title: "Sweat blanc Made in France" }, "fashion", "Erverte Paris"],
+    [{ title: "Sac banane L’Essentiel — Bleu" }, "fashion", "Erverte Paris"],
+    [{ title: "Tote bag blanc Made in France" }, "fashion", "Erverte Paris"],
     [{ title: "Brosse double face pour tissus BOHIN" }, "fashion", "PRM Coupons Couture FR"],
     [{ title: "Crayon porte-mine 0,9 mm Bohin avec recharge blanche" }, "fashion", "PRM Coupons Couture FR"],
     [{ title: "Papier carbone Burda rouge et bleu" }, "fashion", "PRM Coupons Couture FR"],
     [{ title: "Dé à coudre classique en laiton nickelé BOHIN" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Feutre effaçable à l’eau BOHIN" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Ouate de rembourrage Vlieseline Dekowatte - 1kg" }, "home", "PRM Coupons Couture FR"],
+    [{ title: "Ourlet Parfait Vlieseline T40 - Blanc" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Papier de soie Burda" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Règle pour ourlet en plastique Bohin" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Réglet en métal 30 cm BOHIN" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Renforts coudes et genoux imitation daim" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Stretchfix Vlieseline" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Tissu de protection Vlieseline Iron-On" }, "fashion", "PRM Coupons Couture FR"],
     [{ title: "Chauffage Atom 316" }, "home", "DREO FR"],
     [{ title: "Bandelettes de test KUG-12 pour la glycemie, l'acide urique et les cetones" }, "beauty", "Sinocare"],
     [{ title: "Article générique sans catégorie" }, "other", "Bonheur de lune"],
