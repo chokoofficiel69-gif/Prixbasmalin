@@ -91,6 +91,16 @@ class GtinComparisonTests(unittest.TestCase):
         product.pop("comparison_authorized")
         self.assertEqual(list(MODULE.rakuten_offers({"products": [product]})), [])
 
+    def test_awin_tracking_offers_require_a_recent_joined_program_status(self):
+        feed = {"products": [{
+            "gtin": "652638010168", "priceValue": 10, "merchant": "A",
+            "name": "Produit test", "brand": "Marque",
+            "sourceUrl": "https://www.awin1.com/pclick.php?p=1&a=2&m=59933",
+        }]}
+        self.assertEqual(len(list(MODULE.awin_offers(feed, {"59933"}))), 1)
+        self.assertEqual(list(MODULE.awin_offers(feed, {"85523"})), [])
+        self.assertEqual(list(MODULE.awin_offers(feed, None)), [])
+
     def test_awin_download_time_is_never_used_as_price_date(self):
         feed = {"products": [{"gtin": "652638010168", "priceValue": 10, "merchant": "A", "name": "x",
                               "sourceUrl": "https://a.example", "fetchedAt": "2026-11-13T04:50:30Z"}]}
