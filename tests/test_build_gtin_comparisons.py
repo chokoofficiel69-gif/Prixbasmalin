@@ -72,7 +72,7 @@ class GtinComparisonTests(unittest.TestCase):
         self.assertEqual(MODULE.gtin14("652638010168"), "00652638010168")
 
     def test_rakuten_tax_status_requires_snapshot_confirmation(self):
-        product = {"gtin": "652638010168", "priceValue": 360, "sourceUrl": "https://click.linksynergy.com/x",
+        product = {"gtin": "4006381333931", "priceValue": 360, "sourceUrl": "https://click.linksynergy.com/x",
                    "merchant": "Nicchia Luxury", "priceTaxStatus": "included", "sourceCreatedAt": "2026-11-13T03:00:00Z",
                    "comparison_authorized": True}
         unverified = list(MODULE.rakuten_offers({"products": [product]}))
