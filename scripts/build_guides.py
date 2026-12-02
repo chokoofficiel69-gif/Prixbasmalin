@@ -39,6 +39,47 @@ def out(label, url):
 
 GUIDES = [
     {
+        "slug": "guide-quel-bijou-offrir",
+        "title": "Quel bijou offrir à Noël : bien choisir | Prix Bas Malin",
+        "h1": "Quel bijou offrir à Noël ? Le guide pour ne pas se tromper",
+        "description": "Or, argent ou acier, taille de bague, longueur de collier, allergies : les critères simples pour offrir le bon bijou à Noël, sans se tromper.",
+        "eyebrow": "Guide cadeaux · Bijoux",
+        "crumb": ("Idées cadeaux", "/idees-cadeaux/"),
+        "lead": "Un bijou est un cadeau qui se garde toute une vie, à condition de choisir le bon métal, la bonne taille et un style que la personne portera vraiment. Voici les repères simples pour bien choisir, même sans s'y connaître.",
+        "sections": [
+            ("1. Le métal : or, argent, plaqué ou acier ?", """<p>Le métal décide du prix, de la durée de vie et du confort :</p>
+<ul class="checklist">
+<li><strong>Or 18 carats (poinçon 750)</strong> : 75 % d'or pur, ne s'oxyde pas, se garde toute une vie. C'est le choix des grandes occasions.</li>
+<li><strong>Or 9 carats (375)</strong> : moins cher et plus résistant aux rayures, mais moins riche en or.</li>
+<li><strong>Argent 925</strong> : bon rapport qualité-prix, mais il noircit avec le temps ; un chiffon spécial suffit à le raviver.</li>
+<li><strong>Plaqué or</strong> : une fine couche d'or sur un autre métal ; joli et abordable, mais la couche finit par s'user.</li>
+<li><strong>Acier inoxydable</strong> : très solide, ne noircit pas, idéal pour un usage quotidien et un petit budget.</li>
+</ul>
+<div class="tip"><strong>L'astuce :</strong> regardez la couleur des bijoux que la personne porte déjà (doré, argenté, rosé) et restez dans la même teinte.</div>"""),
+            ("2. Attention aux allergies", """<p>Certaines personnes réagissent au <strong>nickel</strong>, souvent présent dans les bijoux fantaisie. Si vous avez un doute, choisissez de l'or, de l'argent 925, de l'acier inoxydable chirurgical ou du titane, et cherchez la mention <strong>« sans nickel »</strong> ou « hypoallergénique ». C'est particulièrement important pour les boucles d'oreilles.</p>"""),
+            ("3. La bonne taille : bague, collier, bracelet", """<p><strong>Bague</strong> : en France, la taille correspond au tour de doigt en millimètres (par exemple taille 52 = 52 mm). Empruntez discrètement une bague déjà portée et mesurez son diamètre intérieur, ou choisissez un modèle <strong>ajustable</strong>.</p>
+<p><strong>Collier</strong> : 40 à 45 cm tombent à la base du cou (le plus courant pour une femme), 50 à 60 cm tombent sur le torse (plus courant pour un homme ou pour porter sur un pull).</p>
+<p><strong>Bracelet</strong> : comptez le tour de poignet plus 1 à 2 cm pour être à l'aise. Les modèles avec chaînette d'extension évitent les erreurs.</p>"""),
+            ("4. Quel bijou pour qui ?", f"""<p><strong>Pour une femme</strong> : les boucles d'oreilles puces, le collier fin avec pendentif ou le bracelet jonc sont des valeurs sûres, faciles à porter tous les jours.</p>
+<p><strong>Pour un homme</strong> : chaîne en acier ou en argent, gourmette, bracelet en cuir ou chevalière. Une belle <a href="/guide-quelle-montre-offrir.html">montre</a> reste aussi un grand classique.</p>
+<p><strong>Pour un enfant ou un ado</strong> : privilégiez l'argent ou l'acier, résistants et sans risque d'allergie, et un fermoir solide.</p>
+<p>Pour comparer : {out("bijoux femme sur Amazon", amazon("bijoux femme"))} · {out("bijoux homme sur Amazon", amazon("bijoux homme"))} · {out("colliers en argent 925", amazon("collier argent 925"))}.</p>"""),
+            ("5. Gravure, écrin et présentation", """<p>Une <strong>gravure</strong> (initiales, date, petit mot) rend le bijou unique, mais un bijou gravé n'est en général <strong>ni repris ni échangé</strong> : soyez sûr de la taille avant. Vérifiez aussi que le bijou est livré dans un <strong>écrin</strong> : la présentation fait partie du cadeau.</p>"""),
+            ("6. Les pièges à éviter", """<ol class="checklist">
+<li><strong>Confondre « doré » et « or »</strong> : seul le poinçon (750, 585, 375) garantit de l'or massif.</li>
+<li><strong>Les fausses réductions</strong> : une « remise de 70 % » sur un bijou est rarement réelle. Comparez chez plusieurs vendeurs.</li>
+<li><strong>Oublier le ticket cadeau</strong> : demandez si l'échange de taille est possible après les fêtes.</li>
+<li><strong>Commander trop tard</strong> : vérifiez la date de livraison garantie avant le 24 décembre.</li>
+</ol>"""),
+        ],
+        "faq": [
+            ("Comment connaître la taille de bague sans demander ?", "Empruntez une bague qu'elle porte au même doigt et mesurez son diamètre intérieur, ou posez-la sur un baguier en bijouterie. À défaut, choisissez un modèle ajustable."),
+            ("L'argent 925 noircit-il ?", "Oui, l'argent s'oxyde au contact de l'air et de la peau. Un simple chiffon de nettoyage pour argent lui rend son éclat. L'acier inoxydable, lui, ne noircit pas."),
+            ("Un bijou plaqué or est-il un bon cadeau ?", "Oui pour un petit budget ou un bijou de mode, mais la couche d'or s'use avec le temps. Pour un bijou qu'on garde toute une vie, préférez l'or massif (poinçon 750 ou 375)."),
+        ],
+        "links": [("Quelle montre offrir", "/guide-quelle-montre-offrir.html"), ("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Bijoux sur Amazon", amazon("bijoux"))],
+    },
+    {
         "slug": "guide-velo-electrique-choisir",
         "title": "Quel vélo électrique choisir ? | Prix Bas Malin",
         "h1": "Quel vélo électrique choisir ? Pliant, urbain ou VTT",
@@ -192,7 +233,7 @@ GUIDES = [
         "sections": [
             ("1. Une montre : le cadeau qui se garde des années", f"""<p>Une montre reste l'un des rares cadeaux qu'on porte tous les jours pendant des années. Pour bien choisir, regardez d'abord le <strong>diamètre du boîtier</strong> (autour de 36 mm pour un poignet fin, 40 mm et plus pour un poignet large), puis le <strong>verre</strong> : le verre saphir résiste bien mieux aux rayures que le verre minéral. Vérifiez enfin l'<strong>étanchéité</strong> : 3 ATM supporte les éclaboussures, 10 ATM permet de nager.</p>
 <p>Les montres suisses à quartz offrent un excellent compromis : précises, sans entretien et faciles à offrir. Notre partenaire {out("Jowissa", awin("59933"))}, horloger suisse, propose des modèles femme et homme, dont des bracelets interchangeables pratiques pour varier les styles.</p>
-<p>Tous nos conseils détaillés sont dans le guide <a href="/guide-quelle-montre-offrir.html">quelle montre offrir à Noël</a>.</p>
+<p>Tous nos conseils détaillés sont dans le guide <a href="/guide-quelle-montre-offrir.html">quelle montre offrir à Noël</a>. Vous hésitez avec un bijou ? Voyez notre guide <a href="/guide-quel-bijou-offrir.html">quel bijou offrir à Noël</a>.</p>
 <div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> notez la taille du poignet (ou empruntez discrètement une montre déjà portée) et vérifiez que le bracelet se raccourcit facilement, ou qu'un échange est possible après les fêtes.</div>"""),
             ("2. Cuisine : les appareils qu'on utilise vraiment", f"""<p>Les appareils de cuisine les plus appréciés sont ceux qui font gagner du temps au quotidien : <strong>air fryer</strong> (friteuse sans huile), <strong>multicuiseur</strong>, <strong>robot pâtissier</strong> ou <strong>machine à café</strong>. Avant d'acheter, mesurez la place disponible sur le plan de travail et vérifiez que les pièces passent au lave-vaisselle : un appareil difficile à nettoyer finit au placard.</p>
 <p>Pour la machine à café, voyez notre <a href="/guide-quelle-machine-a-cafe-choisir.html">guide machine à café</a> ; pour l'air fryer, notre <a href="/guide-air-fryer-pas-cher.html">guide complet</a> détaille les bonnes capacités selon la taille du foyer. Vous pouvez aussi comparer les {out("air fryers", amazon("air fryer"))}, les {out("multicuiseurs", amazon("multicuiseur"))} et les {out("robots pâtissiers", amazon("robot pâtissier"))} sur Amazon.</p>"""),

@@ -177,6 +177,8 @@ CSS = """<style id="pm-showcase-style">
 .pmx-card li.b b{color:#ff3b30}
 .pmx-go{margin-top:auto;display:flex;justify-content:center;align-items:center;min-height:40px;border-radius:10px;background:linear-gradient(100deg,var(--o2),var(--o));color:#fff!important;font-weight:850;text-decoration:none;font-size:14px}
 .pmx-ban{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.pmx-noel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.pmx-noel a{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:14px;background:linear-gradient(140deg,#1a2230,#2a1a10);border:1px solid #5a3412;color:#fff;text-decoration:none}.pmx-noel b{font-size:15px}.pmx-noel small{color:#c9d3e0;font-size:12px}.pmx-noel a:hover{border-color:#ff7a1a}
+@media(max-width:1000px){.pmx-noel{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:560px){.pmx-noel{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .pmx-b{position:relative;display:flex;flex-direction:column;justify-content:center;min-height:150px;padding:16px 18px;border-radius:14px;overflow:hidden;text-decoration:none;color:#fff;border:1px solid var(--line)}
 .pmx-b.c1{background:linear-gradient(110deg,#5a1030,#2a0a18)}.pmx-b.c2{background:linear-gradient(110deg,#0f2550,#0a1430)}.pmx-b.c3{background:linear-gradient(110deg,#4a2a12,#24140a)}
 .pmx-b img{position:absolute;right:0;top:0;width:52%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
@@ -405,6 +407,8 @@ def build_block():
 {hero}
 <section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tout le comparateur →</a><small>Les produits les plus suivis, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
 <div class="pmx-rail pmx-offers">{"".join(offer_card(p) for p in top)}</div></section>
+<section class="pmx-sec" aria-labelledby="pmx-noel-t"><div class="pmx-head"><h2 id="pmx-noel-t">🎄 Guides cadeaux de <span>Noël</span></h2><a href="/guides.html">Tous les guides →</a><small>Les bons critères pour offrir sans se tromper</small></div>
+<div class="pmx-noel"><a href="/guide-cadeaux-noel-2026.html"><b>🎁 Idées cadeaux 2026</b><small>Les cadeaux qui font plaisir</small></a><a href="/guide-quel-bijou-offrir.html"><b>💍 Quel bijou offrir ?</b><small>Or, argent, tailles</small></a><a href="/guide-quelle-montre-offrir.html"><b>⌚ Quelle montre offrir ?</b><small>Taille, quartz, bracelet</small></a><a href="/guide-quelle-machine-a-cafe-choisir.html"><b>☕ Machine à café</b><small>Capsules, grains, filtre</small></a><a href="/guide-quelle-ps5-choisir.html"><b>🎮 Quelle PS5 choisir ?</b><small>Slim, Digital ou Pro</small></a><a href="/guide-velo-electrique-choisir.html"><b>🚲 Vélo électrique</b><small>Autonomie, poids, cadre</small></a></div></section>
 <section class="pmx-sec" aria-labelledby="pmx-cats-t"><div class="pmx-head"><h2 id="pmx-cats-t">Nos grandes <span>catégories</span></h2><a href="/catalogue.html">Voir tout le catalogue →</a></div>
 <div class="pmx-rail pmx-cats">{cats}</div></section>
 {partner_section()}
