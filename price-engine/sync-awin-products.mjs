@@ -56,7 +56,7 @@ function currentSalePrice(row, now) {
 }
 function imageValues(value) {
   const items = Array.isArray(value) ? value : [value];
-  return items.flatMap(item => String(item || "").split(/(?:[|;]|\\s*,\\s*(?=https?:\\/\\/))/i))
+  return items.flatMap(item => String(item || "").split(/(?:[|;]|\s*,\s*(?=https?:\/\/))/i))
     .map(item => item.trim()).filter(Boolean);
 }
 function imageList(row) {
@@ -109,10 +109,10 @@ function categoryFor(row, merchantName = "") {
   // Pour les autres références sans catégorie source, ne classer que les familles identifiables dans le catalogue officiel.
   if (/imou/.test(merchant)) {
     const title = norm([row.product_name, row.title, row.name].join(" "));
-    if (/\\bsmart plug\\b/.test(title)) return "tech";
+    if (/\bsmart plug\b/.test(title)) return "tech";
     if (metadataCategory === "other") {
-      if (/\\b(?:rv\\d+|robot vacuum|vacuum|aspirateur)\\b/.test(title)) return "home";
-      if (/\\b(?:aov|ranger|cruiser|bullet|cell|cue|doorbell|sonnette|camera|cam|ptz|license key|protect service|pet feeder|smart pet feeder|smart lock|smart doorbell|smart sensor|sensor|capteur|smart hub|nvr|micro sd|sd card|memory card|carte memoire|carte micro sd)\\b/.test(title)) return "tech";
+      if (/\b(?:rv\d+|robot vacuum|vacuum|aspirateur)\b/.test(title)) return "home";
+      if (/\b(?:aov|ranger|cruiser|bullet|cell|cue|doorbell|sonnette|camera|cam|ptz|license key|protect service|pet feeder|smart pet feeder|smart lock|smart doorbell|smart sensor|sensor|capteur|smart hub|nvr|micro sd|sd card|memory card|carte memoire|carte micro sd)\b/.test(title)) return "tech";
     }
   }
   // Le catalogue officiel Fiido est consacré aux vélos électriques et à leurs pièces/accessoires.
