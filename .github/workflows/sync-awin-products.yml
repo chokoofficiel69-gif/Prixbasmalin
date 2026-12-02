@@ -18,7 +18,10 @@ on:
       - "index.html"
       - "tests/test_seo_pages.py"
       - "scripts/build_awin_pages.py"
+      - "scripts/awin_program_authorization.py"
       - "tests/test_awin_pages.py"
+      - "tests/test_awin_program_authorization.py"
+      - "tests/test_catalogue_affiliate_authorization.py"
       - ".github/workflows/sync-awin-products.yml"
 
 permissions:
@@ -103,6 +106,8 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_awin_gift_images.py' -v
           python3 -m unittest discover -s tests -p 'test_seo_pages.py' -v
           python3 -m unittest discover -s tests -p 'test_awin_pages.py' -v
+          python3 -m unittest discover -s tests -p 'test_awin_program_authorization.py' -v
+          python3 -m unittest discover -s tests -p 'test_catalogue_affiliate_authorization.py' -v
           python3 -m unittest discover -s tests -p 'test_home_showcase.py' -v
       - name: Enregistrer le catalogue s'il a changé
         id: save
