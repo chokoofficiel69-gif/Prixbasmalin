@@ -6631,7 +6631,7 @@ function render(){
       amazonButton.removeAttribute("href");
       amazonButton.setAttribute("aria-disabled","true");
       amazonButton.tabIndex=-1;
-      amazonButton.textContent="Programme non rejoint · lien affilié désactivé";
+      amazonButton.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé";
     }
     amazonButton.rel="noopener noreferrer sponsored";
     amazonButton.setAttribute("aria-label","Voir "+p.name+" chez "+(p.merchant||"le marchand"));
@@ -6679,7 +6679,7 @@ function render(){
       if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true){
         const disabled=document.createElement("small");
         disabled.className="pm-c2-offer-cta pm-c2-offer-cta-disabled";
-        disabled.textContent="Programme non rejoint · lien affilié désactivé";
+        disabled.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé";
         offer.append(left,mid,disabled);
       }else{
         const link=document.createElement("a");link.className="pm-c2-offer-cta";link.href=p.sourceUrl;link.target="_blank";link.rel="noopener noreferrer sponsored";link.textContent="Voir l’offre";
