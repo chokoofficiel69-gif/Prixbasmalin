@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-02T19:29:41.959Z",
+  "fetched_at": "2026-12-02T20:46:19.849Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
@@ -134,7 +134,7 @@
     "products": 22600,
     "merchant_offers": 25000,
     "merchants": 19,
-    "brands": 419,
+    "brands": 421,
     "products_with_gtin": 17134,
     "products_with_mpn": 14117,
     "products_with_brand_mpn": 14096,
