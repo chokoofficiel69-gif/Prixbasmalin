@@ -13,7 +13,7 @@ def product(i, merchant="M", price=10, regular=None, created="2026-11-10T00:00:0
         "id": f"{merchant}-{i}", "name": f"Produit {i:03d}", "merchant": merchant, "priceValue": price,
         "comparison_authorized": True,
         "regularPriceValue": regular, "priceTaxStatus": "included", "sourceCreatedAt": created,
-        "image": "https://img.example/x.jpg", "sourceUrl": "https://click.linksynergy.com/link?x=" + str(i),
+        "image": f"https://img.example/{merchant.replace(' ', '-').lower()}-{i}.jpg", "sourceUrl": "https://click.linksynergy.com/link?x=" + str(i),
         "desc": "longue description",
     }
     p.update(extra)
