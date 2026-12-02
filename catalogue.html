@@ -6047,9 +6047,33 @@ function pmAwinPriceIsFresh(value,now=Date.now()){
   const age=now-updatedAt;
   return Number.isFinite(updatedAt)&&age>=-5*60*1000&&age<=48*60*60*1000;
 }
+function pmAwinJoinedIdsFromStatus(status){
+  const at=Date.parse(String(status&&status.fetched_at||"")),age=Date.now()-at;
+  if(!status||status.status!=="ok"||status.programmes_check_status!=="verified"||
+     !Array.isArray(status.joined_advertisers)||!Number.isFinite(at)||
+     age< -5*60*1000||age>72*60*60*1000)return new Set();
+  return new Set(status.joined_advertisers.filter(item=>item&&/^\\d+$/.test(String(item.id||""))).map(item=>String(item.id)));
+}
+let pmAwinJoinedIds=new Set();
+const pmAwinJoinedIdsReady=fetch("/data/awin-sync-status.json",{cache:"no-store"})
+  .then(response=>response.ok?response.json():null)
+  .catch(()=>null)
+  .then(status=>{pmAwinJoinedIds=pmAwinJoinedIdsFromStatus(status);return pmAwinJoinedIds;});
+function pmAwinLinkAllowed(url,joinedIds=pmAwinJoinedIds){
+  try{
+    const parsed=new URL(String(url||""),location.origin);
+    if(parsed.protocol!=="https:")return false;
+    if(["awin1.com","www.awin1.com"].includes(parsed.hostname.toLowerCase())){
+      const mid=parsed.searchParams.get("m")||parsed.searchParams.get("awinmid")||"";
+      return /^\\d+$/.test(mid)&&joinedIds instanceof Set&&joinedIds.has(mid);
+    }
+    return true;
+  }catch{return false;}
+}
 async function pmLoadAwinCatalogue(){
   const setStatus=()=>{};
   try{
+    const joinedIds=await pmAwinJoinedIdsReady;
     let feed=null;
     try{
       const compactResponse=await fetch("/data/awin-catalogue.json",{cache:"no-cache"});
@@ -6098,6 +6122,7 @@ async function pmLoadAwinCatalogue(){
         imageKind:product.imageKind||"merchant_feed",
         imageStatus:product.imageStatus||"authorized_feed_image",
         isAwinProduct:true,
+        affiliateLinkEnabled:pmAwinLinkAllowed(product.sourceUrl,joinedIds),
         merchantUpdatedAt:merchantUpdatedAt||null,
         // Seul un prix TTC confirmé et daté par le marchand est exploitable comme offre actuelle.
         priceStatus,
@@ -6135,6 +6160,7 @@ async function pmLoadAwinCatalogue(){
           existing.availability=product.availability||"unknown";
           existing.feedFetchedAt=product.feedFetchedAt||null;
         }
+        if(existing.isAwinProduct===true)existing.affiliateLinkEnabled=product.affiliateLinkEnabled;
         // Les visuels du flux affilié autorisé remplacent les photos génériques,
         // sans toucher au nom, au lien, au prix ni aux autres données de la fiche.
         const currentImage=String(existing.image||"");
@@ -6167,11 +6193,13 @@ async function pmLoadAwinCatalogue(){
         image:product.image,
         offers:sourceOffers.map(offer=>{
           const checkedAt=offer.merchantUpdatedAt||offer.checked_at||"";
+          const url=String(offer.url||offer.sourceUrl||product.sourceUrl||"");
+          const linkAllowed=pmAwinLinkAllowed(url,joinedIds);
           return {
             merchant:offer.merchant,
             price_eur:Number(offer.priceValue),
             shipping_price_eur:offer.shippingPriceValue===null||offer.shippingPriceValue===undefined?null:Number(offer.shippingPriceValue),
-            url:offer.url,
+            url:linkAllowed?url:"",
             checked_at:checkedAt,
             currency:"EUR",
             price_tax_status:offer.priceTaxStatus==="included"||offer.price_tax_status==="included"?"included":"unspecified",
@@ -6190,6 +6218,7 @@ async function pmLoadAwinCatalogue(){
 }
 async function pmLoadHomeDealsPreview(){
   try{
+    const joinedIds=await pmAwinJoinedIdsReady;
     const response=await fetch("/data/home-deals.json",{cache:"no-cache"});
     if(!response.ok)return;
     const feed=await response.json();
@@ -6216,6 +6245,7 @@ async function pmLoadHomeDealsPreview(){
         imageKind:"merchant_feed",imageStatus:"authorized_feed_image",
         imageVerifiedAt:gift.image_verified_at||gift.image_checked_at||null,
         imageProvenance:gift.image_provenance,isDiscoveryProduct:true,isAwinProduct:true,
+        affiliateLinkEnabled:pmAwinLinkAllowed(url,joinedIds),
         feedFetchedAt:feed.awin_fetched_at||null
       });
       known.add(gift.id);
@@ -6329,6 +6359,7 @@ function render(){
       const currency=String(offer.currency||offer.currencyCode||(product.isAwinProduct?"EUR":"")).toUpperCase();
       const url=offer.url||offer.product_url||"";
       const merchant=String(offer.merchant||offer.merchant_name||offer.retailer||"").trim();
+      if(product.isAwinProduct===true&&!pmAwinLinkAllowed(url,pmAwinJoinedIds))return;
       if(!merchant||!Number.isFinite(base)||base<=0||currency!=="EUR"||taxStatus!=="included"||!pmAwinPriceIsFresh(checkedAt)||!/^https:\/\//i.test(String(url||"")))return;
       merchants.add(merchant.toLocaleLowerCase("fr"));
     });
@@ -6338,7 +6369,8 @@ function render(){
     const base=Number(product.priceValue);
     const hasPrice=product.priceStatus==="fresh"&&
       (product.priceTaxStatus==="included"||product.price_tax_status==="included")&&
-      Number.isFinite(base)&&base>0&&pmAwinPriceIsFresh(product.merchantUpdatedAt||"");
+      Number.isFinite(base)&&base>0&&pmAwinPriceIsFresh(product.merchantUpdatedAt||"")&&
+      (product.isAwinProduct!==true||product.affiliateLinkEnabled===true);
     const shippingKnown=hasPrice&&product.shippingPriceValue!==null&&product.shippingPriceValue!==undefined&&
       Number.isFinite(Number(product.shippingPriceValue))&&Number(product.shippingPriceValue)>=0;
     const merchantCount=pmVerifiedMerchantCount(product);
@@ -6586,10 +6618,21 @@ function render(){
       :"Prix TTC confirmé par le marchand le "+priceDateText+".";
     const amazonButton=document.createElement("a");
     amazonButton.className="offer pm-c2-cta";
+    const merchantLinkAllowed=p.isAwinProduct!==true||p.affiliateLinkEnabled===true;
     amazonButton.textContent=(hasVerifiedPrice||listedPrice!==null?"Voir l’offre chez ":"Vérifier le prix chez ")+(p.merchant||"le marchand")+" ↗";
-    amazonButton.href=sheet?sheetUrl:p.sourceUrl;
-    if(sheet)amazonButton.textContent="Comparer les "+sheet.offer_count+" offres →";
-    amazonButton.target=sheet?"_self":"_blank";
+    if(sheet){
+      amazonButton.href=sheetUrl;
+      amazonButton.textContent="Comparer les "+sheet.offer_count+" offres →";
+      amazonButton.target="_self";
+    }else if(merchantLinkAllowed){
+      amazonButton.href=p.sourceUrl;
+      amazonButton.target="_blank";
+    }else{
+      amazonButton.removeAttribute("href");
+      amazonButton.setAttribute("aria-disabled","true");
+      amazonButton.tabIndex=-1;
+      amazonButton.textContent="Programme non rejoint · lien affilié désactivé";
+    }
     amazonButton.rel="noopener noreferrer sponsored";
     amazonButton.setAttribute("aria-label","Voir "+p.name+" chez "+(p.merchant||"le marchand"));
     // Seules les offres marchandes fraîches, explicitement TTC et liées à une fiche directe entrent dans le tableau.
@@ -6605,7 +6648,7 @@ function render(){
       const url=offer.url||offer.product_url||"";
       const merchant=String(offer.merchant||offer.merchant_name||offer.retailer||"").trim();
       const currency=String(offer.currency||offer.currencyCode||(p.isAwinProduct?"EUR":"")).toUpperCase();
-      return Boolean(merchant)&&Number.isFinite(base)&&base>0&&currency==="EUR"&&taxStatus==="included"&&pmAwinPriceIsFresh(checkedAt)&&/^https:\/\//i.test(String(url||""));
+      return Boolean(merchant)&&Number.isFinite(base)&&base>0&&currency==="EUR"&&taxStatus==="included"&&pmAwinPriceIsFresh(checkedAt)&&/^https:\/\//i.test(String(url||""))&&(p.isAwinProduct!==true||pmAwinLinkAllowed(url,pmAwinJoinedIds));
     }):[];
     const rows=feedOffers.map(offer=>{
       const base=Number(offer.priceValue??offer.price_eur);
@@ -6633,9 +6676,17 @@ function render(){
       const mid=document.createElement("div");mid.className="pm-c2-offer-merchant";
       const shop=document.createElement("b");shop.textContent=p.merchant||"Marchand";mid.append(shop);
       if(shippingValue===0){const free=document.createElement("small");free.textContent="🚚 Livraison gratuite";mid.append(free);}
-      const link=document.createElement("a");link.className="pm-c2-offer-cta";link.href=p.sourceUrl;link.target="_blank";link.rel="noopener noreferrer sponsored";link.textContent="Voir l’offre";
-      link.setAttribute("aria-label","Voir l’offre "+(p.merchant||"du marchand"));
-      offer.append(left,mid,link);offerList.append(offer);
+      if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true){
+        const disabled=document.createElement("small");
+        disabled.className="pm-c2-offer-cta pm-c2-offer-cta-disabled";
+        disabled.textContent="Programme non rejoint · lien affilié désactivé";
+        offer.append(left,mid,disabled);
+      }else{
+        const link=document.createElement("a");link.className="pm-c2-offer-cta";link.href=p.sourceUrl;link.target="_blank";link.rel="noopener noreferrer sponsored";link.textContent="Voir l’offre";
+        link.setAttribute("aria-label","Voir l’offre "+(p.merchant||"du marchand"));
+        offer.append(left,mid,link);
+      }
+      offerList.append(offer);
     }else if(!rows.length&&sheet){
       // Tableau multi-marchands issu des relevés PrixTracker datés (fiche produit complète via le lien).
       sheet.offers.slice(0,3).forEach((o,index)=>{
@@ -7370,7 +7421,7 @@ async function pmLoadRakutenCatalogue(){
     const age=Date.now()-generated;
     const fresh=Number.isFinite(generated)&&age>=-5*60*1000&&age<=48*60*60*1000;
     const taxStatusVerified=feed.priceTaxStatusVerified===true;
-    const products=feed.products.filter(p=>p&&p.id&&p.name&&/^https:\/\//i.test(String(p.image||""))&&/^https:\/\/click\.linksynergy\.com\//i.test(String(p.sourceUrl||""))&&Number.isFinite(Number(p.priceValue))&&Number(p.priceValue)>0);
+    const products=feed.products.filter(p=>p&&p.comparison_authorized===true&&p.id&&p.name&&/^https:\/\//i.test(String(p.image||""))&&/^https:\/\/click\.linksynergy\.com\//i.test(String(p.sourceUrl||""))&&Number.isFinite(Number(p.priceValue))&&Number(p.priceValue)>0);
     const known=new Set(productData.map(p=>p.id));
     products.forEach(p=>{
       if(known.has(p.id))return;
