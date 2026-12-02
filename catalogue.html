@@ -6052,7 +6052,7 @@ function pmAwinJoinedIdsFromStatus(status){
   if(!status||status.status!=="ok"||status.programmes_check_status!=="verified"||
      !Array.isArray(status.joined_advertisers)||!Number.isFinite(at)||
      age< -5*60*1000||age>72*60*60*1000)return new Set();
-  return new Set(status.joined_advertisers.filter(item=>item&&/^\\d+$/.test(String(item.id||""))).map(item=>String(item.id)));
+  return new Set(status.joined_advertisers.filter(item=>item&&/^\d+$/.test(String(item.id||""))).map(item=>String(item.id)));
 }
 let pmAwinJoinedIds=new Set();
 const pmAwinJoinedIdsReady=fetch("/data/awin-sync-status.json",{cache:"no-store"})
@@ -6065,7 +6065,7 @@ function pmAwinLinkAllowed(url,joinedIds=pmAwinJoinedIds){
     if(parsed.protocol!=="https:")return false;
     if(["awin1.com","www.awin1.com"].includes(parsed.hostname.toLowerCase())){
       const mid=parsed.searchParams.get("m")||parsed.searchParams.get("awinmid")||"";
-      return /^\\d+$/.test(mid)&&joinedIds instanceof Set&&joinedIds.has(mid);
+      return /^\d+$/.test(mid)&&joinedIds instanceof Set&&joinedIds.has(mid);
     }
     return true;
   }catch{return false;}
