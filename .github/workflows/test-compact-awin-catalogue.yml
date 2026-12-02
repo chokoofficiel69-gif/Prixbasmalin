@@ -5,6 +5,9 @@ on:
     branches: [perf/compact-awin-catalogue-feed]
     paths:
       - "catalogue.html"
+      - "scripts/awin_program_authorization.py"
+      - "tests/test_catalogue_affiliate_authorization.py"
+      - "tests/test_awin_program_authorization.py"
       - "scripts/build_awin_catalogue.mjs"
       - "scripts/build_awin_catalogue.test.mjs"
       - ".github/workflows/test-compact-awin-catalogue.yml"
@@ -12,6 +15,9 @@ on:
   pull_request:
     paths:
       - "catalogue.html"
+      - "scripts/awin_program_authorization.py"
+      - "tests/test_catalogue_affiliate_authorization.py"
+      - "tests/test_awin_program_authorization.py"
       - "scripts/build_awin_catalogue.mjs"
       - "scripts/build_awin_catalogue.test.mjs"
       - ".github/workflows/test-compact-awin-catalogue.yml"
@@ -33,6 +39,22 @@ jobs:
         run: |
           node --check scripts/build_awin_catalogue.mjs
           node --test scripts/build_awin_catalogue.test.mjs
+      - name: Vérifier le JavaScript intégré au catalogue et les autorisations Awin
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("catalogue.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script(?:\s[^>]*)?>(.*?)</script>", html, re.S | re.I)
+          target = next((script for script in scripts if "pmAwinJoinedIdsFromStatus" in script), None)
+          if target is None:
+              raise SystemExit("Script du catalogue contenant le contrôle Awin introuvable.")
+          Path("/tmp/catalogue-inline.js").write_text(target, encoding="utf-8")
+          PY
+          node --check /tmp/catalogue-inline.js
+          python3 -m unittest discover -s tests -p 'test_catalogue_affiliate_authorization.py' -v
+          python3 -m unittest discover -s tests -p 'test_awin_program_authorization.py' -v
+
       - name: Construire le flux compact depuis le vrai snapshot Awin
         run: node scripts/build_awin_catalogue.mjs
       - name: Vérifier la cohérence du flux compact réel

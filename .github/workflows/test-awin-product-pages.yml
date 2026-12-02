@@ -5,7 +5,10 @@ on:
     branches: ["**"]
     paths:
       - "scripts/build_awin_pages.py"
+      - "scripts/awin_program_authorization.py"
       - "tests/test_awin_pages.py"
+      - "tests/test_awin_program_authorization.py"
+      - "tests/test_catalogue_affiliate_authorization.py"
       - ".github/workflows/sync-awin-products.yml"
       - ".github/workflows/test-awin-product-pages.yml"
       - "data/awin-products.json"
@@ -13,7 +16,10 @@ on:
   pull_request:
     paths:
       - "scripts/build_awin_pages.py"
+      - "scripts/awin_program_authorization.py"
       - "tests/test_awin_pages.py"
+      - "tests/test_awin_program_authorization.py"
+      - "tests/test_catalogue_affiliate_authorization.py"
       - ".github/workflows/sync-awin-products.yml"
       - ".github/workflows/test-awin-product-pages.yml"
       - "data/awin-products.json"
@@ -51,6 +57,11 @@ jobs:
 
       - name: Tester les liens Amazon directs et les fiches produits déjà suivies
         run: python3 -m unittest discover -s tests -p 'test_amazon_direct_links.py' -v
+
+      - name: Tester l'autorisation des liens Awin et du catalogue public
+        run: |
+          python3 -m unittest discover -s tests -p 'test_awin_program_authorization.py' -v
+          python3 -m unittest discover -s tests -p 'test_catalogue_affiliate_authorization.py' -v
 
       - name: Vérifier le snapshot réel sans confondre import et mise à jour du prix
         run: |

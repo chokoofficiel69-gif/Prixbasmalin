@@ -22,6 +22,7 @@ from urllib.parse import quote, urlencode
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_chrome import CONSENT_SCRIPT, CSS_LINK, header_html  # noqa: E402  (en-tête commun)
 import amazon_links  # noqa: E402  (liens Amazon directs, ASIN fournis par le propriétaire)
+from awin_program_authorization import affiliate_link_enabled, load_joined_ids  # noqa: E402
 
 AMAZON_ASINS = amazon_links.load()
 
@@ -551,16 +552,25 @@ def gift_items(deals, lo, hi, limit=36, now=None):
     return out
 
 
-def gift_card(p):
+def gift_card(p, joined_ids=None):
     shipping = p.get("shipping_eur")
     shipping_label = "Livraison gratuite" if shipping == 0 else (
         f"Livraison {euro(shipping)}" if isinstance(shipping, (int, float)) and not isinstance(shipping, bool) else "Livraison à confirmer"
     )
-    return (f'<a class="card pm-card" href="{e(p["url"])}" target="_blank" rel="sponsored nofollow noopener"><div class="visual"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"></div>'
-            f'<div class="c"><small>{e(p.get("merchant") or "")}</small><b>{e(p["name"])}</b><strong>Prix TTC confirmé : {euro(p["price_eur"])}</strong><small>Relevé marchand du {date_fr(p["price_date"])} · {e(shipping_label)}</small></div></a>')
+    linked = affiliate_link_enabled(p.get("url"), joined_ids)
+    wrapper = (f'<a class="card pm-card" href="{e(p["url"])}" target="_blank" rel="sponsored nofollow noopener">'
+               if linked else '<article class="card pm-card pm-card-unlinked">')
+    link_note = "" if linked else (
+        '<small>Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé</small>'
+    )
+    closing = "</a>" if linked else "</article>"
+    return (wrapper
+            + f'<div class="visual"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"></div>'
+            + f'<div class="c"><small>{e(p.get("merchant") or "")}</small><b>{e(p["name"])}</b>'
+            + f'<strong>Prix TTC confirmé : {euro(p["price_eur"])}</strong><small>Relevé marchand du {date_fr(p["price_date"])} · {e(shipping_label)}</small>{link_note}</div>{closing}')
 
 
-def gift_page(slug, label, items, all_budgets):
+def gift_page(slug, label, items, all_budgets, joined_ids=None):
     links = " · ".join(
         f'<a href="/idees-cadeaux/{s}.html">{e(l.replace("Idées cadeaux ", ""))}</a>'
         for s, l, _, _, other_items in all_budgets if s != slug and other_items
@@ -571,16 +581,16 @@ def gift_page(slug, label, items, all_budgets):
     body = f"""<section class="panel"><h1>{e(label)}</h1>
 <p>{len(items)} produits avec prix TTC explicitement confirmé et date marchande de moins de 48 h. Dernière date marchande de la sélection : {date_fr(latest) if latest else 'non disponible'}. Les prix peuvent évoluer et la livraison doit être vérifiée chez le marchand.</p>
 <p>Autres budgets : {links}</p>
-<div class="grid pm-cards">{''.join(gift_card(p) for p in items)}</div></section>
+<div class="grid pm-cards">{''.join(gift_card(p, joined_ids) for p in items)}</div></section>
 <p class="source">Offres issues des flux marchands autorisés ; chaque prix affiché est daté et déclaré TTC. Liens affiliés : Prix Bas Malin peut percevoir une commission, sans surcoût pour vous.</p>"""
     return layout(fit_title(f"{label} : prix TTC vérifiés | Prix Bas Malin", f"{label} | Prix Bas Malin", label),
                   fit_description(f"{label} : {len(items)} produits avec prix TTC confirmé et date marchande de moins de 48 h. À vérifier chez le marchand."),
                   f"/idees-cadeaux/{slug}.html", body, [("Accueil", "/"), ("Idées cadeaux", "/idees-cadeaux/"), (label, f"/idees-cadeaux/{slug}.html")])
 
 
-def gift_index(budgets_with_items):
+def gift_index(budgets_with_items, joined_ids=None):
     sections = "".join(
-        f'<section class="panel"><h2><a style="color:inherit" href="/idees-cadeaux/{s}.html">{e(l)}</a></h2><div class="grid pm-cards">{"".join(gift_card(p) for p in items[:6])}</div>'
+        f'<section class="panel"><h2><a style="color:inherit" href="/idees-cadeaux/{s}.html">{e(l)}</a></h2><div class="grid pm-cards">{"".join(gift_card(p, joined_ids) for p in items[:6])}</div>'
         f'<p><a href="/idees-cadeaux/{s}.html">Voir les {len(items)} idées →</a></p></section>'
         for s, l, _, _, items in budgets_with_items if items
     )
@@ -817,6 +827,7 @@ def build():
     sheets = sheets_data["products"]
     period = sheets_data["dataset_period"]
     deals = json.loads(DEALS.read_text(encoding="utf-8")) if DEALS.exists() else {"gifts": []}
+    joined_ids = load_joined_ids()
     ai_guides = load_ai_guides()
     files = {}
     for p in sheets:
@@ -838,8 +849,8 @@ def build():
         budgets.append((slug, label, lo, hi, items))
     for slug, label, lo, hi, items in budgets:
         if items:
-            files[f"idees-cadeaux/{slug}.html"] = gift_page(slug, label, items, budgets)
-    files["idees-cadeaux/index.html"] = gift_index(budgets)
+            files[f"idees-cadeaux/{slug}.html"] = gift_page(slug, label, items, budgets, joined_ids)
+    files["idees-cadeaux/index.html"] = gift_index(budgets, joined_ids)
     return files
 
 

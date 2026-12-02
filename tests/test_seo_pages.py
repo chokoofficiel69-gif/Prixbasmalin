@@ -174,6 +174,24 @@ class SeoPagesTests(unittest.TestCase):
         self.assertIn("Prix TTC confirmé", card)
         self.assertIn("Relevé marchand du", card)
 
+    def test_gift_cards_only_activate_awin_links_for_joined_programmes(self):
+        item = {
+            "name": "Parfum vérifié", "merchant": "Marchand Awin",
+            "price_eur": 25.0, "price_date": "2026-12-02T18:00:00Z",
+            "image": "https://img.example/product.jpg",
+            "url": "https://www.awin1.com/pclick.php?p=1&a=2&m=59933",
+            "shipping_eur": None,
+        }
+        unjoined = seo.gift_card({**item, "url": item["url"].replace("m=59933", "m=105475")}, joined_ids={"59933"})
+        self.assertIn("Programme Awin non rejoint ou statut non vérifié", unjoined)
+        self.assertNotIn('href="https://www.awin1.com/pclick.php', unjoined)
+        self.assertNotIn(item["url"], unjoined)
+
+        joined = seo.gift_card(item, joined_ids={"59933"})
+        self.assertIn('href="https://www.awin1.com/pclick.php', joined)
+        self.assertIn('rel="sponsored nofollow noopener"', joined)
+        self.assertNotIn("Programme Awin non rejoint", joined)
+
     def test_gift_index_explains_when_no_verified_offer_exists(self):
         page = seo.gift_index([("moins-de-30-euros", "Idées cadeaux moins de 30 €", 0, 30, [])])
         self.assertIn("Aucune offre avec prix TTC confirmé", page)
