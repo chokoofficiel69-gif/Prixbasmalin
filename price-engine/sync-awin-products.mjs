@@ -54,11 +54,22 @@ function currentSalePrice(row, now) {
   if (Number.isFinite(end) && now > end) return null;
   return sale;
 }
+function imageValues(value) {
+  const items = Array.isArray(value) ? value : [value];
+  return items.flatMap(item => String(item || "").split(/(?:[|;]|\s*,\s*(?=https?:\/\/))/i))
+    .map(item => item.trim()).filter(Boolean);
+}
 function imageList(row) {
   const extra = row.additional_image_link ?? row.additional_image_links ?? [];
-  let values = Array.isArray(extra) ? extra : String(extra || "").split(/[|,;]/);
-  const alternate = [row.alternate_image,row.alternate_image_two,row.alternate_image_three,row.large_image,row.aw_image_url,row.merchant_image_url];
-  return [...new Set([row.image_link,row.merchant_image_url,row.large_image,row.aw_image_url,...values,...alternate].map(httpsUrl).filter(Boolean))].slice(0, 6);
+  const alternate = [row.alternate_image,row.alternate_image_two,row.alternate_image_three];
+  return [...new Set([
+    ...imageValues(row.image_link),
+    ...imageValues(row.merchant_image_url),
+    ...imageValues(row.large_image),
+    ...imageValues(row.aw_image_url),
+    ...imageValues(extra),
+    ...alternate.flatMap(imageValues)
+  ].map(httpsUrl).filter(Boolean))].slice(0, 6);
 }
 function classifyCategory(text) {
   // Les familles explicites priment sur les mots du titre, souvent ambigus.
@@ -93,12 +104,16 @@ function categoryFor(row, merchantName = "") {
   if (/house-of-sneakers/.test(merchant) && metadataCategory === "other") return "fashion";
   // Goodwheel FR fournit des roues et pneus automobiles ; sa catégorie source est absente.
   if (/goodwheel/.test(merchant) && metadataCategory === "other") return "auto";
-  // Le flux Imou FR omet la catégorie source. Ne classer que les familles produit
-  // identifiables dans son catalogue officiel ; les modèles inconnus restent "other".
-  if (/imou/.test(merchant) && metadataCategory === "other") {
+  // Le flux Imou FR peut classer les prises connectées dans une famille générique « Accessories ».
+  // Le titre « Smart Plug » est plus précis : ne corriger que cette famille, sans toucher aux autres catégories.
+  // Pour les autres références sans catégorie source, ne classer que les familles identifiables dans le catalogue officiel.
+  if (/imou/.test(merchant)) {
     const title = norm([row.product_name, row.title, row.name].join(" "));
-    if (/\b(?:rv\d+|robot vacuum|vacuum|aspirateur)\b/.test(title)) return "home";
-    if (/\b(?:aov|ranger|cruiser|bullet|cell|cue|doorbell|sonnette|camera|cam|ptz|license key|protect service|pet feeder|smart pet feeder|smart lock|smart doorbell|smart sensor|sensor|capteur|smart plug|smart hub|nvr|micro sd|sd card|memory card|carte memoire|carte micro sd)\b/.test(title)) return "tech";
+    if (/\bsmart plug\b/.test(title)) return "tech";
+    if (metadataCategory === "other") {
+      if (/\b(?:rv\d+|robot vacuum|vacuum|aspirateur)\b/.test(title)) return "home";
+      if (/\b(?:aov|ranger|cruiser|bullet|cell|cue|doorbell|sonnette|camera|cam|ptz|license key|protect service|pet feeder|smart pet feeder|smart lock|smart doorbell|smart sensor|sensor|capteur|smart hub|nvr|micro sd|sd card|memory card|carte memoire|carte micro sd)\b/.test(title)) return "tech";
+    }
   }
   // Le catalogue officiel Fiido est consacré aux vélos électriques et à leurs pièces/accessoires.
   if (/fiido technology development/.test(merchant) && metadataCategory === "other") return "sport";
@@ -1064,6 +1079,40 @@ async function runSelfTests() {
       aliasOffer.identity !== "gtin:4006381333931") {
     throw new Error("TEST ÉCHEC : les alias EAN-13/GTIN et manufacturer_part_no doivent être reconnus.");
   }
+  const multiImageOffer = offerFromRow({
+    ...aliasRow,
+    image_link:"https://cdn.example/one.jpg, https://cdn.example/two.jpg",
+    merchant_image_url:"",
+    large_image:"",
+    aw_image_url:"",
+    additional_image_link:"https://cdn.example/three.jpg|https://cdn.example/four.jpg"
+  }, {name:"Boutique Alias"}, "999");
+  const expectedImages = [
+    "https://cdn.example/one.jpg",
+    "https://cdn.example/two.jpg",
+    "https://cdn.example/three.jpg",
+    "https://cdn.example/four.jpg"
+  ];
+  const aggregatedImageProduct = multiImageOffer
+    ? aggregateOffers([multiImageOffer], "2026-12-02T08:54:27Z")[0]
+    : null;
+  if (!multiImageOffer || JSON.stringify(multiImageOffer.images) !== JSON.stringify(expectedImages) ||
+      !aggregatedImageProduct || aggregatedImageProduct.image !== expectedImages[0] ||
+      JSON.stringify(aggregatedImageProduct.images) !== JSON.stringify(expectedImages)) {
+    throw new Error("TEST ÉCHEC : les listes d'images dans image_link doivent être séparées et la première URL doit devenir l'image principale.");
+  }
+  const commaQueryOffer = offerFromRow({
+    ...aliasRow,
+    image_link:"https://cdn.example/one.jpg?variant=red,blue",
+    merchant_image_url:"",
+    large_image:"",
+    aw_image_url:"",
+    additional_image_link:""
+  }, {name:"Boutique Alias"}, "999");
+  if (!commaQueryOffer || commaQueryOffer.images.length !== 1 ||
+      commaQueryOffer.images[0] !== "https://cdn.example/one.jpg?variant=red,blue") {
+    throw new Error("TEST ÉCHEC : une virgule dans les paramètres d'une URL image ne doit pas être interprétée comme séparateur.");
+  }
   const booleanOutOfStock = offerFromRow({...aliasRow,availability:false,stock_status:""}, {name:"Boutique Alias"}, "999", {allowUnknownAvailability:true});
   if (booleanOutOfStock) throw new Error("TEST ÉCHEC : availability=false ne doit pas être accepté comme stock inconnu.");
   if (offerFromRow(aliasRow, {name:"Sportdirect.ca (Canada)"}, "25243") !== null ||
@@ -1161,6 +1210,7 @@ async function runSelfTests() {
     [{ title: "Ecovacs référence générique" }, "home", "Ecovacs FR"],
     [{ title: "Simbye Albania 10GB 30Days eSIM" }, "tech", "Simbye"],
     [{ title: "AEZ black polished 9.5x22 5x108 ET36" }, "auto", "Goodwheel FR"],
+    [{ product_type: "Accessories", title: "[Matter-Certified] Smart Plug-Smartly Manage Your Devices - 1 Piece" }, "tech", "Imou FR"],
     [{ title: "IMOU 360° Energy-saving PTZ 3MP" }, "tech", "Imou FR"],
     [{ title: "IMOU Protect Service License Key - Basic / 1 Month" }, "tech", "Imou FR"],
     [{ title: "Kit Sonnette 2S Vue Panoramique 180° 2K 3MP" }, "tech", "Imou FR"],
