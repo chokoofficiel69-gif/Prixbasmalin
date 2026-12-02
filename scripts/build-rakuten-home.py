@@ -56,6 +56,19 @@ def discount(p: dict) -> float:
     return 1 - price / regular if regular > price > 0 else 0.0
 
 
+def deduplicate_images(items: list[dict]) -> list[dict]:
+    """Une seule carte par URL d'image dans la vitrine ; les variantes restent dans le catalogue complet."""
+    seen: set[str] = set()
+    unique: list[dict] = []
+    for item in items:
+        image = str(item.get("image") or "").strip()
+        if not image or image in seen:
+            continue
+        seen.add(image)
+        unique.append(item)
+    return unique
+
+
 def build(feed: dict, per_merchant: int = PER_MERCHANT) -> dict:
     products = [p for p in feed.get("products") or [] if displayable(p)]
     by_merchant: dict[str, list[dict]] = {}
@@ -78,6 +91,7 @@ def build(feed: dict, per_merchant: int = PER_MERCHANT) -> dict:
 
     # Ordre d'origine du flux conservé : les tris du navigateur départagent les égalités de la même façon.
     light = [{k: v for k, v in p.items() if k not in DROPPED_FIELDS} for p in products if p["id"] in keep]
+    light = deduplicate_images(light)
     out = {k: v for k, v in feed.items() if k != "products"}
     out["derived_from"] = "data/rakuten-products.json"
     out["products"] = light
@@ -94,6 +108,9 @@ def build(feed: dict, per_merchant: int = PER_MERCHANT) -> dict:
     policy_note = "Seuls les produits explicitement autorisés pour l'affichage public sont inclus dans cette vitrine."
     if policy_note not in notes:
         notes.append(policy_note)
+    image_note = "La vitrine ne conserve qu'une fiche par URL d'image pour éviter les répétitions visuelles ; les autres variantes restent dans le catalogue complet."
+    if image_note not in notes:
+        notes.append(image_note)
     out["notes"] = notes
     return out
 
