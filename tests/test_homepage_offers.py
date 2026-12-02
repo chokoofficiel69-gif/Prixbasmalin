@@ -14,7 +14,7 @@ class HomepageOffersTests(unittest.TestCase):
         match = re.search(r'<div id="pm-history-list"[^>]*>(.*?)</div>', self.source, re.S)
         self.assertIsNotNone(match)
         self.assertNotIn("<img", match.group(1))
-        self.assertIn("visuels vérifiés", match.group(1))
+        self.assertIn("provenance est vérifiée", match.group(1))
 
     def test_historical_comparison_images_require_verifiable_credit(self):
         self.assertIn("const imageUrl=safeUrl(sheet.image);", self.source)
