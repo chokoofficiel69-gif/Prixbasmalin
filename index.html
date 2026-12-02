@@ -531,7 +531,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
     ["gtin_icecat","verifie_visuellement"].includes(String(imageCredit.match||"")));
    if(hasCreditedImage){
     const img=document.createElement("img");img.setAttribute("data-pm-art","");img.dataset.category=sheet.category;img.dataset.brand=sheet.brand;img.alt=sheet.name;img.loading="lazy";img.decoding="async";
-    img.addEventListener("error",()=>{img.remove();media.insertAdjacentHTML("beforeend",pmProductArt(sheet.category,sheet.brand));},{once:true});
+    img.addEventListener("error",()=>{img.remove();media.insertAdjacentHTML("afterbegin",pmProductArt(sheet.category,sheet.brand));},{once:true});
     img.src=imageUrl;media.append(img);
    }else{media.insertAdjacentHTML("beforeend",pmProductArt(sheet.category,sheet.brand));}
    const badge=document.createElement("span");badge.className="pm-cmp-badge";badge.textContent=sheet.offer_count+" marchands";media.append(badge);
@@ -886,7 +886,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
   </div>
   <p class="pm-history-intro">Le même produit, des prix très différents : voyez d’un coup d’œil qui est le moins cher. Prix observés chez différents marchands, avec leur date de relevé.</p>
   <div id="pm-history-status" class="pm-history-status" role="status" aria-live="polite">Chargement des comparaisons…</div>
-  <div id="pm-history-list" class="pm-history-list" aria-label="Produits et comparaisons"><p class="pm-history-empty" role="status">Les comparaisons et visuels vérifiés se chargent depuis les sources autorisées.</p></div>
+  <div id="pm-history-list" class="pm-history-list" aria-label="Produits et comparaisons"><p class="pm-history-empty" role="status">Les visuels produits sont affichés uniquement lorsque leur provenance est vérifiée.</p></div>
   <p class="pm-history-source">Source : PrixTracker · Licence Ouverte 2.0 · relevés historiques.</p>
 </section>
 <section id="categories"><div class="section-head"><h2>🔥 Nos grandes catégories</h2><a class="all-categories-link" href="catalogue.html">Voir tout le catalogue →</a></div><div class="categories">
