@@ -36,7 +36,7 @@ class CatalogueProductCardTests(unittest.TestCase):
         # mais seules les offres TTC fraîches entrent dans les comparaisons et « Meilleur prix total ».
         self.assertIn("listedPriceValue:hasPrice?Number(product.priceValue):null", self.source)
         self.assertIn("priceValue:priceStatus===\"fresh\"?Number(product.priceValue):null", self.source)
-        self.assertIn('listedSourceText+" · non classé « meilleur prix »"', self.source)
+        self.assertIn('listedStatusText+" · non classé « meilleur prix »"', self.source)
         self.assertIn('offer.className="pm-c2-offer pm-c2-offer-listed";', self.source)
         self.assertIn("const isBest=canRankByTotal&&rowIndex===0;", self.source)
 
@@ -78,6 +78,17 @@ class CatalogueProductCardTests(unittest.TestCase):
         self.assertLess(created, overridden)
         self.assertLess(sheet_defined, overridden)
 
+
+    def test_listed_source_price_explains_file_date_tax_and_availability(self):
+        # Le prix source reste visible, mais la date du fichier ne doit pas être présentée comme date du prix.
+        self.assertIn("Fichier du flux marchand récupéré le ", self.source)
+        self.assertIn("Date individuelle du prix non fournie", self.source)
+        self.assertIn("TVA non confirmée par le flux", self.source)
+        self.assertIn("TVA indiquée incluse par le flux, à confirmer", self.source)
+        self.assertIn("availabilityLabel(p.availability)", self.source)
+        self.assertIn('listedStatusText+"."', self.source)
+        self.assertIn('listedStatusText+" · non classé « meilleur prix »"', self.source)
+        self.assertIn('price.textContent=hasVerifiedPrice?money(p.priceValue):listedPrice!==null?money(listedPrice)', self.source)
 
 if __name__ == "__main__":
     unittest.main()
