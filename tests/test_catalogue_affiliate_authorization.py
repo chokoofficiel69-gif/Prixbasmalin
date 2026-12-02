@@ -28,7 +28,7 @@ class CatalogueAffiliateAuthorizationTests(unittest.TestCase):
         self.assertIn('else if(merchantLinkAllowed)', block)
         self.assertIn('amazonButton.removeAttribute("href")', block)
         self.assertIn('amazonButton.setAttribute("aria-disabled","true")', block)
-        self.assertIn('Programme non rejoint · lien affilié désactivé', block)
+        self.assertIn('Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé', block)
 
     def test_unjoined_listed_price_has_no_awin_anchor(self):
         self.assertIn('if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true)', self.text)
