@@ -62,10 +62,10 @@ function classifyCategory(text) {
   if (/gants? de boxe|boxing gloves|gants? de sport/.test(text)) return "sport";
   if (/baby|toys|toy|toys games|children|bebe|enfant|jouet|puericulture|nursery|kids/.test(text)) return "kids";
   if (/vehicle|automotive|auto|moto|car parts|car accessories|automobile|alcootest|breathalyzer|alcohol tester/.test(text)) return "auto";
-  if (/sock|chaussette|hosiery|collant|culotte|lingerie|underwear|tights|bas de |chausson|vetement|apparel|clothing|shoes|footwear|mode|chaussure|pantalon|robe|t[- ]?shirt|tshirt|polo|fashion|backpack|back pack|rucksack|luggage|travel bag|sac de voyage|valise|bagage|bijou|jewelry|jewellery|earrings?|boucles? d.?oreilles|bague|collier|bracelet|pendentif|gants?|gloves|mittens|fleece|polaire/.test(text)) return "fashion";
-  if (/beauty|cosmetic|personal care|health|beaute|soin|parfum|perfume|fragrance|maquillage|makeup|skincare|cosmetique|eau de parfum|eau de toilette|shampoo|shampoing|conditioner|haircare|hair care|cheveux|capillaire|parapharmacie|supplement|nutrition|complement alimentaire|vitamin|vitamine|massage|masseur|massager|phototherapie|phototherapy|thermotherapy|vibrotherapy|anti[- ]?age|raffermissant|soin visage|eye care/.test(text)) return "beauty";
-  if (/home|garden|furniture|kitchen|household|maison|jardin|cuisine|bathroom|bath|salle de bain|soap|lotion dispenser|bathroom accessory|bedding|literie|decoration|deco|home decor|candle|bougie|diffuser|diffuseur|home fragrance|parfum d.?ambiance|wax melt|tool|outil|bricolage|scie|saw|drill|perceuse|encens|incense|sauge|palo santo|fondue|raclette|sandwich.?maker|presse legumes|food processor|appareil de cuisine|kitchen appliance|aide au sommeil|sleep aid|relaxation|aspirateur|vacuum|ventilateur|robinet|faucet|armoire|cave a vin|wine cooler|refrigerateur|frigo|congelateur|climatiseur|humidificateur|dehumidificateur|purificateur|air purifier|attrape.?soleil|feng shui|cristal|ornement|amulette|objet decoratif|porte bonheur|suspension|barbecue|bbq|grill|plancha|balai brosse|broom|dust removal|cleaning brush|pese.?personne|balance pese.?personne|bathroom scale|personal scale|bidet|toilettes?|toilet seat|toilet bowl|accroche.?porte|chevalet de table|produit d.?entretien|lave.?verres|flute|carafe|coupelle|vaisselle|tableware|glassware|porcelaine|hotel supplies|hotel equipment|horeca|restaurant supplies|catering equipment|art de la table|linge de table|sac a linge|service a table|cuillere|fourchette|couteau|couverts|cutlery|set de table|porte.?gobelets|couvercle|planchette|ardoise|accumulateur de froid|gobelet|bocaux|deebot/.test(text)) return "home";
-  if (/electronics|electronic|computer|phone|mobile|audio|camera|television|informatique|electronique|video|gaming|laptop|smartphone|casque|ecouteur|smartwatch|smart watch|montre connectee|montre intelligente|wearable/.test(text)) return "tech";
+  if (/sock|chaussette|hosiery|collant|culotte|lingerie|underwear|tights|bas de |chausson|vetement|apparel|clothing|shoes|footwear|mode|chaussure|chemise|shirt|sweat|sweatshirt|blouse|veste|jupe|pantalon|robe|t[- ]?shirt|tshirt|polo|fashion|backpack|back pack|rucksack|luggage|travel bag|sac de voyage|valise|bagage|bijou|jewelry|jewellery|earrings?|boucles? d.?oreilles|bague|collier|bracelet|pendentif|gants?|gloves|mittens|fleece|polaire/.test(text)) return "fashion";
+  if (/beauty|cosmetic|personal care|health|beaute|soin|parfum|perfume|fragrance|maquillage|makeup|skincare|cosmetique|eau de parfum|eau de toilette|shampoo|shampoing|conditioner|haircare|hair care|cheveux|capillaire|parapharmacie|supplement|nutrition|complement alimentaire|vitamin|vitamine|glucose|glycemie|ketone|cetone|bandelette|lancette|blood sugar|blood glucose|test strips|uric acid|acide urique|massage|masseur|massager|phototherapie|phototherapy|thermotherapy|vibrotherapy|anti[- ]?age|raffermissant|soin visage|eye care/.test(text)) return "beauty";
+  if (/home|garden|furniture|kitchen|household|maison|jardin|cuisine|bathroom|bath|salle de bain|soap|lotion dispenser|bathroom accessory|bedding|literie|decoration|deco|home decor|candle|bougie|diffuser|diffuseur|home fragrance|parfum d.?ambiance|wax melt|tool|outil|bricolage|scie|saw|drill|perceuse|encens|incense|sauge|palo santo|fondue|raclette|sandwich.?maker|presse legumes|food processor|appareil de cuisine|kitchen appliance|aide au sommeil|sleep aid|relaxation|aspirateur|vacuum|ventilateur|robinet|faucet|armoire|cave a vin|wine cooler|refrigerateur|frigo|congelateur|chauffage|radiateur|convecteur|heater|convector|heating|climatiseur|humidificateur|dehumidificateur|purificateur|air purifier|attrape.?soleil|feng shui|cristal|ornement|amulette|objet decoratif|porte bonheur|suspension|barbecue|bbq|grill|plancha|balai brosse|broom|dust removal|cleaning brush|pese.?personne|balance pese.?personne|bathroom scale|personal scale|bidet|toilettes?|toilet seat|toilet bowl|accroche.?porte|chevalet de table|produit d.?entretien|lave.?verres|flute|carafe|coupelle|vaisselle|tableware|glassware|porcelaine|hotel supplies|hotel equipment|horeca|restaurant supplies|catering equipment|art de la table|linge de table|sac a linge|service a table|cuillere|fourchette|couteau|couverts|cutlery|set de table|porte.?gobelets|couvercle|planchette|ardoise|accumulateur de froid|gobelet|bocaux|deebot/.test(text)) return "home";
+  if (/electronics|electronic|computer|phone|mobile|esim|sim card|data plan|mobile data|roaming|telecom|audio|camera|television|informatique|electronique|video|gaming|laptop|smartphone|casque|ecouteur|smartwatch|smart watch|montre connectee|montre intelligente|wearable/.test(text)) return "tech";
   if (/sport|fitness|outdoor|sports equipment|running|cycling|training|gym|musculation|hiking|trekking|randonnee|batons? de randonnee|walking poles|boxe|boxing|punching|entrainement/.test(text)) return "sport";
   if (/accessories|accessoire/.test(text)) return "fashion";
   return "other";
@@ -87,19 +87,21 @@ function categoryFor(row, merchantName = "") {
   // Son flux standard ne fournit pas de catégorie ; ne classer en mode que si la source
   // est absente/générique, sans écraser une catégorie explicite.
   if (/house-of-sneakers/.test(merchant) && metadataCategory === "other") return "fashion";
+  // Goodwheel FR fournit des roues et pneus automobiles ; sa catégorie source est absente.
+  if (/goodwheel/.test(merchant) && metadataCategory === "other") return "auto";
   // Le flux Imou FR omet la catégorie source. Ne classer que les familles produit
   // identifiables dans son catalogue officiel ; les modèles inconnus restent "other".
   if (/imou/.test(merchant) && metadataCategory === "other") {
     const title = norm([row.product_name, row.title, row.name].join(" "));
     if (/\b(?:rv\d+|robot vacuum|vacuum|aspirateur)\b/.test(title)) return "home";
-    if (/\b(?:aov|ranger|cruiser|bullet|cell|cue|doorbell|camera|cam|smart lock|smart doorbell|smart sensor|sensor|capteur|smart plug|smart hub|nvr|micro sd|sd card|memory card|carte memoire|carte micro sd)\b/.test(title)) return "tech";
+    if (/\b(?:aov|ranger|cruiser|bullet|cell|cue|doorbell|sonnette|camera|cam|ptz|license key|protect service|pet feeder|smart pet feeder|smart lock|smart doorbell|smart sensor|sensor|capteur|smart plug|smart hub|nvr|micro sd|sd card|memory card|carte memoire|carte micro sd)\b/.test(title)) return "tech";
   }
   // Le catalogue officiel Fiido est consacré aux vélos électriques et à leurs pièces/accessoires.
   if (/fiido technology development/.test(merchant) && metadataCategory === "other") return "sport";
   if (/prm coupons couture/.test(merchant) && metadataCategory === "other") {
     const title = norm([row.product_name, row.title, row.name].join(" "));
     if (/\b(?:ameublement|rideau|coussin|linge de maison|nappe|decoration|tissu d ameublement)\b/.test(title)) return "home";
-    if (/\b(?:jersey|denim|doublure|popeline|maille|viscose|molleton|drap de laine|mousseline|tulle|lycra|elastane|patron|blouse|veste|robe|pantalon|chemise|jupe|couture|agrafe|agrafes|crochet|crochets|aiguille|aiguilles|fil|fils|fermeture|fermetures|bouton|boutons|ciseaux|canette|canettes|bobine|bobines|mercerie|broderie|machine a coudre|pied presseur|tirette|zip|rivet|oeillet|biais|ruban|passepoil|epingle|epingles|aimant en acier|baleine(?:s)? de col|bouclette de laine)\b/.test(title)) return "fashion";
+    if (/\b(?:jersey|denim|doublure|popeline|maille|viscose|molleton|drap de laine|mousseline|tulle|lycra|elastane|patron|blouse|veste|robe|pantalon|chemise|jupe|couture|agrafe|agrafes|crochet|crochets|aiguille|aiguilles|fil|fils|fermeture|fermetures|bouton|boutons|ciseaux|canette|canettes|bobine|bobines|mercerie|broderie|machine a coudre|pied presseur|tirette|zip|rivet|oeillet|biais|ruban|passepoil|epingle|epingles|aimant en acier|baleine(?:s)? de col|bouclette de laine|craie|tailleur|de a coudre|brosse.*tissus?|brosse.*laine|colle textile|feutre.*marquage|papier carbone|regle japonaise|regles courbes|regle metallique|confection|porte-mine|marquage sur etiquettes|gommes? de rechange)\b/.test(title)) return "fashion";
   }
   if (metadataCategory !== "other") return metadataCategory;
   // Certains flux Awin placent le nom dans "title" après normalisation CSV.
@@ -1152,6 +1154,21 @@ async function runSelfTests() {
     [{ title: "Chaussures de service professionnel" }, "fashion", "LUSINI FR"],
     [{ title: "Article professionnel sans catégorie descriptive" }, "home", "LUSINI FR"],
     [{ title: "Ecovacs référence générique" }, "home", "Ecovacs FR"],
+    [{ title: "Simbye Albania 10GB 30Days eSIM" }, "tech", "Simbye"],
+    [{ title: "AEZ black polished 9.5x22 5x108 ET36" }, "auto", "Goodwheel FR"],
+    [{ title: "IMOU 360° Energy-saving PTZ 3MP" }, "tech", "Imou FR"],
+    [{ title: "IMOU Protect Service License Key - Basic / 1 Month" }, "tech", "Imou FR"],
+    [{ title: "Kit Sonnette 2S Vue Panoramique 180° 2K 3MP" }, "tech", "Imou FR"],
+    [{ title: "Smart Pet Feeder PF1 | 360° View & AI Feeding" }, "tech", "Imou FR"],
+    [{ title: "Worry-Free Purchase, EUR0.98" }, "other", "Imou FR"],
+    [{ title: "Chemise en coton coupe droite" }, "fashion", "Erverte Paris"],
+    [{ title: "Sweat blanc Made in France" }, "fashion", "Erverte Paris"],
+    [{ title: "Brosse double face pour tissus BOHIN" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Crayon porte-mine 0,9 mm Bohin avec recharge blanche" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Papier carbone Burda rouge et bleu" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Dé à coudre classique en laiton nickelé BOHIN" }, "fashion", "PRM Coupons Couture FR"],
+    [{ title: "Chauffage Atom 316" }, "home", "DREO FR"],
+    [{ title: "Bandelettes de test KUG-12 pour la glycemie, l'acide urique et les cetones" }, "beauty", "Sinocare"],
     [{ title: "Article générique sans catégorie" }, "other", "Bonheur de lune"],
     [{ title: "Appareil d'aide au sommeil et relaxation" }, "home", "SODEAL CH"],
     [{ title: "Appareil d'Entraînement de Boxe" }, "sport", "SODEAL CH"],
