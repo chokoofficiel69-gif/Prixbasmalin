@@ -2,6 +2,7 @@
 import importlib.util
 import json
 import unittest
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -26,7 +27,13 @@ class PartnersPageTests(unittest.TestCase):
         self.assertIn("/js/cookie-consent.js", text)
         self.assertIn("prixbasmalin.contact@gmail.com", text)
         self.assertIn("SIRET", text)
-        self.assertIn("BFCM35", text)
+        today = date.today().isoformat()
+        codes = json.loads(bp.DATA.read_text(encoding="utf-8")).get("codes", []) + bp.campaign_codes()
+        for code in codes:
+            if code["fin"] < today:
+                self.assertNotIn(code["code"], text)
+            else:
+                self.assertIn(code["code"], text)
         self.assertIn("à confirmer", text)
 
     def test_committed_data_is_valid(self):
