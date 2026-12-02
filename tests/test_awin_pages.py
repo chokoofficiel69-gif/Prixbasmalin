@@ -13,7 +13,7 @@ def product(i, **over):
     p = {
         "id": f"p{i}", "name": f"Produit &quot;{i}&quot;", "brand": "Marque", "merchant": f"Boutique {i % 2}",
         "category": "tech", "priceValue": 19.9 + i, "shippingPriceValue": 0.0, "gtin": "3000000000000",
-        "image": f"https://img.example/{i}.jpg", "sourceUrl": f"https://www.awin1.com/pclick.php?p={i}",
+        "image": f"https://img.example/{i}.jpg", "sourceUrl": f"https://www.awin1.com/pclick.php?p={i}&m=59933",
         "merchantUpdatedAt": "2026-11-15 00:11:04", "feedUpdatedAt": "2026-11-15 00:11:04",
         "priceTaxStatus": "included",
     }
@@ -22,8 +22,10 @@ def product(i, **over):
 
 
 class AwinPagesTest(unittest.TestCase):
-    def build(self, products):
-        return pages.build({"status": "ok", "image_policy": pages.IMAGE_POLICY, "fetched_at": "2026-11-15T00:11:04Z", "products": products}, now=NOW)
+    def build(self, products, joined_ids=None):
+        if joined_ids is None:
+            joined_ids = {"59933"}
+        return pages.build({"status": "ok", "image_policy": pages.IMAGE_POLICY, "fetched_at": "2026-11-15T00:11:04Z", "products": products}, now=NOW, joined_ids=joined_ids)
 
     def test_page_uses_individual_merchant_price_date_and_affiliate_notice(self):
         files = self.build([product(1), product(2)])
@@ -34,6 +36,22 @@ class AwinPagesTest(unittest.TestCase):
         self.assertNotIn("&amp;quot;", page)
         self.assertIn("date individuelle de mise à jour", page)
         self.assertIn("produits/index.html", files)
+
+    def test_unjoined_awin_program_has_no_clickable_tracking_link(self):
+        product_row = product(1, sourceUrl="https://www.awin1.com/pclick.php?p=1&m=105475")
+        page = self.build([product_row], joined_ids={"59933"})["produits/tech.html"]
+        self.assertIn("Programme Awin non rejoint ou statut non vérifié", page)
+        self.assertNotIn('href="https://www.awin1.com/pclick.php?p=1&amp;m=105475"', page)
+        self.assertNotIn('rel="sponsored nofollow noopener"', page)
+
+    def test_missing_joined_status_fails_closed_for_awin_links(self):
+        page = pages.build(
+            {"status": "ok", "image_policy": pages.IMAGE_POLICY,
+             "fetched_at": "2026-11-15T00:11:04Z", "products": [product(1)]},
+            now=NOW, joined_ids=None
+        )["produits/tech.html"]
+        self.assertIn("lien affilié désactivé", page)
+        self.assertNotIn('href="https://www.awin1.com/pclick.php', page)
 
     def test_feed_import_date_never_substitutes_for_merchant_price_date(self):
         files = self.build([
