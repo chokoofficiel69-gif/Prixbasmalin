@@ -6530,11 +6530,10 @@ function render(){
       pmAwinPriceIsFresh(updateValue);
     const priceDateParsed=priceDateValue?new Date(String(priceDateValue).replace(" ","T")):null;
     const priceDateText=priceDateParsed&&Number.isFinite(priceDateParsed.getTime())?priceDateParsed.toLocaleDateString("fr-FR"):"";
-    // Un prix de flux sans date individuelle et TVA confirmée reste une donnée source, pas un prix public vérifié.
-    // Le conserver dans les données permet l’audit, mais ne pas afficher son montant dans le catalogue.
-    // Demande du propriétaire (22/11/2026) : afficher le prix public indiqué par le marchand dans son flux
-    // officiel, avec sa date et « à confirmer », quand ce flux a moins de 7 jours. Ce prix n'est jamais
-    // classé « meilleur prix » ni utilisé dans les comparaisons vérifiées. Marchands B2B (prix HT) exclus.
+    // Décision du propriétaire (23/11/2026) : afficher le prix source du flux si le fichier date de moins de 7 jours,
+    // même sans date individuelle ou TVA confirmée. L'étiquette distingue la date du fichier de celle du prix,
+    // précise la TVA et la disponibilité, et conserve « à confirmer ». Ce montant n'est jamais classé « meilleur prix »
+    // ni utilisé dans les comparaisons vérifiées. Les marchands B2B (prix HT) restent exclus.
     const listedDateValue=p.merchantUpdatedAt||p.feedFetchedAt||null;
     const listedPrice=!hasVerifiedPrice&&pmListedPriceIsRecent(listedDateValue)&&!pmHtMerchant(p.merchant)&&
       Number.isFinite(Number(p.listedPriceValue))&&Number(p.listedPriceValue)>0?Number(p.listedPriceValue):null;
@@ -6543,10 +6542,17 @@ function render(){
     const sheetDate=sheet?new Date(String(sheet.last_date)+"T12:00:00").toLocaleDateString("fr-FR"):"";
     const feedDateParsed=p.feedFetchedAt?new Date(p.feedFetchedAt):null;
     const feedDateText=feedDateParsed&&Number.isFinite(feedDateParsed.getTime())?feedDateParsed.toLocaleDateString("fr-FR"):"";
-    const listedSourceText=priceDateText?"Prix indiqué par le marchand le "+priceDateText:(feedDateText?"Prix du flux marchand récupéré le "+feedDateText:"Prix indiqué par le marchand");
+    const listedSourceText=priceDateText
+      ?"Date individuelle du prix indiquée par le marchand : "+priceDateText
+      :(feedDateText?"Fichier du flux marchand récupéré le "+feedDateText+" ; date individuelle du prix non fournie":"Date individuelle du prix non fournie");
     const shippingOf=value=>value!==null&&value!==undefined&&value!==""&&Number.isFinite(Number(value))&&Number(value)>=0?Number(value):null;
     const shippingValue=shippingOf(p.shippingPriceValue);
     const availabilityLabel=value=>{const v=String(value||"").toLowerCase().replace(/[\s_]+/g,"-");return v==="in-stock"||v==="available"?"En stock selon le marchand":v==="out-of-stock"?"Rupture indiquée":"Non renseignée";};
+    const listedTaxText=p.priceTaxStatus==="included"||p.price_tax_status==="included"
+      ?"TVA indiquée incluse par le flux, à confirmer"
+      :"TVA non confirmée par le flux";
+    const listedAvailabilityText=availabilityLabel(p.availability)!=="Non renseignée"?availabilityLabel(p.availability):"";
+    const listedStatusText=[listedSourceText,listedTaxText,listedAvailabilityText,"à confirmer"].filter(Boolean).join(" · ");
     const categoryNames={tech:"High-Tech",fashion:"Mode",home:"Maison",beauty:"Beauté & Santé",kids:"Bébé & Enfant",sport:"Sport & Loisirs",auto:"Auto & Moto",diy:"Bricolage",other:"Divers"};
     const body=document.createElement("div");body.className="pm-c2-body";
     const top=document.createElement("div");top.className="pm-c2-top";
@@ -6570,7 +6576,7 @@ function render(){
     note.className="discovery-disclaimer pm-c2-date";
     note.textContent=sheet?"Prix historique relevé le "+sheetDate+"."
       :!hasVerifiedPrice&&listedPrice!==null
-      ?listedSourceText+"."
+      ?listedStatusText+"."
       :!hasVerifiedPrice
       ?(p.priceStatus==="dated"&&priceDateText
         ?"Dernier relevé marchand du "+priceDateText+" — trop ancien ou incomplet pour être comparé."
@@ -6668,7 +6674,7 @@ function render(){
       offer.append(left,mid,link);offerList.append(offer);
     });
     const stamp=document.createElement("p");stamp.className="pm-c2-stamp";
-    stamp.textContent=sheet?"Relevés PrixTracker · "+sheet.offer_count+" marchands":hasVerifiedPrice&&priceDateText?"Relevé marchand : "+priceDateText:listedPrice!==null?listedSourceText+" · non classé « meilleur prix »":"Consultez la boutique pour les offres disponibles.";
+    stamp.textContent=sheet?"Relevés PrixTracker · "+sheet.offer_count+" marchands":hasVerifiedPrice&&priceDateText?"Relevé marchand : "+priceDateText:listedPrice!==null?listedStatusText+" · non classé « meilleur prix »":"Consultez la boutique pour les offres disponibles.";
     compare.append(heading,offerList,stamp);
     const amazonSearchButton=document.createElement("a");
     amazonSearchButton.className="pm-c2-amazon-search";
