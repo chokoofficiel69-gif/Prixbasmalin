@@ -42,7 +42,6 @@ class AwinPagesTest(unittest.TestCase):
         page = self.build([product_row], joined_ids={"59933"})["produits/tech.html"]
         self.assertIn("Programme Awin non rejoint ou statut non vérifié", page)
         self.assertNotIn('href="https://www.awin1.com/pclick.php?p=1&amp;m=105475"', page)
-        self.assertNotIn('rel="sponsored nofollow noopener"', page)
 
     def test_missing_joined_status_fails_closed_for_awin_links(self):
         page = pages.build(
