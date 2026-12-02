@@ -1093,9 +1093,13 @@ async function runSelfTests() {
     "https://cdn.example/three.jpg",
     "https://cdn.example/four.jpg"
   ];
-  if (!multiImageOffer || multiImageOffer.image !== expectedImages[0] ||
-      JSON.stringify(multiImageOffer.images) !== JSON.stringify(expectedImages)) {
-    throw new Error("TEST ÉCHEC : les listes d'images dans image_link doivent être séparées et limitées à des URL individuelles.");
+  const aggregatedImageProduct = multiImageOffer
+    ? aggregateOffers([multiImageOffer], "2026-12-02T08:54:27Z")[0]
+    : null;
+  if (!multiImageOffer || JSON.stringify(multiImageOffer.images) !== JSON.stringify(expectedImages) ||
+      !aggregatedImageProduct || aggregatedImageProduct.image !== expectedImages[0] ||
+      JSON.stringify(aggregatedImageProduct.images) !== JSON.stringify(expectedImages)) {
+    throw new Error("TEST ÉCHEC : les listes d'images dans image_link doivent être séparées et la première URL doit devenir l'image principale.");
   }
   const commaQueryOffer = offerFromRow({
     ...aliasRow,
@@ -1106,7 +1110,7 @@ async function runSelfTests() {
     additional_image_link:""
   }, {name:"Boutique Alias"}, "999");
   if (!commaQueryOffer || commaQueryOffer.images.length !== 1 ||
-      commaQueryOffer.image !== "https://cdn.example/one.jpg?variant=red,blue") {
+      commaQueryOffer.images[0] !== "https://cdn.example/one.jpg?variant=red,blue") {
     throw new Error("TEST ÉCHEC : une virgule dans les paramètres d'une URL image ne doit pas être interprétée comme séparateur.");
   }
   const booleanOutOfStock = offerFromRow({...aliasRow,availability:false,stock_status:""}, {name:"Boutique Alias"}, "999", {allowUnknownAvailability:true});
