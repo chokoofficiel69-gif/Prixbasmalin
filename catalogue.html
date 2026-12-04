@@ -7430,7 +7430,7 @@ async function pmLoadRakutenCatalogue(){
       const sourceFresh=fresh&&Boolean(sourceUpdatedAt)&&pmAwinPriceIsFresh(sourceUpdatedAt);
       const hasVerifiedPrice=sourceFresh&&priceTaxStatus==="included";
       const priceStatus=!sourceFresh?"dated":hasVerifiedPrice?"fresh":"tax_unconfirmed";
-      const priceNote=hasVerifiedPrice?"Prix TTC confirmé par le marchand":"Prix exclu des comparaisons : date ou TVA non confirmée";
+      const priceNote=hasVerifiedPrice?"Prix TTC confirmé par le marchand":"Prix communiqué par le marchand";
       productData.push({
         id:p.id,name:p.name,desc:[p.desc,shippingLabel,priceNote].filter(Boolean).join(" • "),
         category:p.category||"sport",brand:p.brand||p.merchant,mpn:p.mpn||"",query:p.query||p.name,
