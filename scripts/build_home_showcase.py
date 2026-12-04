@@ -126,7 +126,7 @@ def compare_block(p):
         for i, o in enumerate(p["offers"][:4]))
     gap = p["max_price_eur"] - p["min_price_eur"]
     return f"""<section class="pmx-sec pmx-compare" aria-labelledby="pmx-compare-t">
-<div class="pmx-head"><h2 id="pmx-compare-t">📊 Comparatif de prix <span>relevés</span></h2><small>Un exemple réel : prix relevés et datés, à confirmer chez le marchand</small></div>
+<div class="pmx-head"><h2 id="pmx-compare-t">📊 Comparatif de prix <span>relevés</span></h2><small>Un exemple réel : prix communiqués par les marchands et datés</small></div>
 <div class="pmx-cmp"><div class="pmx-cmp-p"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"><div><h3>{e(p["name"])}</h3><small>{p["offer_count"]} marchands relevés ces {FRESH_DAYS} derniers jours</small><a class="pmx-btn" href="/prix/{e(p["id"])}.html">Voir tous les relevés</a></div></div>
 <ul class="pmx-cmp-l">{rows}</ul>
 <div class="pmx-cmp-g"><small>Écart entre marchands</small><strong>{seo.euro(gap)}</strong><small>entre le plus bas et le plus haut relevé ces {FRESH_DAYS} derniers jours</small>{sparkline(p)}<small>Plus bas relevé : {seo.euro(best["price_eur"])} le {seo.date_fr(best["date"])}</small></div></div>
@@ -237,6 +237,29 @@ CSS = """<style id="pm-showcase-style">
 @media(max-width:760px){.pmx-hero{min-height:0!important}
  .pmx-hero-art{display:block!important;position:relative!important;order:2;right:auto!important;bottom:auto!important;width:100%!important;max-width:none!important;height:210px!important;margin:4px 0 0}
  .pmx-hero-art .m{position:absolute!important;right:4%;bottom:0;height:100%!important;width:auto!important}}
+.pmx-hero-banner{position:relative;display:block;min-height:0;aspect-ratio:3/1;border:0;line-height:0;background:#080b10}
+.pmx-hero-media{position:absolute;inset:0;display:block;overflow:hidden}
+.pmx-hero-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.pmx-hero-mobile-copy{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.pmx-hero-banner .pmx-cta{position:absolute;z-index:3;left:50%;bottom:3.5%;transform:translateX(-50%);flex-wrap:nowrap;white-space:nowrap;line-height:1}
+.pmx-hero-banner .pmx-btn{min-height:42px;padding:0 16px;font-size:13px}
+@media(min-width:561px) and (max-width:860px){.pmx-hero-banner .pmx-cta{bottom:2.5%}.pmx-hero-banner .pmx-btn{min-height:38px;padding:0 13px;font-size:12px}}
+@media(max-width:560px){
+ .pmx-hero-banner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(108px,.92fr);grid-template-areas:"copy art" "cta cta" "trust trust";align-items:center;gap:0 9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:radial-gradient(ellipse at 82% 28%,#4a210f 0,transparent 58%),linear-gradient(125deg,#0b1018,#111014)}
+ .pmx-hero-media{grid-area:art;position:relative;inset:auto;align-self:center;width:100%;height:176px;border-radius:12px}
+ .pmx-hero-media img{object-fit:cover;object-position:left center}
+ .pmx-hero-mobile-copy{grid-area:copy;position:relative!important;z-index:1;display:flex;width:auto;height:auto;padding:0!important;margin:0!important;overflow:visible!important;clip:auto!important;clip-path:none!important;white-space:normal!important;flex-direction:column;gap:7px}
+ .pmx-hero-kicker{margin:0;color:#ffad69;font-size:10px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+ .pmx-hero-mobile-copy h1{margin:0;color:#fff;font-size:clamp(21px,6.1vw,27px);font-weight:950;line-height:1;letter-spacing:-.8px}
+ .pmx-hero-mobile-copy h1 span{color:#ff8127}
+ .pmx-hero-mobile-copy p:last-child{margin:0;color:#e3e7ed;font-size:11px;line-height:1.4}
+ .pmx-hero-banner .pmx-cta{position:static;grid-area:cta;left:auto;bottom:auto;transform:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:none;gap:8px;margin:12px 0 0}
+ .pmx-hero-banner .pmx-cta .pmx-btn{justify-content:center;min-height:42px;padding:7px 9px;font-size:12px;line-height:1.2;text-align:center;white-space:normal}
+ .pmx-hero-banner .pmx-trust{grid-area:trust;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin:12px 0 0;padding:0;color:#e5e9f0;font-size:10px;line-height:1.15}
+ .pmx-hero-banner .pmx-trust span{gap:6px;text-shadow:none}
+ .pmx-hero-banner .pmx-trust i{flex:none;width:24px;height:24px;border:1px solid #ff8a2b;color:#ffb347;font-size:12px}
+}
+@media(max-width:380px){.pmx-hero-banner{grid-template-columns:minmax(0,1.08fr) minmax(102px,.92fr);gap:0 7px;padding:12px}.pmx-hero-media{height:160px}.pmx-hero-mobile-copy h1{font-size:20px}.pmx-hero-mobile-copy p:last-child{font-size:10px}.pmx-hero-banner .pmx-cta .pmx-btn{padding:7px 6px;font-size:11px}.pmx-hero-banner .pmx-trust{font-size:9px}}
 </style>"""
 
 
@@ -385,22 +408,12 @@ def build_block():
         f'<a class="pmx-cat" href="{e(url)}"><img src="/assets/accueil/cat-{slug}.webp" alt="" loading="lazy" decoding="async">{icon(slug, "pmx-ci")}<b>{name}</b></a>'
         for name, url, slug in categories())
     latest = max(p["last_date"] for p in top)
-    hero = """<section class="pmx-hero" aria-label="Prix Bas Malin">
-<div class="pmx-hero-art" aria-hidden="true">__HERO_ART__<img class="m" src="/assets/malin-3d.webp" alt="" fetchpriority="high"></div>
-<div class="pmx-hero-txt"><p class="t">Les meilleurs prix<br><span>au même endroit !</span></p>
-<p>Comparez, économisez et trouvez les meilleures offres sur vos produits préférés, avec la date de chaque prix relevé.</p>
-<div class="pmx-cta"><a class="pmx-btn" href="/prix/">Voir toutes les offres →</a><a class="pmx-btn ghost" href="/idees-cadeaux/">🎄 Idées cadeaux de Noël</a></div></div>
+    hero = """<section class="pmx-hero pmx-hero-banner" id="pm-home-hero" aria-label="Les meilleures offres au même endroit">
+<picture class="pmx-hero-media"><img src="/assets/accueil/hero-prix-bas-malin.png" alt="Les meilleures offres au même endroit : la mascotte Prix Bas Malin présente plusieurs produits et les avantages du comparateur." width="2172" height="724" fetchpriority="high" decoding="async"></picture>
+<div class="pmx-hero-mobile-copy"><p class="pmx-hero-kicker">Prix Bas Malin</p><h1>Les meilleures offres<br><span>au même endroit !</span></h1><p>Comparez, économisez et trouvez les meilleurs prix sur vos produits préférés, avec la date de chaque prix relevé.</p></div>
+<div class="pmx-cta"><a class="pmx-btn" href="/prix/">Voir toutes les offres →</a><a class="pmx-btn ghost" href="/idees-cadeaux/">🎄 Idées cadeaux de Noël</a></div>
 <div class="pmx-trust"><span><i>⌕</i>Comparateur<br>de prix</span><span><i>€</i>Prix datés<br>et sourcés</span><span><i>✓</i>Sources<br>vérifiables</span><span><i>♥</i>100 % gratuit<br>sans inscription</span></div>
 </section>"""
-    picks, _ = partner_picks()
-    # Bannière : mascotte + 3 produits phares partenaires en photos studio nettes
-    # (demande du propriétaire du 24/11/2026, remplace le choix « mascotte seule » du 23/11).
-    want = ["Ecovacs FR", "Jowissa", "Al Jazeera Perfumes EU"]
-    by_merchant = {p["merchant"]: p for p in picks}
-    hero_picks = [by_merchant[m] for m in want if m in by_merchant] or picks[:3]
-    hero = hero.replace("__HERO_ART__", "".join(
-        f'<span class="ph ph{i}"><img src="{e(_sharp(p["image"]))}" alt="" loading="eager" decoding="async"></span>'
-        for i, p in enumerate(hero_picks[:3], 1)))
     body = f"""{START}
 {CSS}
 <div class="pmx">
