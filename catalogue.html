@@ -6611,10 +6611,10 @@ function render(){
       ?listedStatusText+"."
       :!hasVerifiedPrice
       ?(p.priceStatus==="dated"&&priceDateText
-        ?"Dernier relevé marchand du "+priceDateText+" — trop ancien ou incomplet pour être comparé."
+        ?"Prix communiqué par le marchand · relevé le "+priceDateText+"."
         :p.priceStatus==="tax_unconfirmed"
-          ?"TVA non confirmée par la source : prix exclu des comparaisons."
-          :"Aucun prix TTC récent et confirmé dans le flux.")
+          ?"Prix communiqué par le marchand."
+          :"Consultez la boutique pour connaître le prix actuel.")
       :"Prix TTC confirmé par le marchand le "+priceDateText+".";
     const amazonButton=document.createElement("a");
     amazonButton.className="offer pm-c2-cta";
@@ -6631,7 +6631,7 @@ function render(){
       amazonButton.removeAttribute("href");
       amazonButton.setAttribute("aria-disabled","true");
       amazonButton.tabIndex=-1;
-      amazonButton.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé";
+      amazonButton.hidden=true;
     }
     amazonButton.rel="noopener noreferrer sponsored";
     amazonButton.setAttribute("aria-label","Voir "+p.name+" chez "+(p.merchant||"le marchand"));
