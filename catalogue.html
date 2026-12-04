@@ -6575,16 +6575,16 @@ function render(){
     const feedDateParsed=p.feedFetchedAt?new Date(p.feedFetchedAt):null;
     const feedDateText=feedDateParsed&&Number.isFinite(feedDateParsed.getTime())?feedDateParsed.toLocaleDateString("fr-FR"):"";
     const listedSourceText=priceDateText
-      ?"Date individuelle du prix indiquée par le marchand : "+priceDateText
-      :(feedDateText?"Fichier du flux marchand récupéré le "+feedDateText+" ; date individuelle du prix non fournie":"Date individuelle du prix non fournie");
+      ?"Prix communiqué par le marchand · relevé le "+priceDateText
+      :(feedDateText?"Prix communiqué par le marchand · relevé le "+feedDateText:"Prix communiqué par le marchand");
     const shippingOf=value=>value!==null&&value!==undefined&&value!==""&&Number.isFinite(Number(value))&&Number(value)>=0?Number(value):null;
     const shippingValue=shippingOf(p.shippingPriceValue);
     const availabilityLabel=value=>{const v=String(value||"").toLowerCase().replace(/[\s_]+/g,"-");return v==="in-stock"||v==="available"?"En stock selon le marchand":v==="out-of-stock"?"Rupture indiquée":"Non renseignée";};
     const listedTaxText=p.priceTaxStatus==="included"||p.price_tax_status==="included"
-      ?"TVA indiquée incluse par le flux, à confirmer"
-      :"TVA non confirmée par le flux";
+      ?"TVA indiquée incluse par le marchand"
+      :"TVA non précisée";
     const listedAvailabilityText=availabilityLabel(p.availability)!=="Non renseignée"?availabilityLabel(p.availability):"";
-    const listedStatusText=[listedSourceText,listedTaxText,listedAvailabilityText,"à confirmer"].filter(Boolean).join(" · ");
+    const listedStatusText=[listedSourceText,listedTaxText,listedAvailabilityText].filter(Boolean).join(" · ");
     const categoryNames={tech:"High-Tech",fashion:"Mode",home:"Maison",beauty:"Beauté & Santé",kids:"Bébé & Enfant",sport:"Sport & Loisirs",auto:"Auto & Moto",diy:"Bricolage",other:"Divers"};
     const body=document.createElement("div");body.className="pm-c2-body";
     const top=document.createElement("div");top.className="pm-c2-top";
@@ -6671,16 +6671,13 @@ function render(){
       const left=document.createElement("div");left.className="pm-c2-offer-price";
       const big=document.createElement("strong");big.textContent=money(listedPrice);
       const total=document.createElement("span");total.className="pm-c2-offer-total";
-      total.textContent=shippingValue===null?"Prix indiqué hors frais de livraison":money(listedPrice+shippingValue)+" livraison incl. · à confirmer";
+      total.textContent=shippingValue===null?"Hors frais de livraison":money(listedPrice+shippingValue)+" livraison incluse (indicatif)";
       left.append(big,total);
       const mid=document.createElement("div");mid.className="pm-c2-offer-merchant";
       const shop=document.createElement("b");shop.textContent=p.merchant||"Marchand";mid.append(shop);
       if(shippingValue===0){const free=document.createElement("small");free.textContent="🚚 Livraison gratuite";mid.append(free);}
       if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true){
-        const disabled=document.createElement("small");
-        disabled.className="pm-c2-offer-cta pm-c2-offer-cta-disabled";
-        disabled.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé";
-        offer.append(left,mid,disabled);
+        offer.append(left,mid);
       }else{
         const link=document.createElement("a");link.className="pm-c2-offer-cta";link.href=p.sourceUrl;link.target="_blank";link.rel="noopener noreferrer sponsored";link.textContent="Voir l’offre";
         link.setAttribute("aria-label","Voir l’offre "+(p.merchant||"du marchand"));
