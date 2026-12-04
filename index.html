@@ -2004,7 +2004,7 @@ body > section:not(.hero):not(.pm-benefits-banner),main > section:not(.hero):not
       : '<span class="pm-hp-meta">Consultez le prix chez le marchand</span>';
     const content=visual(image,"",g.merchant,g.name)
       +(shippingKnown&&Number(g.shipping_eur)===0?'<span class="pm-hp-badge free">Livraison gratuite</span>':'')+'<div class="pm-hp-body"><span class="pm-hp-cat">Visuel marchand · '+esc(g.family_label)+' · '+esc(g.merchant)+'</span><h3 class="pm-hp-name">'+esc(g.name)+'</h3>'
-      +priceBlock+(authorized?'':'<small class="pm-hp-link-note"></small>')+'</div>';
+      +priceBlock+'</div>';
     return authorized
       ? '<a class="pm-hp-card" href="'+esc(g.url)+'" target="_blank" rel="sponsored nofollow noopener">'+content+'</a>'
       : '<div class="pm-hp-card pm-hp-card-unlinked">'+content+'</div>';
@@ -2101,7 +2101,7 @@ body > section:not(.hero):not(.pm-benefits-banner),main > section:not(.hero):not
   <a href="/soutenir.html">☕ Nous soutenir</a>
  </nav>
  <p><strong>Prix Bas Malin</strong> · comparateur de prix indépendant. Prix observés chez différents marchands, avec leur date de relevé.</p>
- <p>Les liens marchands et affiliés sont activés uniquement lorsque l’autorisation du programme est confirmée. Une demande en attente ne constitue pas un partenariat actif. Prix Bas Malin peut percevoir une commission sur les achats éligibles, sans surcoût pour vous. En tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises.</p>
+ <p>Certains liens peuvent être affiliés : Prix Bas Malin peut percevoir une commission sur les achats éligibles, sans surcoût pour vous. En tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises.</p>
  <a class="pm-tip-fab" href="/soutenir.html" aria-label="Soutenir Prix Bas Malin">☕ Soutenir</a>
 </footer>
 <script id="pm-seasonal-theme-script">
