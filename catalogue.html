@@ -6420,9 +6420,22 @@ function render(){
   countEl.textContent=found.length.toLocaleString("fr-FR")+" produits • Page "+pmCurrentPage.toLocaleString("fr-FR")+" sur "+totalPages.toLocaleString("fr-FR");
   if(!found.length){
     const query=searchEl.value.trim();
+    const isGtaQuery=/(?:\bgta\s*(?:6|vi)\b|\bgrand theft auto\s*(?:6|vi)\b)/i.test(query);
     const empty=document.createElement("div");empty.className="empty pm-catalogue-no-feed";
-    const title=document.createElement("strong");title.textContent="Aucune fiche complète et vérifiée pour cette recherche pour le moment.";
-    const message=document.createElement("p");message.textContent="Essayez une autre recherche ou explorez les produits disponibles dans nos catégories.";
+    const title=document.createElement("strong");title.textContent=isGtaQuery?"GTA VI est disponible sur PS5 et optimisé pour PS5 Pro.":"Aucune fiche complète et vérifiée pour cette recherche pour le moment.";
+    const message=document.createElement("p");message.textContent=isGtaQuery?"Consultez l’édition Standard proposée sur le PlayStation Store et comparez les consoles PS5.":"Essayez une autre recherche ou explorez les produits disponibles dans nos catégories.";
+    if(isGtaQuery){
+      const feature=document.createElement("article");feature.className="pm-gta-search";
+      const image=document.createElement("img");image.src="/assets/produits/ps5-slim.jpg";image.alt="Console PlayStation 5 Slim compatible avec GTA VI";image.loading="lazy";image.decoding="async";
+      const copy=document.createElement("div"),heading=document.createElement("h2");heading.textContent="GTA VI · Édition Standard PS5";
+      const detail=document.createElement("p");detail.textContent="Disponible sur PlayStation 5. Également optimisé pour PS5 Pro.";
+      const price=document.createElement("div");price.className="pm-gta-search-price";price.append(document.createTextNode("PlayStation Store"));const amount=document.createElement("strong");amount.textContent="79,99 €";price.append(amount);
+      const actions=document.createElement("div");actions.className="pm-gta-search-actions";
+      const store=document.createElement("a");store.href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001";store.target="_blank";store.rel="noopener noreferrer";store.textContent="Voir GTA VI chez PlayStation ↗";
+      const compare=document.createElement("a");compare.href="/prix/ps5-slim.html";compare.textContent="Comparer les PS5 →";
+      const page=document.createElement("a");page.href="/prix/gta-6-ps5.html";page.textContent="Toutes les infos GTA VI";
+      actions.append(store,compare,page);copy.append(heading,detail,price,actions);feature.append(image,copy);empty.append(title,message,feature);
+    }
     const links=document.createElement("div");links.className="pm-catalogue-external-searches";
     const shopping=document.createElement("a");shopping.href="https://www.google.com/search?"+new URLSearchParams({tbm:"shop",q:query||"produits populaires"}).toString();shopping.target="_blank";shopping.rel="noopener noreferrer";shopping.textContent="Explorer Google Shopping ↗";
     const amazon=document.createElement("a");amazon.href="https://www.amazon.fr/s?"+new URLSearchParams({k:query||"produits populaires",tag:"prixbasmalin2-21"}).toString();amazon.target="_blank";amazon.rel="noopener noreferrer sponsored";amazon.textContent="Voir Amazon ↗";
@@ -7381,6 +7394,9 @@ searchEl.addEventListener("input",()=>{selectedBrand="";render();if(searchEl.val
 .pm-catalogue-external-searches{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px}
 .pm-catalogue-external-searches a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:9px 13px;border-radius:10px;background:#ff650b;color:#fff;font-weight:800;font-size:13px}
 .pm-catalogue-external-searches a+ a{background:#26364b;border:1px solid #52647b}
+.pm-gta-search{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;margin-top:8px;padding:16px;border:1px solid #ff7b32;border-radius:16px;background:radial-gradient(ellipse at 80% 50%,#ff7b3225,transparent 58%),linear-gradient(120deg,#111720,#21130d)}
+.pm-gta-search img{display:block;width:100%;max-height:130px;object-fit:contain;filter:drop-shadow(0 10px 12px #0008)}.pm-gta-search h2{margin:0 0 7px;color:#fff;font-size:23px}.pm-gta-search p{margin:0 0 9px;color:#d4dce7;line-height:1.45}.pm-gta-search-price{margin:0 0 10px;color:#c5ceda;font-size:13px}.pm-gta-search-price strong{margin-left:7px;color:#fff;font-size:21px}.pm-gta-search-actions{display:flex;flex-wrap:wrap;gap:8px}.pm-gta-search-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:39px;padding:8px 12px;border-radius:9px;background:#ff741d;color:#fff;font-size:13px;font-weight:850;text-decoration:none}.pm-gta-search-actions a+ a{background:#202c3b;border:1px solid #506176}
+@media(max-width:560px){.pm-gta-search{grid-template-columns:1fr;gap:4px}.pm-gta-search img{max-height:120px}.pm-gta-search h2{font-size:20px}}
 .pm-awin-gallery{display:flex;gap:6px;overflow-x:auto;padding:7px 1px 1px;scrollbar-width:thin}
 .pm-awin-thumb{flex:0 0 42px;width:42px;height:42px;padding:2px;border:1px solid #45556a;border-radius:8px;background:#fff;overflow:hidden}
 .pm-awin-thumb.active{border:2px solid #ff650b}
@@ -7744,3 +7760,4 @@ function pmSheetMerchantName(id){return pmSheetMerchantNames[id]||String(id||"Ma
 }
 @media(prefers-reduced-motion:reduce){#products .pm-product-row-rail .photo img{transition:none!important}}
 </style>
+

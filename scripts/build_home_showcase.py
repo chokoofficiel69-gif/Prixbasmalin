@@ -178,6 +178,10 @@ CSS = """<style id="pm-showcase-style">
 .pmx-card ul,.pmx-cmp-l{list-style:none;margin:6px 0;padding:0}
 .pmx-card li{display:flex;justify-content:space-between;gap:8px;padding:5px 2px;border-top:1px solid var(--line);font-size:13px;color:#dbe3ee}
 .pmx-card li.b b{color:#ff3b30}
+.pmx-gta{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:24px;padding:24px;border:1px solid #ff7b32;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 82% 50%,#ff6a1a33,transparent 58%),linear-gradient(120deg,#10131b,#1b1010);box-shadow:0 12px 30px #0005}
+.pmx-gta-copy{position:relative;z-index:1}.pmx-gta-kicker{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border:1px solid #ff8a45;border-radius:999px;color:#ffb36c;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.07em}
+.pmx-gta h2{margin:12px 0 8px;color:#fff;font-size:clamp(25px,3vw,38px);line-height:1.06;letter-spacing:-.7px}.pmx-gta h2 span{color:#ff741d}.pmx-gta p{max-width:620px;margin:0 0 16px;color:#e0e5ed;line-height:1.5}.pmx-gta-price{display:flex;align-items:baseline;gap:9px;margin:0 0 16px;color:#c5ceda;font-size:13px}.pmx-gta-price strong{color:#fff;font-size:26px;font-weight:900}.pmx-gta-actions{display:flex;flex-wrap:wrap;gap:9px}.pmx-gta-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border-radius:10px;background:#ff741d;color:#fff;text-decoration:none;font-weight:900}.pmx-gta-actions a.secondary{border:1px solid #626875;background:#11141b}.pmx-gta-console{display:flex;justify-content:center;align-items:center;min-height:210px;border-radius:16px;background:radial-gradient(ellipse at 50% 70%,#fff2,transparent 65%)}.pmx-gta-console img{display:block;width:min(100%,360px);max-height:230px;object-fit:contain;filter:drop-shadow(0 18px 22px #000b)}
+@media(max-width:680px){.pmx-gta{grid-template-columns:1fr;gap:4px;padding:18px}.pmx-gta h2{font-size:27px}.pmx-gta-console{grid-row:1;min-height:145px}.pmx-gta-console img{max-height:160px;width:min(85%,300px)}.pmx-gta-actions a{flex:1 1 150px}}
 .pmx-go{margin-top:auto;display:flex;justify-content:center;align-items:center;min-height:40px;border-radius:10px;background:linear-gradient(100deg,var(--o2),var(--o));color:#fff!important;font-weight:850;text-decoration:none;font-size:14px}
 .pmx-ban{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .pmx-noel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.pmx-noel a{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:14px;background:linear-gradient(140deg,#1a2230,#2a1a10);border:1px solid #5a3412;color:#fff;text-decoration:none}.pmx-noel b{font-size:15px}.pmx-noel small{color:#c9d3e0;font-size:12px}.pmx-noel a:hover{border-color:#ff7a1a}
@@ -414,6 +418,15 @@ def popular_section(products):
 <div class="pmx-rail pmx-offers">{markup}</div></section>'''
 
 
+def gta_feature_section():
+    return '''<section class="pmx-sec pmx-gta" aria-labelledby="pmx-gta-title">
+<div class="pmx-gta-copy"><span class="pmx-gta-kicker">🎮 À la une · GTA VI</span><h2 id="pmx-gta-title">GTA VI est disponible<br><span>sur PlayStation 5</span></h2>
+<p>Le jeu est disponible sur PS5 et optimisé pour PS5 Pro. Retrouvez l’édition Standard sur le PlayStation Store et choisissez la console qui vous convient.</p>
+<div class="pmx-gta-price"><span>Édition Standard · PlayStation Store</span><strong>79,99 €</strong></div>
+<div class="pmx-gta-actions"><a href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001" target="_blank" rel="noopener noreferrer">Voir GTA VI chez PlayStation ↗</a><a class="secondary" href="/prix/ps5-slim.html">Comparer les PS5 →</a></div></div>
+<a class="pmx-gta-console" href="/prix/ps5-slim.html" aria-label="Comparer les consoles PS5"><img src="/assets/produits/ps5-slim.jpg" alt="Console PlayStation 5 Slim, compatible avec GTA VI" loading="lazy" decoding="async"></a></section>'''
+
+
 def build_block():
     all_sheets = json.loads((ROOT / "data" / "fiches-produits.json").read_text(encoding="utf-8"))["products"]
     ref_date = max(p["last_date"] for p in all_sheets if p.get("last_date"))
@@ -443,6 +456,7 @@ def build_block():
 {CSS}
 <div class="pmx">
 {hero}
+{gta_feature_section()}
 {popular_section(all_sheets)}
 <section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tout le comparateur →</a><small>Les produits les plus suivis, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
 <div class="pmx-rail pmx-offers">{"".join(offer_card(p) for p in top)}</div></section>
@@ -490,3 +504,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
