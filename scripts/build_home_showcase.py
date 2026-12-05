@@ -410,7 +410,7 @@ def popular_section(products):
                 f'<h3>{name}</h3><small>Très consulté · prix et marchands à comparer</small>'
                 f'<a class="pmx-go" href="/prix/{pid}.html">Voir le produit →</a></article>')
     markup = "".join(card(product) for product in fallback)
-    return f'''<section class="pmx-sec" aria-labelledby="pmx-popular-t"><div class="pmx-head"><h2 id="pmx-popular-t">👀 Les produits qui <span>attirent</span></h2><small>Sélection fondée sur les consultations des fiches et les clics vers les marchands observés sur les 30 derniers jours. Les ventes ne sont pas attribuées par produit dans les rapports partenaires disponibles.</small></div>
+    return f'''<section class="pmx-sec" aria-labelledby="pmx-popular-t"><div class="pmx-head"><h2 id="pmx-popular-t">👀 Les produits que tout le monde <span>s’arrache</span></h2><small>Sélection fondée sur les consultations des fiches et les clics vers les marchands observés sur les 30 derniers jours. Les ventes ne sont pas attribuées par produit dans les rapports partenaires disponibles.</small></div>
 <div class="pmx-rail pmx-offers">{markup}</div></section>'''
 
 
