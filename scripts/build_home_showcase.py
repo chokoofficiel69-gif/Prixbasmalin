@@ -29,6 +29,9 @@ e = lambda s: html.escape(str(s), quote=True)
 
 TOP_IDS = ["airpods-4", "manette-switch-pro", "macbook-air-13-m5", "playstation-vr2", "iphone-17", "switch"]
 COMPARE_ID = "airpods-4"
+# Classement observé dans les consultations humaines des 30 derniers jours.
+# Les deux premiers produits sans photo autorisée sont volontairement écartés.
+POPULAR_FALLBACK_IDS = ["ps5-slim", "playstation-portal", "switch"]
 # Écarts et « plus bas prix » calculés uniquement sur des relevés récents : un prix vieux de
 # plusieurs semaines ou un produit reconditionné fausserait la comparaison avec le neuf.
 FRESH_DAYS = 3
@@ -389,6 +392,28 @@ def partner_section():
             f'<div class="pmx-rail pmx-offers">{"".join(partner_card(p, day) for p in picks)}</div></section>')
 
 
+def popular_section(products):
+    eligible = {}
+    for product in products:
+        image = str(product.get("image") or "")
+        if image.startswith("/assets/produits/") and (ROOT / image.lstrip("/")).is_file():
+            eligible[product["id"]] = product
+    fallback = [eligible[i] for i in POPULAR_FALLBACK_IDS if i in eligible]
+    if not fallback:
+        return ""
+    def card(product):
+        pid = e(product["id"])
+        name = e(product.get("name") or product["id"])
+        image = e(product["image"])
+        return (f'<article class="pmx-card pmx-popular-card" data-product-id="{pid}">'
+                f'<a class="pmx-ph" href="/prix/{pid}.html"><img src="{image}" alt="{name}" loading="lazy" decoding="async"></a>'
+                f'<h3>{name}</h3><small>Très consulté · prix et marchands à comparer</small>'
+                f'<a class="pmx-go" href="/prix/{pid}.html">Voir le produit →</a></article>')
+    markup = "".join(card(product) for product in fallback)
+    return f'''<section class="pmx-sec" aria-labelledby="pmx-popular-t"><div class="pmx-head"><h2 id="pmx-popular-t">👀 Les produits qui <span>attirent</span></h2><small>Sélection fondée sur les consultations des fiches et les clics vers les marchands observés sur les 30 derniers jours. Les ventes ne sont pas attribuées par produit dans les rapports partenaires disponibles.</small></div>
+<div class="pmx-rail pmx-offers">{markup}</div></section>'''
+
+
 def build_block():
     all_sheets = json.loads((ROOT / "data" / "fiches-produits.json").read_text(encoding="utf-8"))["products"]
     ref_date = max(p["last_date"] for p in all_sheets if p.get("last_date"))
@@ -420,6 +445,7 @@ def build_block():
 {hero}
 <section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tout le comparateur →</a><small>Les produits les plus suivis, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
 <div class="pmx-rail pmx-offers">{"".join(offer_card(p) for p in top)}</div></section>
+{popular_section(all_sheets)}
 <section class="pmx-sec" aria-labelledby="pmx-noel-t"><div class="pmx-head"><h2 id="pmx-noel-t">🎄 Guides cadeaux de <span>Noël</span></h2><a href="/guides.html">Tous les guides →</a><small>Les bons critères pour offrir sans se tromper</small></div>
 <div class="pmx-noel"><a href="/guide-cadeaux-noel-2026.html"><b>🎁 Idées cadeaux 2026</b><small>Les cadeaux qui font plaisir</small></a><a href="/guide-quel-bijou-offrir.html"><b>💍 Quel bijou offrir ?</b><small>Or, argent, tailles</small></a><a href="/guide-quelle-montre-offrir.html"><b>⌚ Quelle montre offrir ?</b><small>Taille, quartz, bracelet</small></a><a href="/guide-quelle-machine-a-cafe-choisir.html"><b>☕ Machine à café</b><small>Capsules, grains, filtre</small></a><a href="/guide-quelle-ps5-choisir.html"><b>🎮 Quelle PS5 choisir ?</b><small>Slim, Digital ou Pro</small></a><a href="/guide-cadeaux-derniere-minute.html"><b>⏰ Dernière minute</b><small>Livré à temps pour Noël</small></a></div></section>
 <section class="pmx-sec" aria-labelledby="pmx-cats-t"><div class="pmx-head"><h2 id="pmx-cats-t">Nos grandes <span>catégories</span></h2><a href="/catalogue.html">Voir tout le catalogue →</a></div>
