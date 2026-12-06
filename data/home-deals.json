@@ -1221,8 +1221,9 @@
  "rotation": {
   "interval_hours": 48,
   "last_rotated_at": "2026-12-05T09:39:33.421069Z",
-  "status": "waiting_48h",
-  "selected_count": 48
+  "status": "held_stale_catalog",
+  "selected_count": 48,
+  "last_attempt_at": "2026-12-06T09:24:27.647654Z"
  },
  "rotation_history": [
   {
