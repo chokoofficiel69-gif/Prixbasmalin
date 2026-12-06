@@ -1,6 +1,6 @@
 """Génère les icônes de l'appli (assets/app/*.png) à partir du logo SVG.
 
-Lancé par le workflow « Construire les icônes de l'appli » (rsvg-convert + Pillow).
+À relancer à la main si le logo change (nécessite rsvg-convert et Pillow).
 """
 import pathlib
 import subprocess
