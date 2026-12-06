@@ -452,7 +452,7 @@ def gta_feature_section():
 <p>Le jeu est disponible sur PS5 et optimisé pour PS5 Pro. Retrouvez l’édition Standard sur le PlayStation Store et choisissez la console qui vous convient.</p>
 <div class="pmx-gta-price"><span>Édition Standard · PlayStation Store</span><strong>79,99 €</strong></div>
 <div class="pmx-gta-actions"><a href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001" target="_blank" rel="noopener noreferrer">Voir GTA VI chez PlayStation ↗</a><a class="secondary" href="/prix/ps5-slim.html">Comparer les PS5 →</a></div></div>
-<a class="pmx-gta-console pmx-gta-art" href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001" target="_blank" rel="noopener noreferrer" aria-label="Voir GTA VI sur le PlayStation Store"><img src="/assets/produits/gta-6-illustration-officielle.jpg" alt="Illustration officielle de Grand Theft Auto VI" width="960" height="540" loading="lazy" decoding="async"><small>Illustration © Rockstar Games</small></a></section>'''
+<a class="pmx-gta-console pmx-gta-art" href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001" target="_blank" rel="noopener noreferrer" aria-label="Voir GTA VI sur le PlayStation Store"><img src="/assets/produits/gta-6-illustration-officielle.jpg" alt="Illustration officielle de Grand Theft Auto VI" width="576" height="324" loading="lazy" decoding="async"><small>Illustration © Rockstar Games</small></a></section>'''
 
 
 def build_block():
