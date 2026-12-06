@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Prix Bas Malin",
+  "short_name": "Prix Bas Malin",
+  "description": "Comparez les prix, suivez les historiques et trouvez les bons plans avant d'acheter.",
+  "lang": "fr-FR",
+  "dir": "ltr",
+  "start_url": "/?source=appli",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#080b10",
+  "theme_color": "#080b10",
+  "categories": ["shopping", "lifestyle"],
+  "icons": [
+    { "src": "/assets/app/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/app/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/app/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/assets/app/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Catalogue", "short_name": "Catalogue", "url": "/catalogue.html?source=appli", "icons": [{ "src": "/assets/app/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Bons plans", "short_name": "Offres", "url": "/offres.html?source=appli", "icons": [{ "src": "/assets/app/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Guides d'achat", "short_name": "Guides", "url": "/guides.html?source=appli", "icons": [{ "src": "/assets/app/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
