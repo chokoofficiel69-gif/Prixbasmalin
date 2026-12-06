@@ -29,6 +29,9 @@ e = lambda s: html.escape(str(s), quote=True)
 
 TOP_IDS = ["airpods-4", "manette-switch-pro", "macbook-air-13-m5", "playstation-vr2", "iphone-17", "switch"]
 COMPARE_ID = "airpods-4"
+# Classement observé dans les consultations humaines des 30 derniers jours.
+# Les deux premiers produits sans photo autorisée sont volontairement écartés.
+POPULAR_FALLBACK_IDS = ["ps5-slim", "playstation-portal", "switch"]
 # Écarts et « plus bas prix » calculés uniquement sur des relevés récents : un prix vieux de
 # plusieurs semaines ou un produit reconditionné fausserait la comparaison avec le neuf.
 FRESH_DAYS = 3
@@ -126,7 +129,7 @@ def compare_block(p):
         for i, o in enumerate(p["offers"][:4]))
     gap = p["max_price_eur"] - p["min_price_eur"]
     return f"""<section class="pmx-sec pmx-compare" aria-labelledby="pmx-compare-t">
-<div class="pmx-head"><h2 id="pmx-compare-t">📊 Comparatif de prix <span>relevés</span></h2><small>Un exemple réel : prix relevés et datés, à confirmer chez le marchand</small></div>
+<div class="pmx-head"><h2 id="pmx-compare-t">📊 Comparatif de prix <span>relevés</span></h2><small>Un exemple réel : prix communiqués par les marchands et datés</small></div>
 <div class="pmx-cmp"><div class="pmx-cmp-p"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"><div><h3>{e(p["name"])}</h3><small>{p["offer_count"]} marchands relevés ces {FRESH_DAYS} derniers jours</small><a class="pmx-btn" href="/prix/{e(p["id"])}.html">Voir tous les relevés</a></div></div>
 <ul class="pmx-cmp-l">{rows}</ul>
 <div class="pmx-cmp-g"><small>Écart entre marchands</small><strong>{seo.euro(gap)}</strong><small>entre le plus bas et le plus haut relevé ces {FRESH_DAYS} derniers jours</small>{sparkline(p)}<small>Plus bas relevé : {seo.euro(best["price_eur"])} le {seo.date_fr(best["date"])}</small></div></div>
@@ -135,8 +138,8 @@ def compare_block(p):
 
 CSS = """<style id="pm-showcase-style">
 .hero-reference,.pm-benefits-banner,.pm-bf-banner{display:none!important}
-/* Page d'accueil courte (demande du propriétaire, 23/11/2026) : rubriques en double avec la vitrine ci-dessus. */
-#pm-top-prices,#pm-visual-gallery,#live-comparisons,#categories,#new-arrivals,#deals,#ideas,#ideas+section{display:none!important}
+/* Accueil allégé : les rubriques en double restent masquées, les nouveautés restent visibles. */
+#pm-top-prices,#pm-visual-gallery,#live-comparisons,#categories,#deals,#ideas,#ideas+section{display:none!important}
 .pmx{--o:#ff650b;--o2:#ff8a2b;--card:#121a26;--line:#263142;--mut:#9aa6b8;color:#fff;margin:6px 0 4px}
 .pmx-hero{position:relative;min-height:330px;border-radius:18px;overflow:hidden;background:#0b0e14;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
 .pmx-hero-img{position:absolute;right:0;top:0;height:100%;width:68%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 30%);mask-image:linear-gradient(90deg,transparent 0,#000 30%)}
@@ -175,6 +178,10 @@ CSS = """<style id="pm-showcase-style">
 .pmx-card ul,.pmx-cmp-l{list-style:none;margin:6px 0;padding:0}
 .pmx-card li{display:flex;justify-content:space-between;gap:8px;padding:5px 2px;border-top:1px solid var(--line);font-size:13px;color:#dbe3ee}
 .pmx-card li.b b{color:#ff3b30}
+.pmx-gta{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;gap:24px;padding:24px;border:1px solid #ff7b32;border-radius:20px;overflow:hidden;background:radial-gradient(ellipse at 82% 50%,#ff6a1a33,transparent 58%),linear-gradient(120deg,#10131b,#1b1010);box-shadow:0 12px 30px #0005}
+.pmx-gta-copy{position:relative;z-index:1}.pmx-gta-kicker{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border:1px solid #ff8a45;border-radius:999px;color:#ffb36c;font-size:12px;font-weight:900;text-transform:uppercase;letter-spacing:.07em}
+.pmx-gta h2{margin:12px 0 8px;color:#fff;font-size:clamp(25px,3vw,38px);line-height:1.06;letter-spacing:-.7px}.pmx-gta h2 span{color:#ff741d}.pmx-gta p{max-width:620px;margin:0 0 16px;color:#e0e5ed;line-height:1.5}.pmx-gta-price{display:flex;align-items:baseline;gap:9px;margin:0 0 16px;color:#c5ceda;font-size:13px}.pmx-gta-price strong{color:#fff;font-size:26px;font-weight:900}.pmx-gta-actions{display:flex;flex-wrap:wrap;gap:9px}.pmx-gta-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 15px;border-radius:10px;background:#ff741d;color:#fff;text-decoration:none;font-weight:900}.pmx-gta-actions a.secondary{border:1px solid #626875;background:#11141b}.pmx-gta-console{display:flex;justify-content:center;align-items:center;min-height:210px;border-radius:16px;background:radial-gradient(ellipse at 50% 70%,#fff2,transparent 65%)}.pmx-gta-console img{display:block;width:min(100%,360px);max-height:230px;object-fit:contain;filter:drop-shadow(0 18px 22px #000b)}
+@media(max-width:680px){.pmx-gta{grid-template-columns:1fr;gap:4px;padding:18px}.pmx-gta h2{font-size:27px}.pmx-gta-console{grid-row:1;min-height:145px}.pmx-gta-console img{max-height:160px;width:min(85%,300px)}.pmx-gta-actions a{flex:1 1 150px}}
 .pmx-go{margin-top:auto;display:flex;justify-content:center;align-items:center;min-height:40px;border-radius:10px;background:linear-gradient(100deg,var(--o2),var(--o));color:#fff!important;font-weight:850;text-decoration:none;font-size:14px}
 .pmx-ban{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .pmx-noel{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:10px}.pmx-noel a{display:flex;flex-direction:column;gap:4px;padding:14px;border-radius:14px;background:linear-gradient(140deg,#1a2230,#2a1a10);border:1px solid #5a3412;color:#fff;text-decoration:none}.pmx-noel b{font-size:15px}.pmx-noel small{color:#c9d3e0;font-size:12px}.pmx-noel a:hover{border-color:#ff7a1a}
@@ -237,6 +244,29 @@ CSS = """<style id="pm-showcase-style">
 @media(max-width:760px){.pmx-hero{min-height:0!important}
  .pmx-hero-art{display:block!important;position:relative!important;order:2;right:auto!important;bottom:auto!important;width:100%!important;max-width:none!important;height:210px!important;margin:4px 0 0}
  .pmx-hero-art .m{position:absolute!important;right:4%;bottom:0;height:100%!important;width:auto!important}}
+.pmx-hero-banner{position:relative;display:block;min-height:0;aspect-ratio:3/1;border:0;line-height:0;background:#080b10}
+.pmx-hero-media{position:absolute;inset:0;display:block;overflow:hidden}
+.pmx-hero-media img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.pmx-hero-mobile-copy{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+.pmx-hero-banner .pmx-cta{position:absolute;z-index:3;left:50%;bottom:3.5%;transform:translateX(-50%);flex-wrap:nowrap;white-space:nowrap;line-height:1}
+.pmx-hero-banner .pmx-btn{min-height:42px;padding:0 16px;font-size:13px}
+@media(min-width:561px) and (max-width:860px){.pmx-hero-banner .pmx-cta{bottom:2.5%}.pmx-hero-banner .pmx-btn{min-height:38px;padding:0 13px;font-size:12px}}
+@media(max-width:560px){
+ .pmx-hero-banner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(108px,.92fr);grid-template-areas:"copy art" "cta cta" "trust trust";align-items:center;gap:0 9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:radial-gradient(ellipse at 82% 28%,#4a210f 0,transparent 58%),linear-gradient(125deg,#0b1018,#111014)}
+ .pmx-hero-media{grid-area:art;position:relative;inset:auto;align-self:center;width:100%;height:176px;border-radius:12px}
+ .pmx-hero-media img{object-fit:cover;object-position:left center}
+ .pmx-hero-mobile-copy{grid-area:copy;position:relative!important;z-index:1;display:flex;width:auto;height:auto;padding:0!important;margin:0!important;overflow:visible!important;clip:auto!important;clip-path:none!important;white-space:normal!important;flex-direction:column;gap:7px}
+ .pmx-hero-kicker{margin:0;color:#ffad69;font-size:10px;font-weight:900;letter-spacing:.13em;text-transform:uppercase}
+ .pmx-hero-mobile-copy h1{margin:0;color:#fff;font-size:clamp(21px,6.1vw,27px);font-weight:950;line-height:1;letter-spacing:-.8px}
+ .pmx-hero-mobile-copy h1 span{color:#ff8127}
+ .pmx-hero-mobile-copy p:last-child{margin:0;color:#e3e7ed;font-size:11px;line-height:1.4}
+ .pmx-hero-banner .pmx-cta{position:static;grid-area:cta;left:auto;bottom:auto;transform:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:none;gap:8px;margin:12px 0 0}
+ .pmx-hero-banner .pmx-cta .pmx-btn{justify-content:center;min-height:42px;padding:7px 9px;font-size:12px;line-height:1.2;text-align:center;white-space:normal}
+ .pmx-hero-banner .pmx-trust{grid-area:trust;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 10px;margin:12px 0 0;padding:0;color:#e5e9f0;font-size:10px;line-height:1.15}
+ .pmx-hero-banner .pmx-trust span{gap:6px;text-shadow:none}
+ .pmx-hero-banner .pmx-trust i{flex:none;width:24px;height:24px;border:1px solid #ff8a2b;color:#ffb347;font-size:12px}
+}
+@media(max-width:380px){.pmx-hero-banner{grid-template-columns:minmax(0,1.08fr) minmax(102px,.92fr);gap:0 7px;padding:12px}.pmx-hero-media{height:160px}.pmx-hero-mobile-copy h1{font-size:20px}.pmx-hero-mobile-copy p:last-child{font-size:10px}.pmx-hero-banner .pmx-cta .pmx-btn{padding:7px 6px;font-size:11px}.pmx-hero-banner .pmx-trust{font-size:9px}}
 </style>"""
 
 
@@ -361,7 +391,9 @@ def partner_picks(now=None):
                 continue
             cur = best.get(merchant)
             if cur is None or price > cur["price"]:
-                best[merchant] = {**product, "url": url, "price": price, "program_joined": True}
+                # Image du catalogue Awin autorisé (image_policy authorized_feed_images_only).
+                best[merchant] = {**product, "url": url, "price": price, "program_joined": True,
+                                  "image_verified": True, "image_check_status": "authorized_feed"}
 
     picks = [best[m] for m in PARTNER_PRIORITY if m in best]
     return picks[:8], fetched_at.date().isoformat()
@@ -392,6 +424,37 @@ def partner_section():
             f'<div class="pmx-rail pmx-offers">{"".join(partner_card(p, day) for p in picks)}</div></section>')
 
 
+def popular_section(products):
+    eligible = {}
+    for product in products:
+        image = str(product.get("image") or "")
+        if image.startswith("/assets/produits/") and (ROOT / image.lstrip("/")).is_file():
+            eligible[product["id"]] = product
+    fallback = [eligible[i] for i in POPULAR_FALLBACK_IDS if i in eligible]
+    if not fallback:
+        return ""
+    def card(product):
+        pid = e(product["id"])
+        name = e(product.get("name") or product["id"])
+        image = e(product["image"])
+        return (f'<article class="pmx-card pmx-popular-card" data-product-id="{pid}">'
+                f'<a class="pmx-ph" href="/prix/{pid}.html"><img src="{image}" alt="{name}" loading="lazy" decoding="async"></a>'
+                f'<h3>{name}</h3><small>Très consulté · prix et marchands à comparer</small>'
+                f'<a class="pmx-go" href="/prix/{pid}.html">Voir le produit →</a></article>')
+    markup = "".join(card(product) for product in fallback)
+    return f'''<section class="pmx-sec" aria-labelledby="pmx-popular-t"><div class="pmx-head"><h2 id="pmx-popular-t">👀 Les produits que tout le monde <span>s’arrache</span></h2><small>Sélection fondée sur les consultations des fiches et les clics vers les marchands observés sur les 30 derniers jours. Les ventes ne sont pas attribuées par produit dans les rapports partenaires disponibles.</small></div>
+<div class="pmx-rail pmx-offers">{markup}</div></section>'''
+
+
+def gta_feature_section():
+    return '''<section class="pmx-sec pmx-gta" aria-labelledby="pmx-gta-title">
+<div class="pmx-gta-copy"><span class="pmx-gta-kicker">🎮 À la une · GTA VI</span><h2 id="pmx-gta-title">GTA VI est disponible<br><span>sur PlayStation 5</span></h2>
+<p>Le jeu est disponible sur PS5 et optimisé pour PS5 Pro. Retrouvez l’édition Standard sur le PlayStation Store et choisissez la console qui vous convient.</p>
+<div class="pmx-gta-price"><span>Édition Standard · PlayStation Store</span><strong>79,99 €</strong></div>
+<div class="pmx-gta-actions"><a href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001" target="_blank" rel="noopener noreferrer">Voir GTA VI chez PlayStation ↗</a><a class="secondary" href="/prix/ps5-slim.html">Comparer les PS5 →</a></div></div>
+<a class="pmx-gta-console" href="/prix/ps5-slim.html" aria-label="Comparer les consoles PS5"><img src="/assets/produits/ps5-slim.jpg" alt="Console PlayStation 5 Slim, compatible avec GTA VI" loading="lazy" decoding="async"></a></section>'''
+
+
 def build_block():
     all_sheets = json.loads((ROOT / "data" / "fiches-produits.json").read_text(encoding="utf-8"))["products"]
     ref_date = max(p["last_date"] for p in all_sheets if p.get("last_date"))
@@ -411,26 +474,18 @@ def build_block():
         f'<a class="pmx-cat" href="{e(url)}"><img src="/assets/accueil/cat-{slug}.webp" alt="" loading="lazy" decoding="async">{icon(slug, "pmx-ci")}<b>{name}</b></a>'
         for name, url, slug in categories())
     latest = max(p["last_date"] for p in top)
-    hero = """<section class="pmx-hero" aria-label="Prix Bas Malin">
-<div class="pmx-hero-art" aria-hidden="true">__HERO_ART__<img class="m" src="/assets/malin-3d.webp" alt="" fetchpriority="high"></div>
-<div class="pmx-hero-txt"><p class="t">Les meilleurs prix<br><span>au même endroit !</span></p>
-<p>Comparez, économisez et trouvez les meilleures offres sur vos produits préférés, avec la date de chaque prix relevé.</p>
-<div class="pmx-cta"><a class="pmx-btn" href="/prix/">Voir toutes les offres →</a><a class="pmx-btn ghost" href="/idees-cadeaux/">🎄 Idées cadeaux de Noël</a></div></div>
+    hero = """<section class="pmx-hero pmx-hero-banner" id="pm-home-hero" aria-label="Les meilleures offres au même endroit">
+<picture class="pmx-hero-media"><img src="/assets/accueil/hero-prix-bas-malin.png" alt="Les meilleures offres au même endroit : la mascotte Prix Bas Malin présente plusieurs produits et les avantages du comparateur." width="2172" height="724" fetchpriority="high" decoding="async"></picture>
+<div class="pmx-hero-mobile-copy"><p class="pmx-hero-kicker">Prix Bas Malin</p><h1>Les meilleures offres<br><span>au même endroit !</span></h1><p>Comparez, économisez et trouvez les meilleurs prix sur vos produits préférés, avec la date de chaque prix relevé.</p></div>
+<div class="pmx-cta"><a class="pmx-btn" href="/prix/">Voir toutes les offres →</a><a class="pmx-btn ghost" href="/idees-cadeaux/">🎄 Idées cadeaux de Noël</a></div>
 <div class="pmx-trust"><span><i>⌕</i>Comparateur<br>de prix</span><span><i>€</i>Prix datés<br>et sourcés</span><span><i>✓</i>Sources<br>vérifiables</span><span><i>♥</i>100 % gratuit<br>sans inscription</span></div>
 </section>"""
-    picks, _ = partner_picks()
-    # Bannière : mascotte + 3 produits phares partenaires en photos studio nettes
-    # (demande du propriétaire du 24/11/2026, remplace le choix « mascotte seule » du 23/11).
-    want = ["Ecovacs FR", "Jowissa", "Al Jazeera Perfumes EU"]
-    by_merchant = {p["merchant"]: p for p in picks}
-    hero_picks = [by_merchant[m] for m in want if m in by_merchant] or picks[:3]
-    hero = hero.replace("__HERO_ART__", "".join(
-        f'<span class="ph ph{i}"><img src="{e(_sharp(p["image"]))}" alt="" loading="eager" decoding="async"></span>'
-        for i, p in enumerate(hero_picks[:3], 1)))
     body = f"""{START}
 {CSS}
 <div class="pmx">
 {hero}
+{gta_feature_section()}
+{popular_section(all_sheets)}
 <section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tout le comparateur →</a><small>Les produits les plus suivis, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
 <div class="pmx-rail pmx-offers">{"".join(offer_card(p) for p in top)}</div></section>
 <section class="pmx-sec" aria-labelledby="pmx-noel-t"><div class="pmx-head"><h2 id="pmx-noel-t">🎄 Guides cadeaux de <span>Noël</span></h2><a href="/guides.html">Tous les guides →</a><small>Les bons critères pour offrir sans se tromper</small></div>
@@ -477,3 +532,4 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+

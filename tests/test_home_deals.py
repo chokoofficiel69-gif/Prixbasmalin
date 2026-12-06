@@ -267,7 +267,7 @@ class HomeDealsTests(unittest.TestCase):
         self.assertIn("Programme non rejoint · lien affilié désactivé", page)
         self.assertIn("const giftPriceIsCurrent=g=>", page)
         self.assertIn("g.image_verified!==true", page)
-        self.assertIn("Prix non vérifié", page)
+        self.assertIn("Consultez le prix chez le marchand", page)
         self.assertIn('giftRail.querySelectorAll("img")', page)
         self.assertIn("Prix observés", page)
         self.assertIn("prix affichés seulement si date marchande récente et TTC confirmé", page)
