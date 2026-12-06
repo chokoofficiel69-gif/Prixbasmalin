@@ -272,9 +272,8 @@ CSS = """<style id="pm-showcase-style">
 
 # Coups de cœur partenaires : photos de studio fournies par les marchands dans leurs flux autorisés
 # (image vérifiée par data/home-deals.json) et prix du flux marchand, daté et « à confirmer ».
-# Ordre = gain moyen par clic (EPC) relevé dans le répertoire Awin le 29/11/2026 :
-# Jowissa 2,19 $, Fiido 1,41 $, Imou 0,33 € ; les autres viennent ensuite.
-PARTNER_PRIORITY = ["Jowissa", "Fiido Technology Development Co., Ltd", "Imou FR", "Ecovacs FR", "Mibro FR",
+# Ordre commercial : gros paniers des partenaires rejoints en premier, puis les autres sélections marchandes.
+PARTNER_PRIORITY = ["Fiido Technology Development Co., Ltd", "Goodwheel FR", "Jowissa", "Imou FR", "Ecovacs FR", "Mibro FR",
                     "Perfumeria Comas FR", "Al Jazeera Perfumes EU", "BlazeVideo FR"]
 PARTNER_MAX_AGE_DAYS = 7
 PARTNER_AUTH_MAX_AGE_HOURS = 72
@@ -350,8 +349,12 @@ def partner_picks(now=None):
         now = now.replace(tzinfo=dt.timezone.utc)
     fresh = dt.timedelta(0) <= now - fetched_at <= dt.timedelta(days=PARTNER_MAX_AGE_DAYS)
     joined = joined_advertisers(now)
+    if not fresh:
+        return [], fetched_at.date().isoformat()
     prices = {p.get("id"): p for p in cat.get("products") or []}
     best = {}
+
+    # Conserver les cartes déjà validées par le contrôle d'images existant.
     for g in gifts:
         p = prices.get(g.get("id")) or {}
         try:
@@ -362,11 +365,36 @@ def partner_picks(now=None):
         program_joined = joined is not None and mid is not None and mid in joined
         if not (g.get("image_verified") is True and g.get("image_check_status") == "ok"
                 and str(g.get("image", "")).startswith("https://") and str(g.get("url", "")).startswith("https://")
-                and g.get("merchant") in PARTNER_PRIORITY and price > 0 and fresh):
+                and g.get("merchant") in PARTNER_PRIORITY and price > 0):
             continue
         cur = best.get(g["merchant"])
         if cur is None or price > cur["price"]:
             best[g["merchant"]] = {**g, "price": price, "program_joined": program_joined}
+
+    # Compléter avec les produits à fort panier du flux Awin autorisé.
+    # Les liens ne sont retenus que si le MID figure dans le dernier statut joined vérifié.
+    if joined is not None and cat.get("image_policy") == "authorized_feed_images_only":
+        for product in cat.get("products") or []:
+            merchant = product.get("merchant")
+            if merchant not in PARTNER_PRIORITY:
+                continue
+            image = str(product.get("image") or "")
+            url = str(product.get("sourceUrl") or "")
+            try:
+                price = float(product.get("priceValue"))
+            except (TypeError, ValueError):
+                continue
+            mid = advertiser_id(url)
+            if not (mid is not None and mid in joined and image.startswith("https://")
+                    and url.startswith("https://") and product.get("availability") == "in_stock"
+                    and price > 0):
+                continue
+            cur = best.get(merchant)
+            if cur is None or price > cur["price"]:
+                # Image du catalogue Awin autorisé (image_policy authorized_feed_images_only).
+                best[merchant] = {**product, "url": url, "price": price, "program_joined": True,
+                                  "image_verified": True, "image_check_status": "authorized_feed"}
+
     picks = [best[m] for m in PARTNER_PRIORITY if m in best]
     return picks[:8], fetched_at.date().isoformat()
 
