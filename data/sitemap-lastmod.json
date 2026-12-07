@@ -4,8 +4,8 @@
   "lastmod": "2026-12-01"
  },
  "black-friday.html": {
-  "hash": "866f793b39904e00",
-  "lastmod": "2026-12-06"
+  "hash": "f87205d919a6eb18",
+  "lastmod": "2026-12-07"
  },
  "boutiques-partenaires.html": {
   "hash": "6dd52e98a6fcdf71",
@@ -20,8 +20,8 @@
   "lastmod": "2026-12-01"
  },
  "cyber-monday.html": {
-  "hash": "79997d5c50038dbd",
-  "lastmod": "2026-12-06"
+  "hash": "6fa7ec0fbb8d4900",
+  "lastmod": "2026-12-07"
  },
  "grossistes.html": {
   "hash": "542f518bb0db6f87",
@@ -104,8 +104,8 @@
   "lastmod": "2026-12-01"
  },
  "index.html": {
-  "hash": "813c6541a2638d92",
-  "lastmod": "2026-12-06"
+  "hash": "df8180cdd8287cb0",
+  "lastmod": "2026-12-07"
  },
  "maison-deco.html": {
   "hash": "6e1afe4dd527b955",
@@ -132,444 +132,492 @@
   "lastmod": "2026-12-01"
  },
  "prix/accessoires-ps5.html": {
-  "hash": "c7a1ecc6b684f7f2",
-  "lastmod": "2026-12-02"
+  "hash": "153db204a3c6ddf9",
+  "lastmod": "2026-12-07"
  },
  "prix/accessoires-switch.html": {
-  "hash": "11c96126d5a28d9d",
-  "lastmod": "2026-12-02"
+  "hash": "f4702baf8830acba",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-3.html": {
-  "hash": "402a824253e1981e",
-  "lastmod": "2026-12-02"
+  "hash": "9d28383b477a7de9",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-4-anc.html": {
-  "hash": "f4bcd94cfb4fb1a0",
-  "lastmod": "2026-12-02"
+  "hash": "110ea318ab6da4e2",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-4.html": {
-  "hash": "b9d713201538708d",
-  "lastmod": "2026-12-02"
+  "hash": "61078e21f935ecfc",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-5.html": {
-  "hash": "b70cba4e29a2ba43",
-  "lastmod": "2026-12-02"
+  "hash": "24ec2aa22b3f20fb",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-max.html": {
-  "hash": "710cd7f1bb48d90c",
-  "lastmod": "2026-12-02"
+  "hash": "389076b4403814d1",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-pro-2.html": {
-  "hash": "59ab60625fb3a69d",
-  "lastmod": "2026-12-02"
+  "hash": "16ac3fe2e58e2f7c",
+  "lastmod": "2026-12-07"
  },
  "prix/airpods-pro-3.html": {
-  "hash": "a3569d3c6553f009",
-  "lastmod": "2026-12-02"
+  "hash": "17d38fb3eb19333e",
+  "lastmod": "2026-12-07"
+ },
+ "prix/airtag-2.html": {
+  "hash": "cac137a04b3c0b79",
+  "lastmod": "2026-12-07"
  },
  "prix/apple-watch-se-3.html": {
-  "hash": "782cc1f90a53773a",
-  "lastmod": "2026-12-02"
+  "hash": "c4fc7a843a1d458a",
+  "lastmod": "2026-12-07"
  },
  "prix/apple-watch-series-11.html": {
-  "hash": "c72f21c439f9a674",
-  "lastmod": "2026-12-02"
+  "hash": "3be7ab4d327869c2",
+  "lastmod": "2026-12-07"
  },
  "prix/apple-watch-series-12.html": {
-  "hash": "54b68276ae463675",
-  "lastmod": "2026-12-02"
+  "hash": "823e3317c2b360b2",
+  "lastmod": "2026-12-07"
  },
  "prix/apple-watch-ultra-3.html": {
-  "hash": "00504100e2f2019b",
-  "lastmod": "2026-12-02"
+  "hash": "76a718b034c511ca",
+  "lastmod": "2026-12-07"
  },
  "prix/apple-watch-ultra-4.html": {
-  "hash": "3b42c71cbf91945b",
-  "lastmod": "2026-12-02"
+  "hash": "586505952b94a2c0",
+  "lastmod": "2026-12-07"
  },
  "prix/aspirateurs.html": {
-  "hash": "53dd40f6fafdc465",
-  "lastmod": "2026-12-02"
+  "hash": "d4e3fff7de032668",
+  "lastmod": "2026-12-07"
+ },
+ "prix/bose-quietcomfort-ultra-2.html": {
+  "hash": "3b0da2c6ffea2d63",
+  "lastmod": "2026-12-07"
  },
  "prix/bose-soundlink-flex-2.html": {
-  "hash": "6aece50039678b0c",
-  "lastmod": "2026-12-02"
+  "hash": "d8e8658511dc38c6",
+  "lastmod": "2026-12-07"
  },
  "prix/consoles.html": {
-  "hash": "c86d0636f297d632",
-  "lastmod": "2026-12-02"
+  "hash": "ab163cfc17f8d759",
+  "lastmod": "2026-12-07"
  },
  "prix/cookeo-touch-pro.html": {
-  "hash": "fa84efd074ff7bc2",
-  "lastmod": "2026-12-02"
+  "hash": "069dbac9e9c1e392",
+  "lastmod": "2026-12-07"
+ },
+ "prix/dji-mini-5-pro.html": {
+  "hash": "4b9656b50e243580",
+  "lastmod": "2026-12-07"
+ },
+ "prix/dji-osmo-pocket-4.html": {
+  "hash": "4fa660a6e5704025",
+  "lastmod": "2026-12-07"
  },
  "prix/dreame-l40s-pro-ultra.html": {
-  "hash": "81791aebcb2b594a",
-  "lastmod": "2026-12-02"
+  "hash": "65a5198333729275",
+  "lastmod": "2026-12-07"
  },
  "prix/dreame-x50-ultra.html": {
-  "hash": "43839cdcaa4a3de6",
-  "lastmod": "2026-12-02"
+  "hash": "b174e7ebdd77e56a",
+  "lastmod": "2026-12-07"
  },
  "prix/dualsense-edge.html": {
-  "hash": "08f8d74d3a2d4c48",
-  "lastmod": "2026-12-02"
+  "hash": "fcb0a85d3c069ef4",
+  "lastmod": "2026-12-07"
  },
  "prix/dualsense.html": {
-  "hash": "586dc56370e4593c",
-  "lastmod": "2026-12-02"
+  "hash": "0d129580e93953fc",
+  "lastmod": "2026-12-07"
  },
  "prix/dyson-airwrap-id.html": {
-  "hash": "5bb0f92d3da61feb",
-  "lastmod": "2026-12-02"
+  "hash": "fc0ad71d13458724",
+  "lastmod": "2026-12-07"
  },
  "prix/dyson-v12s-detect-slim-submarine.html": {
-  "hash": "1d109f9aff4e0533",
-  "lastmod": "2026-12-02"
+  "hash": "5bb638ba36c5b015",
+  "lastmod": "2026-12-07"
  },
  "prix/dyson-v15-detect-absolute.html": {
-  "hash": "d11612ebec1ba063",
-  "lastmod": "2026-12-02"
+  "hash": "a5c9e0af473887d3",
+  "lastmod": "2026-12-07"
  },
  "prix/dyson-v16-piston-animal-submarine.html": {
-  "hash": "5e26226ed69fcc37",
-  "lastmod": "2026-12-02"
+  "hash": "2a9510c282207835",
+  "lastmod": "2026-12-07"
  },
  "prix/ecouteurs-casques.html": {
-  "hash": "aa8ae2fa0fa90231",
-  "lastmod": "2026-12-02"
+  "hash": "c0de52727f83b507",
+  "lastmod": "2026-12-07"
  },
  "prix/ecovacs-deebot-t90-pro-omni.html": {
-  "hash": "c29bb8e53f63f88d",
-  "lastmod": "2026-12-02"
+  "hash": "0de68ed39379858e",
+  "lastmod": "2026-12-07"
  },
  "prix/enceintes.html": {
-  "hash": "571ac544c57d3cba",
-  "lastmod": "2026-12-02"
+  "hash": "6b1a1af3a11e0b6b",
+  "lastmod": "2026-12-07"
+ },
+ "prix/galaxy-a57.html": {
+  "hash": "836e4a131c43d236",
+  "lastmod": "2026-12-07"
+ },
+ "prix/galaxy-buds-4-pro.html": {
+  "hash": "2aef415feec546c1",
+  "lastmod": "2026-12-07"
  },
  "prix/galaxy-s26-plus.html": {
-  "hash": "0614fa22434ee8cc",
-  "lastmod": "2026-12-02"
+  "hash": "7ffee5748b4d2117",
+  "lastmod": "2026-12-07"
  },
  "prix/galaxy-s26-ultra.html": {
-  "hash": "d1f26c9ba373f393",
-  "lastmod": "2026-12-02"
+  "hash": "9bd5b57848eba412",
+  "lastmod": "2026-12-07"
  },
  "prix/galaxy-s26.html": {
-  "hash": "0c7857ac49579308",
-  "lastmod": "2026-12-02"
+  "hash": "0b46c7b38d278874",
+  "lastmod": "2026-12-07"
+ },
+ "prix/galaxy-z-flip-8.html": {
+  "hash": "372090f1ba81e2e5",
+  "lastmod": "2026-12-07"
+ },
+ "prix/gopro-hero-13-black.html": {
+  "hash": "dc42fbb58c7105b3",
+  "lastmod": "2026-12-07"
  },
  "prix/gta-6-ps5.html": {
-  "hash": "18e350de97b97d2a",
-  "lastmod": "2026-12-02"
+  "hash": "410d8ec3e768f0a3",
+  "lastmod": "2026-12-07"
  },
  "prix/harman-kardon-go-play-3.html": {
-  "hash": "bfcb8f907876d94d",
-  "lastmod": "2026-12-02"
+  "hash": "44dddf47b7441e77",
+  "lastmod": "2026-12-07"
  },
  "prix/harman-kardon-onyx-studio-9.html": {
-  "hash": "776795843dbd601f",
-  "lastmod": "2026-12-02"
+  "hash": "7bb9014c08815804",
+  "lastmod": "2026-12-07"
  },
  "prix/index.html": {
-  "hash": "c2c0d3eab47c55c9",
-  "lastmod": "2026-12-02"
+  "hash": "e20c7a0009f83820",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-a16.html": {
-  "hash": "69124ddf66a0b978",
-  "lastmod": "2026-12-02"
+  "hash": "78c04d8a57e15e67",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-air-11-m3.html": {
-  "hash": "8562c81182a58a8a",
-  "lastmod": "2026-12-02"
+  "hash": "738e46a2f8298dc5",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-air-11-m4.html": {
-  "hash": "0272a931acf21fc4",
-  "lastmod": "2026-12-02"
+  "hash": "2ea8c6f10438519a",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-air-13-m3.html": {
-  "hash": "d9040a02b8b4dc5d",
-  "lastmod": "2026-12-02"
+  "hash": "52b82a5377742202",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-air-13-m4.html": {
-  "hash": "ac5801937f030a24",
-  "lastmod": "2026-12-02"
+  "hash": "36785ea1e3cdf3e8",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-mini-a17-pro.html": {
-  "hash": "6a465e0622ea8c8e",
-  "lastmod": "2026-12-02"
+  "hash": "8900ad0925532101",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-mini-a20-pro.html": {
-  "hash": "3a2ee62e91dd63f8",
-  "lastmod": "2026-12-02"
+  "hash": "1de08c5c86a754f0",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-pro-11-m5.html": {
-  "hash": "17909503640c9e30",
-  "lastmod": "2026-12-02"
+  "hash": "8e63c23bfcc40395",
+  "lastmod": "2026-12-07"
  },
  "prix/ipad-pro-13-m5.html": {
-  "hash": "d02ddc5cd876757f",
-  "lastmod": "2026-12-02"
+  "hash": "bec212d6984f5814",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-15-pro-max.html": {
-  "hash": "cc52ab4b2e6ca53c",
-  "lastmod": "2026-12-02"
+  "hash": "c944d9e29106d3a9",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-15-pro.html": {
-  "hash": "64ca3c2e7de27415",
-  "lastmod": "2026-12-02"
+  "hash": "dd105e26140366f5",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-15.html": {
-  "hash": "bbe4353f88627256",
-  "lastmod": "2026-12-02"
+  "hash": "952f890b3450d622",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-16-pro-max.html": {
-  "hash": "3e4c026ba0065abf",
-  "lastmod": "2026-12-02"
+  "hash": "307029c19c898a70",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-16-pro.html": {
-  "hash": "03d636939769870d",
-  "lastmod": "2026-12-02"
+  "hash": "e33f89c27f6cd7f1",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-16.html": {
-  "hash": "aa1cd19d993b8129",
-  "lastmod": "2026-12-02"
+  "hash": "e72a9eb939b1d669",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-16e.html": {
-  "hash": "31114865906c7d71",
-  "lastmod": "2026-12-02"
+  "hash": "16636273b14d1ab8",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-17-pro-max.html": {
-  "hash": "1df50655309c8aa4",
-  "lastmod": "2026-12-02"
+  "hash": "bb2973f22c48d182",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-17-pro.html": {
-  "hash": "535f03bb796cc2cb",
-  "lastmod": "2026-12-02"
+  "hash": "b1b157bb679d1fa2",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-17.html": {
-  "hash": "92a3fc006d547332",
-  "lastmod": "2026-12-02"
+  "hash": "58acb41655c55e7a",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-17e.html": {
-  "hash": "5fdc5826caee79f1",
-  "lastmod": "2026-12-02"
+  "hash": "1d082cdd0d53a2f0",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-18-pro-max.html": {
-  "hash": "e3b7bbbc7987e4d8",
-  "lastmod": "2026-12-02"
+  "hash": "450c4bb2aaf597ae",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-18-pro.html": {
-  "hash": "151b318d81abd385",
-  "lastmod": "2026-12-02"
+  "hash": "c8c2192fe8df9ccd",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-air.html": {
-  "hash": "ac92fe3ab49a952e",
-  "lastmod": "2026-12-02"
+  "hash": "aaeb718338eae253",
+  "lastmod": "2026-12-07"
  },
  "prix/iphone-fold.html": {
-  "hash": "2a137ce192382b7b",
-  "lastmod": "2026-12-02"
+  "hash": "7ff10fb68b3b19ac",
+  "lastmod": "2026-12-07"
  },
  "prix/irobot-roomba-max-705-combo.html": {
-  "hash": "b9c3d73192781b76",
-  "lastmod": "2026-12-02"
+  "hash": "04ed883439065d23",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-boombox-3.html": {
-  "hash": "9b8d104c5bd75d88",
-  "lastmod": "2026-12-02"
+  "hash": "e8371508b2cd687e",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-charge-5.html": {
-  "hash": "7277b4d2bb367b2d",
-  "lastmod": "2026-12-02"
+  "hash": "fb5ac8e7487993db",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-charge-6.html": {
-  "hash": "71e44410229bbece",
-  "lastmod": "2026-12-02"
+  "hash": "f5b9ba762035f6a1",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-clip-5.html": {
-  "hash": "946ead024d4d8ad4",
-  "lastmod": "2026-12-02"
+  "hash": "68bca96dca465426",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-flip-6.html": {
-  "hash": "afd8d107f41a7796",
-  "lastmod": "2026-12-02"
+  "hash": "b5e551e325f8eee7",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-flip-7.html": {
-  "hash": "96340b70b6daefe1",
-  "lastmod": "2026-12-02"
+  "hash": "d38722ad939f3305",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-go-4.html": {
-  "hash": "16233548f786e983",
-  "lastmod": "2026-12-02"
+  "hash": "dc8b10aa7137b5c6",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-go-5.html": {
-  "hash": "83058014cde274fb",
-  "lastmod": "2026-12-02"
+  "hash": "cded79bb6f149e3e",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-xtreme-4.html": {
-  "hash": "55b2efdbf6662da6",
-  "lastmod": "2026-12-02"
+  "hash": "5f3ccc6e073de233",
+  "lastmod": "2026-12-07"
  },
  "prix/jbl-xtreme-5.html": {
-  "hash": "cfeda7fd9b653d3e",
-  "lastmod": "2026-12-02"
+  "hash": "11d3d505f44365ac",
+  "lastmod": "2026-12-07"
  },
  "prix/joy-con-2.html": {
-  "hash": "b4eea33c6702e943",
-  "lastmod": "2026-12-02"
+  "hash": "331e8681449974e7",
+  "lastmod": "2026-12-07"
+ },
+ "prix/mac-mini-m6.html": {
+  "hash": "799247fc8e718727",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-air-13-m4.html": {
-  "hash": "24c473111fbfc766",
-  "lastmod": "2026-12-02"
+  "hash": "03ee25d75c5956ad",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-air-13-m5.html": {
-  "hash": "ffda76cedd51e452",
-  "lastmod": "2026-12-02"
+  "hash": "afda7a9195aee1d7",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-air-15-m3.html": {
-  "hash": "18a0be026d0c02ee",
-  "lastmod": "2026-12-02"
+  "hash": "1762003c4a20fee5",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-air-15-m4.html": {
-  "hash": "a2894b4833aeb2fd",
-  "lastmod": "2026-12-02"
+  "hash": "39d8eac08c089522",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-air-15-m5.html": {
-  "hash": "d3186db7eaea046c",
-  "lastmod": "2026-12-02"
+  "hash": "474c4adc3c868e16",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-pro-14-m4.html": {
-  "hash": "9fcce69651bbbc32",
-  "lastmod": "2026-12-02"
+  "hash": "cf98df6ea79c2032",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-pro-14-m5.html": {
-  "hash": "52518d321836271d",
-  "lastmod": "2026-12-02"
+  "hash": "a6fd6ca6134122a3",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-pro-14-m6.html": {
-  "hash": "ed16f92c78fcdb11",
-  "lastmod": "2026-12-02"
+  "hash": "2ef1d92fd9abee7f",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-pro-16-m4.html": {
-  "hash": "d3d970b66fd453b3",
-  "lastmod": "2026-12-02"
+  "hash": "93a4697a98674965",
+  "lastmod": "2026-12-07"
  },
  "prix/macbook-pro-16-m5.html": {
-  "hash": "7fe20be292a18af6",
-  "lastmod": "2026-12-02"
+  "hash": "d6b2fa3a6cb56873",
+  "lastmod": "2026-12-07"
  },
  "prix/manette-switch-2-pro.html": {
-  "hash": "bcf19d20d2666fcb",
-  "lastmod": "2026-12-02"
+  "hash": "553bda01d9dd7f2a",
+  "lastmod": "2026-12-07"
  },
  "prix/manette-switch-pro.html": {
-  "hash": "7437644e65029b2a",
-  "lastmod": "2026-12-02"
+  "hash": "c14148124b3e3862",
+  "lastmod": "2026-12-07"
+ },
+ "prix/mario-kart-world.html": {
+  "hash": "87c9771bc712cabc",
+  "lastmod": "2026-12-07"
  },
  "prix/marshall-emberton-3.html": {
-  "hash": "1ee454dfd202c4c9",
-  "lastmod": "2026-12-02"
+  "hash": "3098190ac60d2556",
+  "lastmod": "2026-12-07"
+ },
+ "prix/meta-quest-3-512.html": {
+  "hash": "62ec866db7c519c8",
+  "lastmod": "2026-12-07"
  },
  "prix/meta-quest-3s.html": {
-  "hash": "b983b1b327e09119",
-  "lastmod": "2026-12-02"
+  "hash": "7c779d2727277990",
+  "lastmod": "2026-12-07"
  },
  "prix/montres-connectees.html": {
-  "hash": "0389e012d8a320a3",
-  "lastmod": "2026-12-02"
+  "hash": "679524cf577ae148",
+  "lastmod": "2026-12-07"
  },
  "prix/ninja-foodi-dual-zone-af200eu.html": {
-  "hash": "97c39b0a706acea3",
-  "lastmod": "2026-12-02"
+  "hash": "ffb6717c7a476d50",
+  "lastmod": "2026-12-07"
  },
  "prix/ordinateurs-portables.html": {
-  "hash": "c72722ce237f9366",
-  "lastmod": "2026-12-02"
+  "hash": "01adfa50ed7997bc",
+  "lastmod": "2026-12-07"
  },
  "prix/playstation-portal.html": {
-  "hash": "4d949a0338006869",
-  "lastmod": "2026-12-02"
+  "hash": "53e9640201dcc481",
+  "lastmod": "2026-12-07"
  },
  "prix/playstation-vr2.html": {
-  "hash": "d194e63d54a5b4b6",
-  "lastmod": "2026-12-02"
+  "hash": "b5b761add162a053",
+  "lastmod": "2026-12-07"
  },
  "prix/ps5-pro.html": {
-  "hash": "0267485ed8d59955",
-  "lastmod": "2026-12-02"
+  "hash": "d816c89d855e2fab",
+  "lastmod": "2026-12-07"
  },
  "prix/ps5-slim-digital.html": {
-  "hash": "d495eae187d4ce69",
-  "lastmod": "2026-12-02"
+  "hash": "3064b4fa09ae5a78",
+  "lastmod": "2026-12-07"
  },
  "prix/ps5-slim.html": {
-  "hash": "e966d409ac6b14b3",
-  "lastmod": "2026-12-02"
+  "hash": "f6ea8344141bcc39",
+  "lastmod": "2026-12-07"
  },
  "prix/roborock-qrevo-curv.html": {
-  "hash": "9a52be4f165e5090",
-  "lastmod": "2026-12-02"
+  "hash": "bf1e579e01c098a0",
+  "lastmod": "2026-12-07"
  },
  "prix/roborock-saros-10r.html": {
-  "hash": "b07ac1fe9321007f",
-  "lastmod": "2026-12-02"
+  "hash": "aa348641bb6b16e4",
+  "lastmod": "2026-12-07"
  },
  "prix/rowenta-silence-force-ro7457ea.html": {
-  "hash": "de53f0875f585bd9",
-  "lastmod": "2026-12-02"
+  "hash": "9226eb04bed20fc6",
+  "lastmod": "2026-12-07"
  },
  "prix/rowenta-x-force-flex-16-60.html": {
-  "hash": "67c08211627b5e61",
-  "lastmod": "2026-12-02"
+  "hash": "cc69053c0e272463",
+  "lastmod": "2026-12-07"
  },
  "prix/samsung-bespoke-ai-jet-lite.html": {
-  "hash": "959178a5b2d3a183",
-  "lastmod": "2026-12-02"
+  "hash": "7f587f8c21f5c87b",
+  "lastmod": "2026-12-07"
  },
  "prix/smartphones.html": {
-  "hash": "6ac017ed6cc15d94",
-  "lastmod": "2026-12-02"
+  "hash": "76d7a7b5aeea84c5",
+  "lastmod": "2026-12-07"
+ },
+ "prix/sony-wf-1000xm6.html": {
+  "hash": "7048879ed9cbd1d0",
+  "lastmod": "2026-12-07"
  },
  "prix/sony-wh-1000xm6.html": {
-  "hash": "31694f21d88d8a05",
-  "lastmod": "2026-12-02"
+  "hash": "369bc9cf3ae8cc69",
+  "lastmod": "2026-12-07"
  },
  "prix/switch-2-mario-kart.html": {
-  "hash": "0b9536a1e4a6774b",
-  "lastmod": "2026-12-02"
+  "hash": "4b6f053f7638cae1",
+  "lastmod": "2026-12-07"
  },
  "prix/switch-2-pokemon-pokopia.html": {
-  "hash": "2137983b3a7d60c9",
-  "lastmod": "2026-12-02"
+  "hash": "018cbc97377f64d9",
+  "lastmod": "2026-12-07"
  },
  "prix/switch-2.html": {
-  "hash": "3f94d6df672e72b9",
-  "lastmod": "2026-12-02"
+  "hash": "c75d8232b807ba3c",
+  "lastmod": "2026-12-07"
  },
  "prix/switch-lite.html": {
-  "hash": "f240428cb2a8b2ea",
-  "lastmod": "2026-12-02"
+  "hash": "a5a02bbf51105dc7",
+  "lastmod": "2026-12-07"
  },
  "prix/switch-oled.html": {
-  "hash": "7fc69deb81ed58a1",
-  "lastmod": "2026-12-02"
+  "hash": "8d76c3d6992b5e73",
+  "lastmod": "2026-12-07"
  },
  "prix/switch.html": {
-  "hash": "3596701b71cd8f50",
-  "lastmod": "2026-12-02"
+  "hash": "fa9b5ed0d3e68b61",
+  "lastmod": "2026-12-07"
  },
  "prix/tablettes.html": {
-  "hash": "d6fc0217ec903cae",
-  "lastmod": "2026-12-02"
+  "hash": "6f4a558caec00ca8",
+  "lastmod": "2026-12-07"
  },
  "prix/xbox-series-s.html": {
-  "hash": "a9ce91cd4eafc21f",
-  "lastmod": "2026-12-02"
+  "hash": "ec308ffe3b9c89b2",
+  "lastmod": "2026-12-07"
  },
  "prix/xbox-series-x.html": {
-  "hash": "2428952de61d5825",
-  "lastmod": "2026-12-02"
+  "hash": "c9c4edb7db210180",
+  "lastmod": "2026-12-07"
  },
  "produits/beauty.html": {
   "hash": "e8e339cfe0508d95",
