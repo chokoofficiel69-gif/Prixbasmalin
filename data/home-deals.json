@@ -3,7 +3,7 @@
  "awin_fetched_at": "2026-12-04T05:33:36.049Z",
  "sheets_period": {
   "from": "2026-10-09",
-  "to": "2026-12-07"
+  "to": "2026-12-09"
  },
  "price_policy": "Les prix listés des flux marchands sont affichés avec la date du flux et « à confirmer » pendant 7 jours (hors marchands HT). Seuls les prix vérifiés exigent une date marchande de moins de 48 h et une TVA TTC explicitement confirmée. Les données PrixTracker sont historiques, jamais des offres en direct.",
  "top": [
@@ -23,7 +23,7 @@
    "min_price_eur": 1085.59,
    "max_price_eur": 1449.0,
    "offer_count": 22,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-09",
    "price_kind": "historical"
   },
   {
@@ -37,7 +37,7 @@
    "min_price_eur": 129.0,
    "max_price_eur": 161.79,
    "offer_count": 20,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-08",
    "price_kind": "historical"
   },
   {
@@ -56,7 +56,7 @@
    "min_price_eur": 54.99,
    "max_price_eur": 98.28,
    "offer_count": 19,
-   "last_date": "2026-12-06",
+   "last_date": "2026-12-08",
    "price_kind": "historical"
   },
   {
@@ -72,10 +72,10 @@
     "file_page": "https://commons.wikimedia.org/wiki/File:Apple_iPhone_15.jpg",
     "match": "verifie_visuellement"
    },
-   "min_price_eur": 654.0,
+   "min_price_eur": 649.0,
    "max_price_eur": 1147.69,
    "offer_count": 17,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-09",
    "price_kind": "historical"
   },
   {
@@ -86,10 +86,29 @@
    "category_label": "Smartphones",
    "image": "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-iPhone-18-Pro-Max-black-iPhone-18-Pro-black_inline.jpg.large.jpg",
    "image_credit": null,
-   "min_price_eur": 1359.9,
+   "min_price_eur": 1349.0,
    "max_price_eur": 1479.0,
-   "offer_count": 14,
-   "last_date": "2026-12-07",
+   "offer_count": 15,
+   "last_date": "2026-12-09",
+   "price_kind": "historical"
+  },
+  {
+   "id": "iphone-15-pro-max",
+   "name": "iPhone 15 Pro Max",
+   "brand": "Apple",
+   "category": "smartphone",
+   "category_label": "Smartphones",
+   "image": "/assets/produits/iphone-15-pro-max.jpg",
+   "image_credit": {
+    "author": "IPHONE 15",
+    "license": "CC BY-SA 4.0",
+    "file_page": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_%26_iPhone_15_Pro_Max.jpg",
+    "match": "verifie_visuellement"
+   },
+   "min_price_eur": 789.0,
+   "max_price_eur": 1745.95,
+   "offer_count": 10,
+   "last_date": "2026-12-09",
    "price_kind": "historical"
   },
   {
@@ -108,26 +127,7 @@
    "min_price_eur": 2319.0,
    "max_price_eur": 3202.35,
    "offer_count": 10,
-   "last_date": "2026-12-07",
-   "price_kind": "historical"
-  },
-  {
-   "id": "iphone-15-pro-max",
-   "name": "iPhone 15 Pro Max",
-   "brand": "Apple",
-   "category": "smartphone",
-   "category_label": "Smartphones",
-   "image": "/assets/produits/iphone-15-pro-max.jpg",
-   "image_credit": {
-    "author": "IPHONE 15",
-    "license": "CC BY-SA 4.0",
-    "file_page": "https://commons.wikimedia.org/wiki/File:IPhone_15_Pro_%26_iPhone_15_Pro_Max.jpg",
-    "match": "verifie_visuellement"
-   },
-   "min_price_eur": 789.0,
-   "max_price_eur": 1781.39,
-   "offer_count": 8,
-   "last_date": "2026-12-07",
+   "last_date": "2026-12-09",
    "price_kind": "historical"
   }
  ],
@@ -1242,7 +1242,7 @@
   "last_rotated_at": "2026-12-05T09:39:33.421069Z",
   "status": "held_stale_catalog",
   "selected_count": 48,
-  "last_attempt_at": "2026-12-08T17:01:35.641165Z"
+  "last_attempt_at": "2026-12-09T19:17:24.665591Z"
  },
  "rotation_history": [
   {
