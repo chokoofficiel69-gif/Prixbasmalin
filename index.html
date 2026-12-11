@@ -510,7 +510,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
   const deals=dealsResponse&&dealsResponse.ok?await dealsResponse.json().catch(()=>null):null;
   const alreadyShown=new Set(((deals&&deals.top)||[]).map(t=>t.id));
   const comparisons=(Array.isArray(sheetsData.products)?sheetsData.products:[])
-   .filter(s=>s.offer_count>=5&&!alreadyShown.has(s.id))
+   .filter(s=>s.offer_count>=5&&!alreadyShown.has(s.id)&&s.image)
    .sort((a,b)=>(!a.image)-(!b.image)||b.offer_count-a.offer_count||a.name.localeCompare(b.name,"fr")).slice(0,10);
   if(!comparisons.length){
    await showProducts("Découvrez une sélection de produits et consultez les marchands pour vérifier le prix et la disponibilité.");
