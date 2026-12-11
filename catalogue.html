@@ -6297,7 +6297,9 @@ function render(){
   if(q!==pmLastQuery){pmLastQuery=q;pmCurrentPage=1;}
   const queryTerms=q.split(" ").filter(Boolean);
   const correctedQuery=queryTerms.map(term=>pmSpellCorrections[term]||term);
-  const catalogueData=productData.filter(p=>p&&p.name&&/^https:\/\//i.test(String(p.sourceUrl||"")));
+  // Décision du propriétaire (11/12/2026) : seuls les articles avec une photo officielle sont affichés.
+  // Les autres réapparaissent automatiquement dès qu'ils reçoivent une photo vérifiée.
+  const catalogueData=productData.filter(p=>p&&p.name&&/^https:\/\//i.test(String(p.sourceUrl||""))&&pmHasRealProductImage(p));
   const found=catalogueData.filter(p=>{
     const matchesCategory=category==="all"||(Array.isArray(category)?category.includes(p.category):p.category===category);
     if(!matchesCategory)return false;
