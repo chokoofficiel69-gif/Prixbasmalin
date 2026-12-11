@@ -10804,8 +10804,13 @@
    "brand": "Nintendo",
    "category": "accessoire-switch-jeu",
    "category_label": "High-Tech",
-   "image": "",
-   "image_credit": null,
+   "image": "/assets/produits/mario-kart-world.jpg",
+   "image_credit": {
+    "author": "Nintendo",
+    "license": "partenaire : Open Icecat (contenu officiel fourni par la marque)",
+    "file_page": "https://icecat.biz/",
+    "match": "gtin_icecat"
+   },
    "offer_count": 17,
    "min_price_eur": 65.99,
    "max_price_eur": 111.73,
@@ -21469,8 +21474,13 @@
    "brand": "Nintendo",
    "category": "accessoire-switch-jeu",
    "category_label": "High-Tech",
-   "image": "",
-   "image_credit": null,
+   "image": "/assets/produits/donkey-kong-bananza.jpg",
+   "image_credit": {
+    "author": "Nintendo",
+    "license": "partenaire : Open Icecat (contenu officiel fourni par la marque)",
+    "file_page": "https://icecat.biz/",
+    "match": "gtin_icecat"
+   },
    "offer_count": 12,
    "min_price_eur": 59.99,
    "max_price_eur": 96.7,

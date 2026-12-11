@@ -359,6 +359,26 @@
    "gtin": "8806097264811",
    "icecat_title": "Samsung VS80F28DFP Aspirateur-balai 2 en 1 Batterie Sec HEPA, Micro Sans sac 0,5 L 770 W Noir, Gris",
    "match": "gtin_icecat"
+  },
+  "mario-kart-world": {
+   "thumb": "/assets/produits/mario-kart-world.jpg",
+   "license": "partenaire : Open Icecat (contenu officiel fourni par la marque)",
+   "author": "Nintendo",
+   "file_page": "https://icecat.biz/",
+   "source": "open_icecat",
+   "gtin": "0045496312336",
+   "icecat_title": "Nintendo Mario Kart World",
+   "match": "gtin_icecat"
+  },
+  "donkey-kong-bananza": {
+   "thumb": "/assets/produits/donkey-kong-bananza.jpg",
+   "license": "partenaire : Open Icecat (contenu officiel fourni par la marque)",
+   "author": "Nintendo",
+   "file_page": "https://icecat.biz/",
+   "source": "open_icecat",
+   "gtin": "0045496312794",
+   "icecat_title": "Nintendo Donkey Kong Bananza Standard Allemand, Néerlandais, Anglais, Espagnol, Français, Italien, Japonais, Coréen, Russe Nintendo Switch 2",
+   "match": "gtin_icecat"
   }
  }
 }
