@@ -20,7 +20,8 @@ class PartnerCodesTest(unittest.TestCase):
         html = seo.partner_codes_section("2026-11-22")
         self.assertIn("BFCM35", html)
         self.assertIn('rel="sponsored nofollow noopener"', html)
-        self.assertEqual(seo.partner_codes_section("2026-12-02"), "")
+        self.assertNotIn("BFCM35", seo.partner_codes_section("2026-12-02"))
+        self.assertEqual(seo.partner_codes_section("2099-01-01"), "")
 
 
 if __name__ == "__main__":

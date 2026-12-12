@@ -545,7 +545,7 @@ GUIDES = [
             ("5. Retours, garantie et achats en ligne", """<p>Un article soldé reste couvert par la <strong>garantie légale de conformité</strong> : en cas de défaut, le vendeur doit réparer, remplacer ou rembourser, même pendant les soldes.</p>
 <p>En ligne, auprès d'un professionnel, vous disposez en principe de <strong>14 jours de rétractation</strong> après réception, soldes compris. En magasin, l'échange d'un article sans défaut dépend de la politique de l'enseigne : demandez-la avant de payer.</p>"""),
             ("6. Les rayons à surveiller", """<p>Les soldes d'hiver sont particulièrement intéressants pour la <a href="/mode.html">mode</a> (manteaux, baskets, pulls), la <a href="/maison-deco.html">maison et la déco</a> (linge, petit électroménager), le sport et le <a href="/high-tech.html">high-tech</a> de la génération précédente.</p>
-<p>Retrouvez les produits de nos marchands partenaires dans <a href="/catalogue.html">le catalogue</a> : chaque fiche indique la date du prix affiché, à confirmer chez le marchand.</p>"""),
+<p>Avant de payer, regardez <a href="/boutiques-partenaires.html">les codes promo officiels de nos partenaires</a> : certains se cumulent avec les soldes. Retrouvez aussi les produits de nos marchands partenaires dans <a href="/catalogue.html">le catalogue</a> : chaque fiche indique la date du prix affiché, à confirmer chez le marchand.</p>"""),
         ],
         "faq": [
             ("Quand commencent les soldes d'hiver 2027 ?", "Le mercredi 6 janvier 2027 à 8 h dans la plupart des départements, jusqu'au mardi 2 février 2027. Quatre départements de l'Est (54, 55, 57, 88) commencent le samedi 2 janvier."),
