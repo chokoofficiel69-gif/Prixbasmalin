@@ -520,6 +520,40 @@ GUIDES = [
         ],
         "links": [("Ouvrir le comparateur", "/prix/"), ("Voir le catalogue", "/catalogue.html"), ("Offres du jour Amazon", "https://www.amazon.fr/gp/goldbox?tag=" + TAG)],
     },
+    {
+        "slug": "guide-soldes-hiver-2027",
+        "title": "Soldes d'hiver 2027 : dates et bons plans | Prix Bas Malin",
+        "h1": "Soldes d'hiver 2027 : dates, démarques et méthode pour acheter au bon prix",
+        "description": "Soldes d'hiver 2027 du 6 janvier au 2 février : dates par département, démarques, prix de référence, retours et méthode pour repérer les vraies réductions.",
+        "eyebrow": "Guide pratique · Soldes",
+        "crumb": ("Offres du moment", "/offres.html"),
+        "lead": "Les soldes d'hiver 2027 commencent le mercredi 6 janvier 2027 à 8 h dans la plupart des départements et se terminent le mardi 2 février 2027. En ligne comme en boutique, voici comment préparer vos achats, suivre les démarques et éviter les fausses bonnes affaires.",
+        "sections": [
+            ("1. Les dates des soldes d'hiver 2027", """<p>Dans la grande majorité de la France métropolitaine, les soldes d'hiver 2027 se déroulent <strong>du mercredi 6 janvier 2027 à 8 h au mardi 2 février 2027</strong>, soit quatre semaines. Les mêmes dates s'appliquent aux sites marchands qui vendent en France.</p>
+<p>Quelques territoires ont un calendrier décalé : en <strong>Meurthe-et-Moselle, Meuse, Moselle et Vosges</strong>, les soldes commencent plus tôt, le samedi 2 janvier 2027, et finissent le vendredi 29 janvier. Plusieurs collectivités d'outre-mer ont aussi leurs propres dates : vérifiez celles de votre département sur le site officiel entreprises.gouv.fr.</p>"""),
+            ("2. Préparez votre liste dès maintenant", """<p>Les meilleures affaires partent dans les premières heures. Notez dès aujourd'hui les produits que vous voulez vraiment, leur référence exacte (taille, couleur, capacité) et le prix maximal que vous êtes prêt à payer.</p>
+<p>Ajoutez-les à vos favoris chez les marchands et suivez leur prix sur <a href="/historique-prix.html">nos historiques de prix</a> : vous saurez tout de suite si la remise annoncée est réelle.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le prix que vous voyez en décembre est votre point de comparaison. Si l'article soldé coûte à peine moins cher, ce n'est pas une vraie affaire.</div>"""),
+            ("3. Comment vérifier qu'une réduction est réelle", """<p>Une annonce de réduction doit se calculer à partir du <strong>prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents</strong> (article L112-1-1 du Code de la consommation). Méfiez-vous des pourcentages spectaculaires sur des prix de départ que vous n'avez jamais vus.</p>
+<p>Pendant les soldes, les articles soldés doivent avoir été proposés à la vente depuis au moins un mois avant le début des soldes. Un produit « spécial soldes » arrivé la veille ne peut donc pas être soldé.</p>"""),
+            ("4. Démarques : quand acheter ?", """<p>La plupart des enseignes appliquent une première remise dès l'ouverture, puis une <strong>deuxième et une troisième démarque</strong> au fil des semaines. Plus vous attendez, plus le prix baisse, mais plus le choix de tailles et de couleurs diminue.</p>
+<ol class="checklist">
+<li><strong>Le premier jour</strong> : pour les articles très demandés (tailles courantes, high-tech, nouveautés).</li>
+<li><strong>Les 2e et 3e semaines</strong> : pour la mode et la maison, quand les démarques s'accumulent.</li>
+<li><strong>La dernière semaine</strong> : pour les fins de séries, si la taille ou le modèle vous importe peu.</li>
+</ol>"""),
+            ("5. Retours, garantie et achats en ligne", """<p>Un article soldé reste couvert par la <strong>garantie légale de conformité</strong> : en cas de défaut, le vendeur doit réparer, remplacer ou rembourser, même pendant les soldes.</p>
+<p>En ligne, auprès d'un professionnel, vous disposez en principe de <strong>14 jours de rétractation</strong> après réception, soldes compris. En magasin, l'échange d'un article sans défaut dépend de la politique de l'enseigne : demandez-la avant de payer.</p>"""),
+            ("6. Les rayons à surveiller", """<p>Les soldes d'hiver sont particulièrement intéressants pour la <a href="/mode.html">mode</a> (manteaux, baskets, pulls), la <a href="/maison-deco.html">maison et la déco</a> (linge, petit électroménager), le sport et le <a href="/high-tech.html">high-tech</a> de la génération précédente.</p>
+<p>Retrouvez les produits de nos marchands partenaires dans <a href="/catalogue.html">le catalogue</a> : chaque fiche indique la date du prix affiché, à confirmer chez le marchand.</p>"""),
+        ],
+        "faq": [
+            ("Quand commencent les soldes d'hiver 2027 ?", "Le mercredi 6 janvier 2027 à 8 h dans la plupart des départements, jusqu'au mardi 2 février 2027. Quatre départements de l'Est (54, 55, 57, 88) commencent le samedi 2 janvier."),
+            ("Les soldes en ligne ont-elles les mêmes dates ?", "Oui. Les sites qui vendent en France suivent le même calendrier que les magasins de votre département."),
+            ("Peut-on retourner un article soldé ?", "En ligne, vous avez en principe 14 jours de rétractation. En magasin, l'échange d'un article sans défaut n'est pas obligatoire, sauf si l'enseigne le propose. La garantie légale s'applique toujours en cas de défaut."),
+        ],
+        "links": [("Voir le catalogue", "/catalogue.html"), ("Historique des prix", "/historique-prix.html"), ("Guide : payer moins cher en ligne", "/guide-payer-moins-cher-en-ligne.html")],
+    },
 ]
 
 EXISTING = [
