@@ -1,3 +1,4 @@
+import re
 import unittest
 from pathlib import Path
 
@@ -8,6 +9,19 @@ WORKFLOW = Path(__file__).resolve().parents[1] / ".github" / "workflows" / "moni
 class HomepageOffersTests(unittest.TestCase):
     def setUp(self):
         self.source = INDEX.read_text(encoding="utf-8")
+
+    def test_static_history_fallback_has_no_unverified_product_photos(self):
+        match = re.search(r'<div id="pm-history-list"[^>]*>(.*?)</div>', self.source, re.S)
+        self.assertIsNotNone(match)
+        self.assertNotIn("<img", match.group(1))
+        self.assertIn("provenance est vérifiée", match.group(1))
+
+    def test_historical_comparison_images_require_verifiable_credit(self):
+        self.assertIn("const imageUrl=safeUrl(sheet.image);", self.source)
+        self.assertIn("const imageCredit=sheet.image_credit;", self.source)
+        self.assertIn('["gtin_icecat","verifie_visuellement"].includes(String(imageCredit.match||""))', self.source)
+        self.assertIn('img.addEventListener("error"', self.source)
+        self.assertIn('media.insertAdjacentHTML("beforeend",pmProductArt(sheet.category,sheet.brand));', self.source)
 
     def test_loader_in_head_waits_for_the_product_list(self):
         loader = self.source.index('<script id="pm-history-comparisons-loader">')
