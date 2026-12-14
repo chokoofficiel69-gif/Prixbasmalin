@@ -34,9 +34,11 @@
     {
       "name": "Decathlon",
       "type": "retailer",
-      "contactStatus": "request_reported_sent",
-      "approvalStatus": "pending_confirmation",
-      "integration": "Flux marchand à connecter selon accord"
+      "contactStatus": "joined_reported_by_owner",
+      "approvalStatus": "approved",
+      "integration": "Programme Rakuten Decathlon (mid 44806) approuvé, confirmé par le propriétaire le 14/12/2026 ; flux produits importé.",
+      "network": "Rakuten",
+      "statusObservedAt": "2026-12-14"
     },
     {
       "name": "SHEIN",
