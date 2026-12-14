@@ -218,7 +218,7 @@ class HomeDealsTests(unittest.TestCase):
         self.assertIn('a.getAttribute("data-authorization-status")==="joined"', page)
         self.assertIn("if(authorized && ", page)
         self.assertIn('data-partner="decathlon" data-authorization-status="joined"', section)  # Decathlon (Rakuten) approuvé, confirmé par le propriétaire le 14/12/2026
-        self.assertIn('data-partner="nicchia-luxury" data-authorization-status="unverified"', section)
+        self.assertIn('data-partner="nicchia-luxury" data-authorization-status="joined"', section)
         self.assertIn('les demandes en attente ne sont pas des partenariats actifs.', section)
 
         footers = []
@@ -248,7 +248,7 @@ class HomeDealsTests(unittest.TestCase):
         self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21"', page)
         # Les liens restent masqués tant que le statut joined n’est pas confirmé.
         self.assertIn('data-partner="decathlon" data-authorization-status="joined" data-href="https://click.linksynergy.com/deeplink?id=GnFjGr9kD3Y&amp;mid=44806&amp;murl=https%3A%2F%2Fwww.decathlon.fr%2F" target="_blank" rel="sponsored nofollow noopener" hidden', page)
-        self.assertIn('data-partner="nicchia-luxury" data-authorization-status="unverified" data-href="https://click.linksynergy.com/deeplink?id=GnFjGr9kD3Y&amp;mid=54306', page)
+        self.assertIn('data-partner="nicchia-luxury" data-authorization-status="joined" data-href="https://click.linksynergy.com/deeplink?id=GnFjGr9kD3Y&amp;mid=54306', page)
         links = [line for line in page.splitlines() if "<a " in line and "data-href=" in line]
         self.assertTrue(links)
         for link in links:
