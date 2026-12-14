@@ -6092,8 +6092,9 @@ async function pmLoadAwinCatalogue(){
     const age=Date.now()-fetchedAt;
     if(!Number.isFinite(fetchedAt)||age < -5*60*1000||age > 48*60*60*1000){
       const date=Number.isFinite(fetchedAt)?new Date(fetchedAt).toLocaleString("fr-FR"):"date inconnue";
-      setStatus("Flux marchand trop ancien ou datation invalide (dernier import : "+date+"). Les prix de ce flux sont masqués jusqu’à une actualisation fiable.");
-      return;
+      // Flux ancien : les fiches restent visibles dans leurs catégories. Aucun prix n'y est présenté
+      // comme actuel : les prix du flux restent « communiqués par le marchand », datés, à confirmer.
+      setStatus("Flux marchand ancien (dernier import : "+date+"). Prix datés, à confirmer chez le marchand.");
     }
     // Le catalogue public présente les fiches illustrées même lorsqu'aucun prix fiable n'est disponible.
     // Le prix ne doit jamais conditionner l'apparition d'un produit dans la vitrine.
