@@ -28,12 +28,15 @@ class CatalogueAffiliateAuthorizationTests(unittest.TestCase):
         self.assertIn('else if(merchantLinkAllowed)', block)
         self.assertIn('amazonButton.removeAttribute("href")', block)
         self.assertIn('amazonButton.setAttribute("aria-disabled","true")', block)
-        self.assertIn('Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé', block)
+        # Libellés neutres (04/12/2026) : le bouton d'un programme non rejoint est masqué, sans lien.
+        self.assertIn('amazonButton.hidden=true', block)
 
     def test_unjoined_listed_price_has_no_awin_anchor(self):
-        self.assertIn('if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true)', self.text)
-        self.assertIn('pm-c2-offer-cta-disabled', self.text)
-        self.assertIn('disabled.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé"', self.text)
+        start = self.text.index('if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true){')
+        branch = self.text[start:self.text.index('}else{', start)]
+        # Programme non rejoint : l'offre est affichée sans aucune ancre vers Awin.
+        self.assertIn('offer.append(left,mid);', branch)
+        self.assertNotIn('createElement("a")', branch)
 
     def test_rakuten_catalogue_requires_explicit_public_authorization(self):
         self.assertIn('p.comparison_authorized===true', self.text)
