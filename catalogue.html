@@ -6647,7 +6647,8 @@ function render(){
       amazonButton.removeAttribute("href");
       amazonButton.setAttribute("aria-disabled","true");
       amazonButton.tabIndex=-1;
-      amazonButton.hidden=true;
+      amazonButton.classList.add("pm-c2-offer-cta-disabled");
+      amazonButton.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé";
     }
     amazonButton.rel="noopener noreferrer sponsored";
     amazonButton.setAttribute("aria-label","Voir "+p.name+" chez "+(p.merchant||"le marchand"));
@@ -6693,7 +6694,10 @@ function render(){
       const shop=document.createElement("b");shop.textContent=p.merchant||"Marchand";mid.append(shop);
       if(shippingValue===0){const free=document.createElement("small");free.textContent="🚚 Livraison gratuite";mid.append(free);}
       if(p.isAwinProduct===true&&p.affiliateLinkEnabled!==true){
-        offer.append(left,mid);
+        const disabled=document.createElement("span");
+        disabled.className="pm-c2-offer-cta-disabled";
+        disabled.textContent="Programme Awin non rejoint ou statut non vérifié · lien affilié désactivé";
+        offer.append(left,mid,disabled);
       }else{
         const link=document.createElement("a");link.className="pm-c2-offer-cta";link.href=p.sourceUrl;link.target="_blank";link.rel="noopener noreferrer sponsored";link.textContent="Voir l’offre";
         link.setAttribute("aria-label","Voir l’offre "+(p.merchant||"du marchand"));
