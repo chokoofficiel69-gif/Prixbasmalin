@@ -66,10 +66,14 @@ class HomepageOffersTests(unittest.TestCase):
         loader_start = self.source.index('<script id="pm-partner-deals-loader">')
         loader_end = self.source.index("</script>", loader_start)
         loader = self.source[loader_start:loader_end]
-        self.assertIn("feed.priceTaxStatusVerified!==true", loader)
+        # Décision du propriétaire (23/11/2026) : prix des flux affichés, datés et « à confirmer ».
+        # « Prix TTC » n'est écrit que si la TVA est confirmée par la source.
+        self.assertIn("const taxVerified=feed.priceTaxStatusVerified===true;", loader)
         self.assertIn("fresh(feed.generated_at)", loader)
         self.assertIn("fresh(p.merchantUpdatedAt||p.priceUpdatedAt)", loader)
         self.assertNotIn("fresh(p.sourceCreatedAt)", loader)
+        self.assertIn('taxVerified\n   ?"Prix TTC', loader)
+        self.assertIn("à confirmer chez le marchand", loader)
 
     def test_prixtracker_history_is_never_rendered_as_a_current_offer(self):
         self.assertIn('data.status!=="historical_reference"', self.source)

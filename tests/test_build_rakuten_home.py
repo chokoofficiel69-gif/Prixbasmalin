@@ -82,3 +82,11 @@ class BuildRakutenHomeTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GiftDealsTest(unittest.TestCase):
+    def test_keeps_gift_priced_discounts_beyond_the_cheapest_deals(self):
+        cheap = [product(i, price=2, regular=10) for i in range(10)]
+        gift = product(500, price=40, regular=60)
+        out = mod.build({"products": cheap + [gift]}, per_merchant=3)
+        self.assertIn("M-500", {p["id"] for p in out["products"]})

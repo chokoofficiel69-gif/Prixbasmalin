@@ -345,7 +345,9 @@ class RakutenImportValidationTests(unittest.TestCase):
         homepage = (Path(__file__).resolve().parents[1] / "index.html").read_text(encoding="utf-8")
         loader = homepage[homepage.index('id="pm-partner-deals-loader"'):]
         loader = loader[:loader.index("</script>")]
-        self.assertIn("feed.priceTaxStatusVerified!==true", loader)
+        self.assertIn("const taxVerified=feed.priceTaxStatusVerified===true;", loader)
+        # Sans TVA confirmée, le libellé « Prix TTC » n'apparaît jamais.
+        self.assertIn('taxVerified\n   ?"Prix TTC', loader)
 
 
     def test_products_shared_with_other_sources_are_published_first(self):

@@ -23,6 +23,7 @@ VERIFIED_IMAGE_STATUSES = {
 # Champs inutiles sur la page d'accueil (descriptions longues, traces d'import).
 DROPPED_FIELDS = {"desc", "imageSource", "imageSourceName", "query", "sourceFile", "primaryCategory", "secondaryCategory"}
 PER_MERCHANT = 40
+GIFT_MIN, GIFT_MAX = 15.0, 200.0
 
 
 def _price(value) -> float:
@@ -86,7 +87,15 @@ def build(feed: dict, per_merchant: int = PER_MERCHANT) -> dict:
             if discount(p) >= 0.095 and str(p.get("sourceUrl", "")).startswith("https://click.linksynergy.com/")
         ]
         deals.sort(key=discount, reverse=True)
-        for p in recent[:per_merchant] + deals[:per_merchant]:
+        # Idées cadeaux (Noël) : remise d'au moins 15 % sur un produit de 15 à 200 €, une fiche par nom.
+        gifts: list[dict] = []
+        gift_names: set[str] = set()
+        for p in deals:
+            name = str(p.get("name") or "").strip().lower()
+            if discount(p) >= 0.15 and GIFT_MIN <= _price(p.get("priceValue")) <= GIFT_MAX and name not in gift_names:
+                gift_names.add(name)
+                gifts.append(p)
+        for p in recent[:per_merchant] + deals[:per_merchant] + gifts[:per_merchant]:
             keep.setdefault(p["id"], p)
 
     # Ordre d'origine du flux conservé : les tris du navigateur départagent les égalités de la même façon.
