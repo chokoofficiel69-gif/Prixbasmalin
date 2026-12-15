@@ -3,7 +3,7 @@
  "awin_fetched_at": "2026-12-15T10:24:09.585Z",
  "sheets_period": {
   "from": "2026-10-09",
-  "to": "2026-12-13"
+  "to": "2026-12-15"
  },
  "price_policy": "Les prix listés des flux marchands sont affichés avec la date du flux et « à confirmer » pendant 7 jours (hors marchands HT). Seuls les prix vérifiés exigent une date marchande de moins de 48 h et une TVA TTC explicitement confirmée. Les données PrixTracker sont historiques, jamais des offres en direct.",
  "top": [
@@ -23,7 +23,7 @@
    "min_price_eur": 1085.59,
    "max_price_eur": 1449.0,
    "offer_count": 22,
-   "last_date": "2026-12-13",
+   "last_date": "2026-12-15",
    "price_kind": "historical"
   },
   {
@@ -34,10 +34,10 @@
    "category_label": "Écouteurs & casques",
    "image": "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-AirPods-5_inline.jpg.large.jpg",
    "image_credit": null,
-   "min_price_eur": 129.0,
+   "min_price_eur": 130.99,
    "max_price_eur": 161.79,
    "offer_count": 19,
-   "last_date": "2026-12-12",
+   "last_date": "2026-12-14",
    "price_kind": "historical"
   },
   {
@@ -54,9 +54,9 @@
     "match": "verifie_visuellement"
    },
    "min_price_eur": 54.99,
-   "max_price_eur": 106.77,
+   "max_price_eur": 98.28,
    "offer_count": 18,
-   "last_date": "2026-12-12",
+   "last_date": "2026-12-14",
    "price_kind": "historical"
   },
   {
@@ -75,7 +75,7 @@
    "min_price_eur": 649.0,
    "max_price_eur": 1071.85,
    "offer_count": 18,
-   "last_date": "2026-12-13",
+   "last_date": "2026-12-15",
    "price_kind": "historical"
   },
   {
@@ -86,10 +86,10 @@
    "category_label": "Smartphones",
    "image": "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-iPhone-18-Pro-Max-black-iPhone-18-Pro-black_inline.jpg.large.jpg",
    "image_credit": null,
-   "min_price_eur": 1339.9,
+   "min_price_eur": 1338.0,
    "max_price_eur": 1479.0,
    "offer_count": 14,
-   "last_date": "2026-12-13",
+   "last_date": "2026-12-15",
    "price_kind": "historical"
   },
   {
@@ -106,9 +106,9 @@
     "match": "verifie_visuellement"
    },
    "min_price_eur": 789.0,
-   "max_price_eur": 1745.95,
+   "max_price_eur": 1735.83,
    "offer_count": 9,
-   "last_date": "2026-12-13",
+   "last_date": "2026-12-15",
    "price_kind": "historical"
   },
   {
@@ -127,7 +127,7 @@
    "min_price_eur": 2299.0,
    "max_price_eur": 3202.35,
    "offer_count": 9,
-   "last_date": "2026-12-13",
+   "last_date": "2026-12-15",
    "price_kind": "historical"
   }
  ],
