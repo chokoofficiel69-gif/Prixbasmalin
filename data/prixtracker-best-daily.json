@@ -4,7 +4,7 @@
   "source_url": "https://prixtracker.fr/donnees/meilleur-prix-du-jour.csv",
   "license": "Licence Ouverte 2.0",
   "attribution": "Source : PrixTracker (prixtracker.fr/donnees), réutilisé sous Licence Ouverte 2.0 via data.gouv.fr.",
-  "generated_at": "2026-12-15T10:25:20.605Z",
+  "generated_at": "2026-12-15T12:33:01.822Z",
   "dataset_period": {
     "from": "2025-12-11",
     "to": "2026-12-15"
@@ -12,7 +12,7 @@
   "status": "historical_reference",
   "methodology": "Historique du prix minimum observé par produit et par jour chez les marchands suivis. Ce relevé n'est pas une offre disponible en temps réel; le CSV ne fournit ni URL produit ni preuve de stock.",
   "counts": {
-    "rows": 8893,
+    "rows": 8905,
     "products": 145,
     "merchants": 55,
     "categories": 23,
@@ -11053,6 +11053,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "bose-quietcomfort-ultra-2",
+      "product": "Bose QuietComfort Ultra Headphones (2e génération)",
+      "category": "casque",
+      "brand": "Bose",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 329.95,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "bose-quietcomfort-ultra-2",
       "product": "Bose QuietComfort Ultra Headphones (2e génération)",
@@ -11953,6 +11963,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "dji-mini-5-pro",
+      "product": "DJI Mini 5 Pro",
+      "category": "drone",
+      "brand": "DJI",
+      "lowest_observed_merchant": "aliexpress",
+      "lowest_observed_price_eur_ttc": 638.48,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "dji-mini-5-pro",
       "product": "DJI Mini 5 Pro",
@@ -12180,6 +12200,16 @@
       "brand": "DJI",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 376.4,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-15",
+      "product_id": "dji-osmo-pocket-4",
+      "product": "DJI Osmo Pocket 4",
+      "category": "camera",
+      "brand": "DJI",
+      "lowest_observed_merchant": "aliexpress",
+      "lowest_observed_price_eur_ttc": 390.54,
       "source": "releve PrixTracker"
     },
     {
@@ -18603,6 +18633,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "galaxy-a57",
+      "product": "Samsung Galaxy A57",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "aliexpress",
+      "lowest_observed_price_eur_ttc": 344.68,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "galaxy-a57",
       "product": "Samsung Galaxy A57",
@@ -18680,6 +18720,16 @@
       "brand": "Samsung",
       "lowest_observed_merchant": "darty",
       "lowest_observed_price_eur_ttc": 369,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-15",
+      "product_id": "galaxy-buds-4-pro",
+      "product": "Samsung Galaxy Buds4 Pro",
+      "category": "ecouteurs",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 159,
       "source": "releve PrixTracker"
     },
     {
@@ -20503,6 +20553,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "galaxy-z-flip-8",
+      "product": "Samsung Galaxy Z Flip8",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 799,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "galaxy-z-flip-8",
       "product": "Samsung Galaxy Z Flip8",
@@ -20743,6 +20803,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "google-pixel-10a",
+      "product": "Google Pixel 10a",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 428.87,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "google-pixel-10a",
       "product": "Google Pixel 10a",
@@ -20823,6 +20893,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "google-pixel-11",
+      "product": "Google Pixel 11",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 704.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "google-pixel-11",
       "product": "Google Pixel 11",
@@ -20900,6 +20980,16 @@
       "brand": "Google",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 753.44,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-15",
+      "product_id": "google-pixel-11-pro",
+      "product": "Google Pixel 11 Pro",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 787.01,
       "source": "releve PrixTracker"
     },
     {
@@ -82523,6 +82613,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "sony-wf-1000xm6",
+      "product": "Sony WF-1000XM6",
+      "category": "ecouteurs",
+      "brand": "Sony",
+      "lowest_observed_merchant": "aliexpress",
+      "lowest_observed_price_eur_ttc": 224.2,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "sony-wf-1000xm6",
       "product": "Sony WF-1000XM6",
@@ -85383,6 +85483,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-15",
+      "product_id": "switch-2-mario-kart",
+      "product": "Nintendo Switch 2 + Mario Kart World",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 519.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-14",
       "product_id": "switch-2-mario-kart",
       "product": "Nintendo Switch 2 + Mario Kart World",
@@ -86420,6 +86530,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 544.73,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-15",
+      "product_id": "switch-lite",
+      "product": "Nintendo Switch Lite",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 189,
       "source": "releve PrixTracker"
     },
     {
