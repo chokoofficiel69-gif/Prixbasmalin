@@ -1,6 +1,6 @@
 {
  "version": 1,
- "awin_fetched_at": "2026-12-15T10:24:09.585Z",
+ "awin_fetched_at": "2026-12-15T12:31:45.948Z",
  "sheets_period": {
   "from": "2026-10-09",
   "to": "2026-12-15"
@@ -142,8 +142,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0609/5428/0135/files/MOD007-V3-Gray-1.png?v=1693129539",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46841266465&a=3137386&m=69050",
    "family": "autre",
@@ -153,7 +153,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 179.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-0601673915945",
@@ -165,8 +165,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0358/8348/3181/files/49EA610658A6A92AD0F7EF0C342F43EB.png?v=1793694694",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=36494054925&a=3137386&m=66486",
    "family": "tech",
@@ -175,8 +175,8 @@
    "price_date": null,
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
-   "listed_price_eur": 69.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_eur": null,
+   "listed_price_date": null
   },
   {
    "id": "awin-gtin-5060403582782",
@@ -188,8 +188,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0548/9981/files/14855116.png?v=1690814853",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=41259979589&a=3137386&m=114998",
    "family": "autre",
@@ -199,7 +199,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 22.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-850049246057",
@@ -211,8 +211,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0649/3093/8942/files/2-1_bf395d1e-888b-490e-83f0-be2e624e04ef.jpg?v=1789094706",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=129491&awinaffid=3137386&ued=https%3A%2F%2Ffr.dreo.com%2Fproducts%2Fhumidificateur-311s%3Fvariant%3D43484607512638",
    "family": "maison",
@@ -222,7 +222,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 59.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5744006942296",
@@ -234,8 +234,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0612/2599/2348/files/DE-WL-1020DG.png?v=1788435658",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46009790776&a=3137386&m=120407",
    "family": "bougie",
@@ -245,7 +245,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 22.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-3770023474160",
@@ -257,8 +257,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0621/8121/2413/files/made-in-france-sweatshirt-366396.jpg?v=1729606310",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=38340608614&a=3137386&m=87255",
    "family": "mode",
@@ -268,7 +268,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 195.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-85523-brand-name-fiido-fr-garde-boue-fiido-d2-d2s---",
@@ -280,8 +280,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0633/5633/8411/products/Garde-boue-D2-D2S.jpg?v=1648261751",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=85523&awinaffid=3137386&ued=https%3A%2F%2Ffr.fiido.com%2Fproducts%2Fgarde-boue-d2-d2s-en-option%3Fvariant%3D42570260381931",
    "family": "tech",
@@ -291,7 +291,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 54.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-6921109084484",
@@ -303,8 +303,8 @@
    "image": "https://shopmultitest.gw-it.io/media/2b/ec/ba/1795657139/Mi5wbmc_e6c71b27.jpg?ts=1795657139",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46194608050&a=3137386&m=123894",
    "family": "autre",
@@ -314,7 +314,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 70.24,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-4000934489670",
@@ -326,8 +326,8 @@
    "image": "https://hwt.media-optimizer.hubble-cdn.io/media/aa/a4/5a/1708532825/00237177_0.jpg?ts=1734353455",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=44326876638&a=3137386&m=86907",
    "family": "mode",
@@ -349,8 +349,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0693/8660/0715/files/1101598_00_png.png?v=1786891864",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=45311006277&a=3137386&m=114336",
    "family": "mode",
@@ -360,7 +360,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 249.74,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-122426-brand-name-imou-imou-cell-pt-3c-solar-camera-aov-3-0-2-4-5ghz-wi-fi-smart-detection-2-piece-kit-3mp-2k-none---",
@@ -372,8 +372,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0727/5711/7240/files/cell-pt-3c-5mp3mp-245ghz-aov-mode-5462974.png?v=1793320028",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46509800331&a=3137386&m=122426",
    "family": "tech",
@@ -383,7 +383,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 220.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-7640167277322",
@@ -395,8 +395,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0605/9615/8564/files/j5.619.s_cringview_facet_strass_jowissa_watch_medium.jpg?v=1750855673",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46361647013&a=3137386&m=59933",
    "family": "mode",
@@ -406,7 +406,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 269.9,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5056723505822",
@@ -418,8 +418,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0819/9759/4967/files/Minimal-Body-Wash-BLK_2e79d05c-bf2a-4c1b-95cf-dbd58548e2ad.jpg",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=40459724524&a=3137386&m=111020",
    "family": "bougie",
@@ -429,7 +429,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 22.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-4099671003829",
@@ -441,8 +441,8 @@
    "image": "https://res.cloudinary.com/lusini/w_1200,h_1200,q_80,c_pad,f_auto/pim/f64578/32bd2d/875fc1/669525/3fcf08/22/f6457832bd2d875fc16695253fcf0822.jpeg",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=42910453373&a=3137386&m=22619",
    "family": "maison",
@@ -464,8 +464,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0856/1976/9692/files/M7910.jpg?v=1736521969",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=124120&awinaffid=3137386&ued=https%3A%2F%2Fcouponscouture.fr%2Fproducts%2Fpatron-mccalls-7910-a5-combinaison%3Fvariant%3D53744747315548",
    "family": "mode",
@@ -475,7 +475,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 14.5,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-3701436919900",
@@ -487,8 +487,8 @@
    "image": "https://perfumeriacomas.com/cdnassets/products/134755-1_s.webp",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=39179013787&a=3137386&m=105475",
    "family": "autre",
@@ -498,7 +498,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 12.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-107814-brand-name-simbye-simbye-japan-unlimited-15-days-esim---",
@@ -510,8 +510,8 @@
    "image": "https://pub-51dd9ca922e84c46a7e2c36b69b2ca97.r2.dev/en/esim-japan_unlimited_15d.png",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3137386&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-japan",
    "family": "autre",
@@ -521,7 +521,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 34.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-6978414659098",
@@ -533,8 +533,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0609/5428/0135/files/Akko-MOD-007B-V5-HE-Blue-White.png?v=1772779418",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46006794513&a=3137386&m=69050",
    "family": "autre",
@@ -544,7 +544,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 185.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-797507148686",
@@ -556,8 +556,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0358/8348/3181/files/d24d4f2c37b28c7e75c0041f0a7431d4.png?v=1787637785",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46272761135&a=3137386&m=66486",
    "family": "tech",
@@ -567,7 +567,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 155.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5060403582744",
@@ -579,8 +579,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0548/9981/products/NourishingBodyCream.png?v=1673457830",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=41259979582&a=3137386&m=114998",
    "family": "autre",
@@ -590,7 +590,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 15.4,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-850049246026",
@@ -602,8 +602,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0649/3093/8942/files/PNG-1.png?v=1787147782",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=129491&awinaffid=3137386&ued=https%3A%2F%2Ffr.dreo.com%2Fproducts%2Fhumidificateur-311%3Fvariant%3D43213041631294",
    "family": "maison",
@@ -613,7 +613,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 49.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5744006942166",
@@ -625,8 +625,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0612/2599/2348/files/DE-WL-1015RS.png?v=1788435666",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46009790779&a=3137386&m=120407",
    "family": "bougie",
@@ -636,7 +636,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 20.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-3760410430053",
@@ -648,8 +648,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0621/8121/2413/files/tryon_98418.webp?v=1778575330",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=38340608711&a=3137386&m=87255",
    "family": "mode",
@@ -659,7 +659,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 195.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-85523-brand-name-fiido-fr-interrupteur-multifonction-fiido-l2---",
@@ -671,8 +671,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0633/5633/8411/products/L2_466b61d2-e8a6-4d7f-9300-d125a3ff6df8.jpg?v=1647512456",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=85523&awinaffid=3137386&ued=https%3A%2F%2Ffr.fiido.com%2Fproducts%2Finterrupteur-multifonction-fiido-l2%3Fvariant%3D42571589091563",
    "family": "tech",
@@ -682,7 +682,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 26.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-6977833324624",
@@ -694,8 +694,8 @@
    "image": "https://shopmultitest.gw-it.io/media/2d/7e/ab/1781743003/Ni5wbmc_a69aec62.jpg?ts=1781743003",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46194608219&a=3137386&m=123894",
    "family": "autre",
@@ -705,7 +705,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 57.15,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-4000934177638",
@@ -717,8 +717,8 @@
    "image": "https://hwt.media-optimizer.hubble-cdn.io/media/6e/b6/92/1708532646/t-rband-gr-sse-90.jpg?ts=1793945442",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=44326862563&a=3137386&m=86907",
    "family": "mode",
@@ -740,8 +740,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0693/8660/0715/files/1336731_00_png.png?v=1786200598",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=45302606645&a=3137386&m=114336",
    "family": "mode",
@@ -751,7 +751,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 167.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-122426-brand-name-imou-imou-cell-3c-battery-outdoor-wifi-security-camera-waterproof-3mp-2k-solar-panel-3mp-2k-8w-solar-panel-32gb-memory-card---",
@@ -763,8 +763,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0727/5711/7240/files/gift-cell-3c-100-wireless-3mp-2k-511379.jpg?v=1750841005",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46951846646&a=3137386&m=122426",
    "family": "tech",
@@ -774,7 +774,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 34.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-7640167277285",
@@ -786,8 +786,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0605/9615/8564/files/j5.621.s_cringview_facet_strass_jowissa_watch_medium.jpg?v=1750855670",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46361647115&a=3137386&m=59933",
    "family": "mode",
@@ -797,7 +797,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 269.9,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5060690212454",
@@ -809,8 +809,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0819/9759/4967/files/500ml-Clear-Dispenser-Black-Steel.jpg",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=40152238034&a=3137386&m=111020",
    "family": "bougie",
@@ -820,7 +820,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 16.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-4099671039927",
@@ -832,8 +832,8 @@
    "image": "https://res.cloudinary.com/lusini/w_1200,h_1200,q_80,c_pad,f_auto/pim/b208ae/a1203a/7c710d/3e2c22/43144d/f9/b208aea1203a7c710d3e2c2243144df9.jpeg",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46596859497&a=3137386&m=22619",
    "family": "maison",
@@ -855,8 +855,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0856/1976/9692/files/M7917.jpg?v=1736522016",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=124120&awinaffid=3137386&ued=https%3A%2F%2Fcouponscouture.fr%2Fproducts%2Fpatron-mccalls-7917-cce-barboteuse-combinaison%3Fvariant%3D53744762519900",
    "family": "mode",
@@ -866,7 +866,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 14.5,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-8435415017190",
@@ -878,8 +878,8 @@
    "image": "https://perfumeriacomas.com/cdnassets/products/97795-1_s.webp",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=41206774245&a=3137386&m=105475",
    "family": "parfum",
@@ -889,7 +889,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 56.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-107814-brand-name-simbye-simbye-japan-unlimited-30-days-esim---",
@@ -901,8 +901,8 @@
    "image": "https://cdn.shopify.com/s/files/1/1113/3337/6338/files/hero-japan-1536.webp?v=1790193544&format=jpg&width=1200",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=107814&awinaffid=3137386&ued=https%3A%2F%2Fsimbye.com%2Fproducts%2Fesim-japan",
    "family": "autre",
@@ -912,7 +912,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 64.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-6978414650309",
@@ -924,8 +924,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0609/5428/0135/files/Akko-MOD-007-Year-of-Dragon-ISO-DE-RGB.png?v=1746011145",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=41467223460&a=3137386&m=69050",
    "family": "autre",
@@ -935,7 +935,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 179.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-601673915556",
@@ -947,8 +947,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0358/8348/3181/files/d4cb5a49-e22c-4353-ad50-afee4ffc0c50.png?v=1793694963",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=45139376760&a=3137386&m=66486",
    "family": "tech",
@@ -958,7 +958,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 39.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5060403582843",
@@ -970,8 +970,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0548/9981/files/14855115.png?v=1690814855",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=41259979591&a=3137386&m=114998",
    "family": "autre",
@@ -981,7 +981,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 19.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-810142851107",
@@ -993,8 +993,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0649/3093/8942/files/HHM019.jpg?v=1787049444",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=129491&awinaffid=3137386&ued=https%3A%2F%2Ffr.dreo.com%2Fproducts%2Fhumidificateur-119%3Fvariant%3D43207462649918",
    "family": "maison",
@@ -1004,7 +1004,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 45.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5744006942289",
@@ -1016,8 +1016,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0612/2599/2348/files/DE-WL-1015DG.png?v=1788435670",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46009790781&a=3137386&m=120407",
    "family": "bougie",
@@ -1027,7 +1027,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 20.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-3760410430862",
@@ -1039,8 +1039,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0621/8121/2413/files/erverte-l-essentiel-belt-bag-black-angle.webp?v=1790004608",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46068218735&a=3137386&m=87255",
    "family": "mode",
@@ -1050,7 +1050,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 79.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-85523-brand-name-fiido-fr-garde-boue-fiido-d11---",
@@ -1062,8 +1062,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0633/5633/8411/products/Garde-boue-Fiido-D11-en-option.jpg?v=1648268581",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/cread.php?awinmid=85523&awinaffid=3137386&ued=https%3A%2F%2Ffr.fiido.com%2Fproducts%2Fgarde-boue-fiido-d11-en-option%3Fvariant%3D42570405806315",
    "family": "tech",
@@ -1073,7 +1073,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 59.0,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-8808956665760",
@@ -1085,8 +1085,8 @@
    "image": "https://shopmultitest.gw-it.io/media/02/53/1d/1794187989/NC5wbmc_90f01214.jpg?ts=1794187989",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46194608314&a=3137386&m=123894",
    "family": "autre",
@@ -1096,7 +1096,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 186.07,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-4000934370244",
@@ -1108,8 +1108,8 @@
    "image": "https://hwt.media-optimizer.hubble-cdn.io/media/69/32/ae/1708532907/alleyy2ydexos0ftc.jpg?ts=1734354377",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=44326862486&a=3137386&m=86907",
    "family": "mode",
@@ -1131,8 +1131,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0693/8660/0715/files/819010_00_png.png?v=1787064104",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=45302605114&a=3137386&m=114336",
    "family": "mode",
@@ -1142,7 +1142,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 288.1,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-awin-122426-brand-name-imou-imou-cell-pt-3c-solar-camera-aov-3-0-2-4-5ghz-wi-fi-smart-detection-2-piece-kit-5mp-3k---",
@@ -1154,8 +1154,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0727/5711/7240/files/cell-pt-3c-5mp3mp-245ghz-aov-mode-uk-5774803.jpg?v=1793320027",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46509800345&a=3137386&m=122426",
    "family": "tech",
@@ -1165,7 +1165,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 191.99,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-7640167277339",
@@ -1177,8 +1177,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0605/9615/8564/files/j5.619.m_cringview_facet_strass_jowissa_watch_medium.jpg?v=1750855091",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=46361646960&a=3137386&m=59933",
    "family": "mode",
@@ -1188,7 +1188,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 269.9,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-5060690215462",
@@ -1200,8 +1200,8 @@
    "image": "https://cdn.shopify.com/s/files/1/0819/9759/4967/files/Amber-Rectangular-250ml-plastic_black-1.jpg",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=40152237559&a=3137386&m=111020",
    "family": "bougie",
@@ -1211,7 +1211,7 @@
    "price_date_kind": "missing",
    "price_tax_status": "unspecified",
    "listed_price_eur": 14.95,
-   "listed_price_date": "2026-12-15T10:24:09.585Z"
+   "listed_price_date": "2026-12-15T12:31:45.948Z"
   },
   {
    "id": "awin-gtin-4099671039538",
@@ -1223,8 +1223,8 @@
    "image": "https://res.cloudinary.com/lusini/w_1200,h_1200,q_80,c_pad,f_auto/pim/ac93a4/09d6fc/e19bf0/e0447c/3aa4e3/e9/ac93a409d6fce19bf0e0447c3aa4e3e9.jpeg",
    "image_provenance": "Flux marchand Awin autorisé",
    "image_verified": true,
-   "image_verified_at": "2026-12-15T10:24:14.494233Z",
-   "image_checked_at": "2026-12-15T10:24:14.494233Z",
+   "image_verified_at": "2026-12-15T12:31:50.621415Z",
+   "image_checked_at": "2026-12-15T12:31:50.621415Z",
    "image_check_status": "ok",
    "url": "https://www.awin1.com/pclick.php?p=44245969946&a=3137386&m=22619",
    "family": "maison",
