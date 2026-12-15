@@ -44,7 +44,7 @@ PAGES = {
     "mode.html": "catalogue", "high-tech.html": "catalogue", "maison-deco.html": "catalogue",
     "nouveautes.html": "catalogue", "grossistes.html": "deals", "offres.html": "deals",
     "services.html": None, "partenaires.html": None, "publicite.html": None,
-    "historique-prix.html": "compare", "comparateur-historique.html": "compare", "produit.html": "compare",
+    
     "guide-cadeaux.html": "guide", "guide-choisir-smartphone.html": "guide",
     "assistant.html": None, "a-propos.html": None, "confidentialite.html": None, "credits-photos.html": None, "soutenir.html": None, "404.html": None,
     # Le catalogue a sa propre barre de recherche collante : en-tête non collant, sans seconde recherche.

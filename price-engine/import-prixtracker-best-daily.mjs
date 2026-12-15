@@ -61,6 +61,8 @@ for (let line = 2; line <= rows.length; line++) {
     errors.push({line, reason: "Date, identité produit, marchand ou prix invalide"});
     continue;
   }
+  // Conformité Amazon Partenaires : aucun prix Amazon n'est stocké.
+  if (/amazon/i.test(merchant)) continue;
   records.push({
     date,
     product_id: productId,

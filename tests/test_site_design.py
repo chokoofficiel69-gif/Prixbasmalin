@@ -41,11 +41,6 @@ class SiteDesignTests(unittest.TestCase):
         compact = chrome.header_html("catalogue", variant="compact")
         self.assertNotIn("pm-site-search", compact, "le catalogue garde sa propre recherche")
 
-    def test_comparator_search_uses_common_header_field(self):
-        page = (ROOT / "produit.html").read_text(encoding="utf-8")
-        self.assertIn('document.getElementById("pm-site-q")', page)
-        self.assertIn('document.getElementById("pm-site-search").addEventListener("submit"', page)
-
     def test_generated_pages_use_common_cards_and_buttons(self):
         product = (ROOT / "prix" / "airpods-4.html").read_text(encoding="utf-8")
         self.assertIn('class="cta pm-btn pm-btn-amazon pm-btn-block"', product)

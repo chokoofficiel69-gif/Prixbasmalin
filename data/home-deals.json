@@ -22,7 +22,7 @@
    },
    "min_price_eur": 1085.59,
    "max_price_eur": 1449.0,
-   "offer_count": 23,
+   "offer_count": 22,
    "last_date": "2026-12-13",
    "price_kind": "historical"
   },
@@ -36,7 +36,7 @@
    "image_credit": null,
    "min_price_eur": 129.0,
    "max_price_eur": 161.79,
-   "offer_count": 20,
+   "offer_count": 19,
    "last_date": "2026-12-12",
    "price_kind": "historical"
   },
@@ -55,7 +55,7 @@
    },
    "min_price_eur": 54.99,
    "max_price_eur": 106.77,
-   "offer_count": 19,
+   "offer_count": 18,
    "last_date": "2026-12-12",
    "price_kind": "historical"
   },
@@ -88,7 +88,7 @@
    "image_credit": null,
    "min_price_eur": 1339.9,
    "max_price_eur": 1479.0,
-   "offer_count": 15,
+   "offer_count": 14,
    "last_date": "2026-12-13",
    "price_kind": "historical"
   },
@@ -107,7 +107,7 @@
    },
    "min_price_eur": 789.0,
    "max_price_eur": 1745.95,
-   "offer_count": 10,
+   "offer_count": 9,
    "last_date": "2026-12-13",
    "price_kind": "historical"
   },
@@ -126,7 +126,7 @@
    },
    "min_price_eur": 2299.0,
    "max_price_eur": 3202.35,
-   "offer_count": 10,
+   "offer_count": 9,
    "last_date": "2026-12-13",
    "price_kind": "historical"
   }

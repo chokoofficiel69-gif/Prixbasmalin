@@ -12,9 +12,9 @@
   "status": "historical_reference",
   "methodology": "Historique du prix minimum observé par produit et par jour chez les marchands suivis. Ce relevé n'est pas une offre disponible en temps réel; le CSV ne fournit ni URL produit ni preuve de stock.",
   "counts": {
-    "rows": 8881,
+    "rows": 8666,
     "products": 145,
-    "merchants": 57,
+    "merchants": 55,
     "categories": 23,
     "unknown_merchant_rows": 1,
     "rejected_rows": 0
@@ -2813,126 +2813,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "airpods-4",
-      "product": "AirPods 4",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 119,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-12-12",
       "product_id": "airpods-4-anc",
       "product": "AirPods 4 (réduction de bruit)",
@@ -4100,116 +3980,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 149.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-22",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 141,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 146.29,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 153.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 153.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "airpods-4-anc",
-      "product": "AirPods 4 (réduction de bruit)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 153.99,
       "source": "releve PrixTracker"
     },
     {
@@ -5953,36 +5723,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 449,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 449,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 449,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-19",
       "product_id": "airpods-max",
       "product": "AirPods Max (USB-C)",
@@ -5993,36 +5733,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-18",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 449,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 436,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 437,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-15",
       "product_id": "airpods-max",
       "product": "AirPods Max (USB-C)",
@@ -6030,46 +5740,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "eleclercfrmarketplac",
       "lowest_observed_price_eur_ttc": 443.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 439,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 439,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 439,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "airpods-max",
-      "product": "AirPods Max (USB-C)",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 439,
       "source": "releve PrixTracker"
     },
     {
@@ -8463,126 +8133,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 187,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 188.1,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 198,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 198,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 198,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "airpods-pro-3",
-      "product": "AirPods Pro 3",
-      "category": "audio",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 199,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-12-12",
       "product_id": "airtag-2",
       "product": "Apple AirTag 2",
@@ -10093,16 +9643,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-10-24",
-      "product_id": "apple-watch-series-12",
-      "product": "Apple Watch Series 12",
-      "category": "montre",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 449,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-10-22",
       "product_id": "apple-watch-series-12",
       "product": "Apple Watch Series 12",
@@ -11373,56 +10913,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-12-13",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 99.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-12",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 99.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-11",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 99.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-10",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 99.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-09",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 99.95,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-12-07",
       "product_id": "bose-soundlink-flex-2",
       "product": "Bose SoundLink Flex 2",
@@ -11560,76 +11050,6 @@
       "brand": "Bose",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 89.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-21",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 89.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-20",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 96.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-18",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 96.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-17",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 96.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-16",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 96.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-15",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 96.95,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-14",
-      "product_id": "bose-soundlink-flex-2",
-      "product": "Bose SoundLink Flex 2",
-      "category": "enceinte",
-      "brand": "Bose",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 96.95,
       "source": "releve PrixTracker"
     },
     {
@@ -12540,26 +11960,6 @@
       "brand": "Dreame",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 768.31,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-09",
-      "product_id": "dreame-l40s-pro-ultra",
-      "product": "Dreame L40s Pro Ultra",
-      "category": "aspirateur",
-      "brand": "Dreame",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 699,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-08",
-      "product_id": "dreame-l40s-pro-ultra",
-      "product": "Dreame L40s Pro Ultra",
-      "category": "aspirateur",
-      "brand": "Dreame",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 699,
       "source": "releve PrixTracker"
     },
     {
@@ -19053,16 +18453,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-11-09",
-      "product_id": "galaxy-s26",
-      "product": "Samsung Galaxy S26",
-      "category": "smartphone",
-      "brand": "Samsung",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 645,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-11-08",
       "product_id": "galaxy-s26",
       "product": "Samsung Galaxy S26",
@@ -22080,46 +21470,6 @@
       "brand": "Harman Kardon",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 279.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-13",
-      "product_id": "harman-kardon-onyx-studio-9",
-      "product": "Harman Kardon Onyx Studio 9",
-      "category": "enceinte",
-      "brand": "Harman Kardon",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 149.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-11",
-      "product_id": "harman-kardon-onyx-studio-9",
-      "product": "Harman Kardon Onyx Studio 9",
-      "category": "enceinte",
-      "brand": "Harman Kardon",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 149.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-10",
-      "product_id": "harman-kardon-onyx-studio-9",
-      "product": "Harman Kardon Onyx Studio 9",
-      "category": "enceinte",
-      "brand": "Harman Kardon",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 149.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-09",
-      "product_id": "harman-kardon-onyx-studio-9",
-      "product": "Harman Kardon Onyx Studio 9",
-      "category": "enceinte",
-      "brand": "Harman Kardon",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 149.99,
       "source": "releve PrixTracker"
     },
     {
@@ -30363,16 +29713,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-02-05",
-      "product_id": "iphone-15",
-      "product": "iPhone 15",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 599,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-02-04",
       "product_id": "iphone-15",
       "product": "iPhone 15",
@@ -32023,116 +31363,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-11",
       "product_id": "iphone-15-pro",
       "product": "iPhone 15 Pro",
@@ -32140,296 +31370,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "pccomponentesfr",
       "lowest_observed_price_eur_ttc": 798,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-10",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-08",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-06",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-05",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-04",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-03",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-02",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-01",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-31",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-30",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-29",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-28",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-27",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-26",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-25",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-24",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-23",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-22",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-21",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-20",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-19",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-18",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-17",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-16",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-15",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-14",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-13",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-12",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-11",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1129,
       "source": "releve PrixTracker"
     },
     {
@@ -32490,66 +31430,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "Kaufland",
       "lowest_observed_price_eur_ttc": 1069.92,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-24",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-23",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-22",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-21",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-20",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1129,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-19",
-      "product_id": "iphone-15-pro",
-      "product": "iPhone 15 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1129,
       "source": "releve PrixTracker"
     },
     {
@@ -44263,16 +43143,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-16",
-      "product_id": "iphone-17",
-      "product": "iPhone 17",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 849,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-15",
       "product_id": "iphone-17",
       "product": "iPhone 17",
@@ -46633,16 +45503,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-16",
-      "product_id": "iphone-17-pro",
-      "product": "iPhone 17 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1199,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-15",
       "product_id": "iphone-17-pro",
       "product": "iPhone 17 Pro",
@@ -47370,16 +46230,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "Rakuten",
       "lowest_observed_price_eur_ttc": 1199.89,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-01-29",
-      "product_id": "iphone-17-pro",
-      "product": "iPhone 17 Pro",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1199,
       "source": "releve PrixTracker"
     },
     {
@@ -49073,16 +47923,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-16",
-      "product_id": "iphone-17-pro-max",
-      "product": "iPhone 17 Pro Max",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1309,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-15",
       "product_id": "iphone-17-pro-max",
       "product": "iPhone 17 Pro Max",
@@ -49540,16 +48380,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "Rakuten",
       "lowest_observed_price_eur_ttc": 1299.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-03-19",
-      "product_id": "iphone-17-pro-max",
-      "product": "iPhone 17 Pro Max",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "Amazon",
-      "lowest_observed_price_eur_ttc": 1299,
       "source": "releve PrixTracker"
     },
     {
@@ -53433,16 +52263,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-16",
-      "product_id": "iphone-air",
-      "product": "iPhone Air",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 889,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-15",
       "product_id": "iphone-air",
       "product": "iPhone Air",
@@ -53450,16 +52270,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 858.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "iphone-air",
-      "product": "iPhone Air",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 899,
       "source": "releve PrixTracker"
     },
     {
@@ -53533,16 +52343,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-03",
-      "product_id": "iphone-air",
-      "product": "iPhone Air",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 909,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-02",
       "product_id": "iphone-air",
       "product": "iPhone Air",
@@ -53603,16 +52403,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-05-27",
-      "product_id": "iphone-air",
-      "product": "iPhone Air",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 949,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-05-26",
       "product_id": "iphone-air",
       "product": "iPhone Air",
@@ -53630,16 +52420,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 858.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-05-24",
-      "product_id": "iphone-air",
-      "product": "iPhone Air",
-      "category": "smartphone",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 949,
       "source": "releve PrixTracker"
     },
     {
@@ -56513,16 +55293,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-12-05",
-      "product_id": "jbl-charge-5",
-      "product": "JBL Charge 5",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 138.93,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-12-04",
       "product_id": "jbl-charge-5",
       "product": "JBL Charge 5",
@@ -56550,16 +55320,6 @@
       "brand": "JBL",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 99.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-12-01",
-      "product_id": "jbl-charge-5",
-      "product": "JBL Charge 5",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 138.96,
       "source": "releve PrixTracker"
     },
     {
@@ -59193,16 +57953,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-11-25",
-      "product_id": "jbl-go-4",
-      "product": "JBL Go 4",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 40.8,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-11-24",
       "product_id": "jbl-go-4",
       "product": "JBL Go 4",
@@ -59210,46 +57960,6 @@
       "brand": "JBL",
       "lowest_observed_merchant": "carrefourfr",
       "lowest_observed_price_eur_ttc": 34.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-23",
-      "product_id": "jbl-go-4",
-      "product": "JBL Go 4",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 40.8,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-22",
-      "product_id": "jbl-go-4",
-      "product": "JBL Go 4",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 39.9,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-21",
-      "product_id": "jbl-go-4",
-      "product": "JBL Go 4",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 39.9,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-19",
-      "product_id": "jbl-go-4",
-      "product": "JBL Go 4",
-      "category": "enceinte",
-      "brand": "JBL",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 39.9,
       "source": "releve PrixTracker"
     },
     {
@@ -63633,16 +62343,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-21",
-      "product_id": "macbook-air-13-m5",
-      "product": "MacBook Air 13\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-20",
       "product_id": "macbook-air-13-m5",
       "product": "MacBook Air 13\" M5",
@@ -63683,16 +62383,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-16",
-      "product_id": "macbook-air-13-m5",
-      "product": "MacBook Air 13\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-15",
       "product_id": "macbook-air-13-m5",
       "product": "MacBook Air 13\" M5",
@@ -63700,16 +62390,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 999.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "macbook-air-13-m5",
-      "product": "MacBook Air 13\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
       "source": "releve PrixTracker"
     },
     {
@@ -65393,36 +64073,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1079,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1079,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1079,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-19",
       "product_id": "macbook-air-15-m4",
       "product": "MacBook Air 15\" M4",
@@ -65430,86 +64080,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 1074,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1079,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "macbook-air-15-m4",
-      "product": "MacBook Air 15\" M4",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1099,
       "source": "releve PrixTracker"
     },
     {
@@ -66660,126 +65230,6 @@
       "brand": "Apple",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 1329,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-22",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "macbook-air-15-m5",
-      "product": "MacBook Air 15\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 1339,
       "source": "releve PrixTracker"
     },
     {
@@ -68709,116 +67159,6 @@
       "category": "laptop",
       "brand": "Apple",
       "lowest_observed_merchant": "cdiscount",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2159,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "macbook-pro-14-m5",
-      "product": "MacBook Pro 14\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
       "lowest_observed_price_eur_ttc": 2159,
       "source": "releve PrixTracker"
     },
@@ -71193,36 +69533,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2974,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2974,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2974,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-19",
       "product_id": "macbook-pro-16-m5",
       "product": "MacBook Pro 16\" M5",
@@ -71239,76 +69549,6 @@
       "category": "laptop",
       "brand": "Apple",
       "lowest_observed_merchant": "cdiscount",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 2899,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "macbook-pro-16-m5",
-      "product": "MacBook Pro 16\" M5",
-      "category": "laptop",
-      "brand": "Apple",
-      "lowest_observed_merchant": "amazon",
       "lowest_observed_price_eur_ttc": 2899,
       "source": "releve PrixTracker"
     },
@@ -76393,36 +74633,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "ps5-pro",
-      "product": "PS5 Pro",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 889,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "ps5-pro",
-      "product": "PS5 Pro",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 889,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "ps5-pro",
-      "product": "PS5 Pro",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 889,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-19",
       "product_id": "ps5-pro",
       "product": "PS5 Pro",
@@ -77583,26 +75793,6 @@
       "source": "releve PrixTracker"
     },
     {
-      "date": "2026-06-22",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
       "date": "2026-06-20",
       "product_id": "ps5-slim",
       "product": "PS5 Slim (édition disque)",
@@ -77610,96 +75800,6 @@
       "brand": "Sony",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 448.32,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "ps5-slim",
-      "product": "PS5 Slim (édition disque)",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 549,
       "source": "releve PrixTracker"
     },
     {
@@ -77810,16 +75910,6 @@
       "brand": "Sony",
       "lowest_observed_merchant": "frmobileshopeu",
       "lowest_observed_price_eur_ttc": 837,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-11-28",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 599.99,
       "source": "releve PrixTracker"
     },
     {
@@ -78790,126 +76880,6 @@
       "brand": "Sony",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 488.98,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-22",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 468.03,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "ps5-slim-digital",
-      "product": "PS5 Slim Édition Digitale",
-      "category": "console",
-      "brand": "Sony",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 495,
       "source": "releve PrixTracker"
     },
     {
@@ -85260,126 +83230,6 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 409.99,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-22",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-21",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-20",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-19",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-18",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-17",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-16",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-15",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-14",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-13",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-12",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
-      "source": "releve PrixTracker"
-    },
-    {
-      "date": "2026-06-11",
-      "product_id": "switch-2",
-      "product": "Nintendo Switch 2",
-      "category": "console",
-      "brand": "Nintendo",
-      "lowest_observed_merchant": "amazon",
-      "lowest_observed_price_eur_ttc": 399,
       "source": "releve PrixTracker"
     },
     {

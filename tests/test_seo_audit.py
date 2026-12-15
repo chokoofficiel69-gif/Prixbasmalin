@@ -17,7 +17,7 @@ def load(name):
 
 sitemap = load("build_sitemap")
 guides = load("build_guides")
-INTERNAL = {"design-accueil-v2.html", "maquette-noire.html", "verification.html", "stats.html", "produit.html"}
+INTERNAL = {"design-accueil-v2.html", "maquette-noire.html", "verification.html", "stats.html"}
 
 
 class SeoAuditTests(unittest.TestCase):

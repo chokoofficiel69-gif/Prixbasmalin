@@ -1,22 +1,21 @@
 # Prix Bas Malin
 
-> Comparateur de prix français indépendant : historiques de prix, guides d'achat et liens vers des marchands partenaires (Amazon, Decathlon et d'autres). Les prix affichés sont datés ; les prix des flux marchands sont indiqués « à confirmer » chez le marchand.
+> Comparateur de prix français indépendant : boutiques en ligne, guides d'achat et liens vers des marchands partenaires (Amazon, Decathlon et d'autres). Les prix affichés sont datés ; les prix des flux marchands sont indiqués « à confirmer » chez le marchand.
 
 Site : https://prixbasmalin.fr — en français, pour les acheteurs en France.
 
 ## Pages principales
 
-- [Accueil](https://prixbasmalin.fr/): Comparez les produits, consultez les prix communiqués par les marchands et suivez les historiques avant d’acheter.
+- [Accueil](https://prixbasmalin.fr/): Comparez les produits et trouvez les boutiques en ligne qui les vendent.
 - [Catalogue](https://prixbasmalin.fr/catalogue.html): Catalogue Prix Bas Malin : smartphones, audio, maison, beauté et mode. Sélections de produits, comparaisons et accès direct aux boutiques partenaires.
 - [Bons plans](https://prixbasmalin.fr/offres.html): Découvrez une sélection de pistes d'achat et de liens marchands sur Prix Bas Malin. Vérifiez les conditions et le prix final chez le vendeur.
 - [Guides d'achat](https://prixbasmalin.fr/guides.html): Guides d’achat Prix Bas Malin : air fryer, écouteurs sans fil, aspirateur robot, smartphone, Black Friday et astuces pour payer moins cher en ligne.
-- [Historique des prix](https://prixbasmalin.fr/historique-prix.html): Consultez les prix high-tech observés chez plusieurs marchands et leur évolution dans le temps. Données historiques datées, source PrixTracker.
 - [Méthodologie des prix](https://prixbasmalin.fr/methodologie-prix.html): Découvrez comment Prix Bas Malin distingue prix historiques, offres marchandes et liens de recherche, et comment vérifier le prix total avant d’acheter.
 
 ## Guides d'achat
 
 - [Meilleur air fryer pas cher : bien choisir](https://prixbasmalin.fr/guide-air-fryer-pas-cher.html): Capacité, puissance, panier ou double tiroir, revêtement, nettoyage : les critères pour choisir un air fryer pas cher sans regretter son achat.
-- [Black Friday 2026 : vrais bons plans](https://prixbasmalin.fr/guide-black-friday-2026.html): Dates du Black Friday 2026, prix de référence, historique des prix, alertes, droit de rétractation : la méthode pour éviter les fausses promotions.
+- [Black Friday 2026 : vrais bons plans](https://prixbasmalin.fr/guide-black-friday-2026.html): Dates du Black Friday 2026, prix de référence, droit de rétractation : la méthode pour éviter les fausses promotions.
 - [Cadeaux de Noël de dernière minute](https://prixbasmalin.fr/guide-cadeaux-derniere-minute.html): Plus que quelques jours avant Noël ? Livraison rapide, retrait en magasin, idées par budget et pièges à éviter : trouvez un vrai cadeau à temps.
 - [Idées cadeaux de Noël 2026 qui font plaisir](https://prixbasmalin.fr/guide-cadeaux-noel-2026.html): Montre suisse, robot de cuisine, déco, vélo électrique, caméra : des idées de cadeaux de Noël 2026 utiles, avec les critères pour bien choisir.
 - [Guide cadeaux 2026 : idées par budget](https://prixbasmalin.fr/guide-cadeaux.html): Explorez des idées cadeaux high-tech, beauté, mode et enfants. Comparez les offres affichées sur Amazon et vérifiez le prix final avant achat.
@@ -24,7 +23,7 @@ Site : https://prixbasmalin.fr — en français, pour les acheteurs en France.
 - [Comment choisir un aspirateur robot ?](https://prixbasmalin.fr/guide-choisir-aspirateur-robot.html): Navigation laser, station, serpillière, poils d'animaux, entretien : les critères pour choisir un aspirateur robot adapté à votre logement.
 - [Choisir un smartphone sans payer trop cher](https://prixbasmalin.fr/guide-choisir-smartphone.html): Écran, autonomie, stockage, photo, mises à jour : les critères pour choisir un smartphone adapté à vos besoins sans payer d’options inutiles.
 - [Écouteurs sans fil à petit prix : le guide](https://prixbasmalin.fr/guide-ecouteurs-sans-fil-petit-prix.html): Autonomie, réduction de bruit, compatibilité iPhone ou Android, étanchéité, micro : les critères pour choisir des écouteurs sans fil sans trop dépenser.
-- [Payer moins cher en ligne : 10 astuces](https://prixbasmalin.fr/guide-payer-moins-cher-en-ligne.html): Prix total, historique, alertes, reconditionné, frais cachés : 10 astuces simples pour payer moins cher en ligne sans perdre de temps.
+- [Payer moins cher en ligne : 10 astuces](https://prixbasmalin.fr/guide-payer-moins-cher-en-ligne.html): Prix total, reconditionné, frais cachés : 10 astuces simples pour payer moins cher en ligne sans perdre de temps.
 - [Quel bijou offrir à Noël : bien choisir](https://prixbasmalin.fr/guide-quel-bijou-offrir.html): Or, argent ou acier, taille de bague, longueur de collier, allergies : les critères simples pour offrir le bon bijou à Noël, sans se tromper.
 - [Quelle machine à café choisir ?](https://prixbasmalin.fr/guide-quelle-machine-a-cafe-choisir.html): Machine à dosettes, à capsules, à grain avec broyeur ou expresso manuelle : coût par tasse, entretien, goût. Le guide pour choisir la bonne machine à café.
 - [Quelle montre offrir à Noël : bien choisir](https://prixbasmalin.fr/guide-quelle-montre-offrir.html): Montre pour homme ou femme : taille du boîtier, quartz ou automatique, verre saphir, étanchéité, bracelet. Le guide pour offrir la bonne montre à Noël.
@@ -33,19 +32,19 @@ Site : https://prixbasmalin.fr — en français, pour les acheteurs en France.
 
 - [Soldes d'hiver 2027 : dates et méthode](https://prixbasmalin.fr/guide-soldes-hiver-2027.html): Soldes d'hiver 2027 du 6 janvier au 2 février : dates par département, démarques, prix de référence et retours.
 
-## Produits suivis (historique et comparaison de prix)
+## Produits : où les acheter
 
-- [Historique des prix DJI Osmo Pocket 4](https://prixbasmalin.fr/prix/dji-osmo-pocket-4.html): Historique des prix DJI Osmo Pocket 4 : plus bas relevé 349,00 € chez Amazon le 08/12/2026. Observation passée PrixTracker, à confirmer chez le marchand…
-- [Historique des prix AirPods Max (USB-C)](https://prixbasmalin.fr/prix/airpods-max.html): Historique des prix AirPods Max (USB-C) : plus bas relevé 399,00 € chez Amazon le 17/11/2026. Observation passée PrixTracker, à confirmer chez le…
-- [Prix PS5 Slim (édition disque)](https://prixbasmalin.fr/prix/ps5-slim.html): Historique des prix PS5 Slim (édition disque) : plus bas relevé 639,00 € chez PcComponentes le 13/10/2026. Observation passée PrixTracker, à confirmer…
-- [Prix GTA 6 (PS5) : relevé historique 69,99 € · 16/11/2026](https://prixbasmalin.fr/prix/gta-6-ps5.html): Historique des prix GTA 6 (PS5) : plus bas relevé 69,99 € chez Amazon et Carrefour le 16/11/2026. Observation passée PrixTracker, à confirmer chez le…
-- [Historique des prix Nintendo Switch 2](https://prixbasmalin.fr/prix/switch-2.html): Historique des prix Nintendo Switch 2 : plus bas relevé 423,57 € chez AliExpress le 03/12/2026. Observation passée PrixTracker, à confirmer chez le…
-- [Prix Nintendo Switch 2 + Pokémon Pokopia](https://prixbasmalin.fr/prix/switch-2-pokemon-pokopia.html): Historique des prix Nintendo Switch 2 + Pokémon Pokopia : plus bas relevé 479,99 € chez Carrefourfrmarketpla le 09/12/2026. Observation passée…
-- [Historique des prix iPhone 18 Pro](https://prixbasmalin.fr/prix/iphone-18-pro.html): Historique des prix iPhone 18 Pro : plus bas relevé 1 349,00 € chez Groupon le 09/12/2026. Observation passée PrixTracker, à confirmer chez le marchand…
-- [Historique des prix iPhone 18 Pro Max](https://prixbasmalin.fr/prix/iphone-18-pro-max.html): Historique des prix iPhone 18 Pro Max : plus bas relevé 1 448,00 € chez Pixmania le 09/12/2026. Observation passée PrixTracker, à confirmer chez le…
-- [Prix iPhone 16e : relevé historique 698,99 € · 27/11/2026](https://prixbasmalin.fr/prix/iphone-16e.html): Historique des prix iPhone 16e : plus bas relevé 698,99 € chez Wellbots le 27/11/2026. Observation passée PrixTracker, à confirmer chez le marchand…
-- [Prix AirPods 4 : relevé historique 119,95 € · 08/12/2026](https://prixbasmalin.fr/prix/airpods-4.html): Historique des prix AirPods 4 : plus bas relevé 119,95 € chez Amazon le 08/12/2026. Observation passée PrixTracker, à confirmer chez le marchand…
-- [Historique des prix Dyson Airwrap i.d.](https://prixbasmalin.fr/prix/dyson-airwrap-id.html): Historique des prix Dyson Airwrap i.d. : plus bas relevé 399,00 € chez Laboutiqueducoiffeur le 06/12/2026. Observation passée PrixTracker, à confirmer…
+- [Où acheter DJI Osmo Pocket 4 | Prix Bas Malin](https://prixbasmalin.fr/prix/dji-osmo-pocket-4.html): DJI Osmo Pocket 4 (DJI) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter AirPods Max (USB-C) | Prix Bas Malin](https://prixbasmalin.fr/prix/airpods-max.html): AirPods Max (USB-C) (Apple) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter PS5 Slim (édition disque) | Prix Bas Malin](https://prixbasmalin.fr/prix/ps5-slim.html): PS5 Slim (édition disque) (Sony) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque…
+- [Où acheter GTA 6 (PS5) : boutiques en ligne | Prix Bas Malin](https://prixbasmalin.fr/prix/gta-6-ps5.html): GTA 6 (PS5) (Rockstar Games) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter Nintendo Switch 2 | Prix Bas Malin](https://prixbasmalin.fr/prix/switch-2.html): Nintendo Switch 2 (Nintendo) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Nintendo Switch 2 + Pokémon Pokopia : où l’acheter](https://prixbasmalin.fr/prix/switch-2-pokemon-pokopia.html): Nintendo Switch 2 + Pokémon Pokopia (Nintendo) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité…
+- [Où acheter iPhone 18 Pro | Prix Bas Malin](https://prixbasmalin.fr/prix/iphone-18-pro.html): iPhone 18 Pro (Apple) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter iPhone 18 Pro Max | Prix Bas Malin](https://prixbasmalin.fr/prix/iphone-18-pro-max.html): iPhone 18 Pro Max (Apple) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter iPhone 16e : boutiques en ligne | Prix Bas Malin](https://prixbasmalin.fr/prix/iphone-16e.html): iPhone 16e (Apple) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter AirPods 4 : boutiques en ligne | Prix Bas Malin](https://prixbasmalin.fr/prix/airpods-4.html): AirPods 4 (Apple) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
+- [Où acheter Dyson Airwrap i.d. | Prix Bas Malin](https://prixbasmalin.fr/prix/dyson-airwrap-id.html): Dyson Airwrap i.d. (Dyson) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.
 
 ## À propos
 

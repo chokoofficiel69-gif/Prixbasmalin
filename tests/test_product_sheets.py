@@ -58,18 +58,5 @@ class ProductSheetsTests(unittest.TestCase):
             refused = {"images": {"x": dict(ok["images"]["x"], license=bad)}}
             self.assertEqual(builder.build(source, {"products": []}, refused)["products"][0]["image"], "", bad)
 
-    def test_product_page_dates_prices_and_credits_source(self):
-        page = (ROOT / "produit.html").read_text(encoding="utf-8")
-        self.assertIn('fetch("/data/fiches-produits.json"', page)
-        self.assertIn("Relevé du ", page)
-        self.assertIn("Licence Ouverte 2.0", page)
-        self.assertIn('const AMAZON_TAG="prixbasmalin2-21";', page)
-        self.assertIn('link.affiliate?"sponsored nofollow noopener":"nofollow noopener"', page)
-        self.assertIn("Plus bas relevé historique", page)
-        self.assertIn("Relevés historiques par marchand", page)
-        self.assertIn("pas des offres actuelles", page)
-        self.assertIn('label:"Rechercher"', page)
-
-
 if __name__ == "__main__":
     unittest.main()

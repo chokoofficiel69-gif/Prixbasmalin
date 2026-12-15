@@ -18,27 +18,6 @@ class SeoPagesTests(unittest.TestCase):
             if path.name != "index.html":
                 self.assertIn(str(path.relative_to(ROOT)), files, str(path))
 
-    def test_product_page_is_crawlable_and_dated(self):
-        page = (ROOT / "prix" / "airpods-4.html").read_text(encoding="utf-8")
-        self.assertIn('<link rel="canonical" href="https://prixbasmalin.fr/prix/airpods-4.html">', page)
-        self.assertRegex(page, r"<h1>Historique des prix AirPods 4 : \d+ marchands relevés</h1>")
-        self.assertIn("Plus bas relevé historique", page)
-        self.assertNotIn("Meilleur prix récent", page)
-        self.assertNotIn('"@type": "AggregateOffer"', page)
-        self.assertRegex(page, r"<title>Prix AirPods 4 : ")
-        self.assertIn("<tbody><tr", page)
-        self.assertIn("pas des offres actuelles", page)
-        self.assertIn("Relevés historiques par marchand", page)
-        self.assertNotIn("au meilleur prix", page.lower())
-        self.assertNotIn("Comparer les", page)
-        self.assertIn('"@type": "BreadcrumbList"', page)
-        self.assertIn("tag=prixbasmalin2-21", page)
-        self.assertIn('rel="sponsored nofollow noopener"', page)
-        # Bouton Amazon : fiche produit directe si l'ASIN a été fourni, sinon recherche.
-        self.assertRegex(page, r"(Rechercher|Voir) sur Amazon ↗")
-        self.assertNotIn("Voir le prix du jour sur Amazon", page)
-
-
     def test_only_explicit_fresh_ttc_merchant_timestamps_are_current(self):
         now = seo.parse_utc("2026-11-24T10:00:00Z")
         base = {
@@ -59,29 +38,6 @@ class SeoPagesTests(unittest.TestCase):
             ["fresh"],
         )
 
-    def test_historical_product_page_keeps_prices_without_claiming_a_current_best_price(self):
-        product = {
-            "id": "test-historical", "name": "Produit historique", "brand": "Marque",
-            "category": "console", "category_label": "Consoles", "image": "",
-            "offer_count": 2, "min_price_eur": 99.0, "max_price_eur": 109.0,
-            "last_date": "2026-11-21", "history": [],
-            "offers": [
-                {"merchant": "amazon", "price_eur": 99.0, "date": "2026-11-21"},
-                {"merchant": "fnac", "price_eur": 109.0, "date": "2026-11-20"},
-            ],
-        }
-        page = seo.product_page(
-            product, [], None, now=seo.parse_utc("2026-11-24T10:00:00Z")
-        )
-        self.assertIn("Plus bas relevé historique", page)
-        self.assertIn("99,00", page)
-        self.assertIn("21/11/2026", page)
-        self.assertIn("à confirmer chez le marchand", page)
-        self.assertNotIn("Meilleur prix récent", page)
-        self.assertNotIn("le plus bas de la semaine", page)
-        self.assertNotIn('"@type": "AggregateOffer"', page)
-        self.assertNotIn('<tr class="best">', page)
-
     def test_black_friday_page_links_to_popular_product_pages_and_rakuten_catalogue(self):
         page = seo.build()["black-friday.html"]
         for target in (
@@ -94,50 +50,7 @@ class SeoPagesTests(unittest.TestCase):
             "/catalogue.html",
         ):
             self.assertIn(f'href="{target}"', page)
-        self.assertIn("Références à suivre avant le Black Friday", page)
-        self.assertIn("relevés historiques datés", page)
-        self.assertIn("à confirmer", page)
-
-    def test_black_friday_labels_old_prices_as_historical_without_hiding_them(self):
-        product = {
-            "id": "switch-2", "name": "Nintendo Switch 2", "brand": "Nintendo",
-            "category": "console", "category_label": "Consoles", "image": "",
-            "offers": [
-                {"date": "2026-11-14", "price_eur": 367.59, "merchant": "aliexpress"},
-                {"date": "2026-11-21", "price_eur": 399.99, "merchant": "darty"},
-            ],
-        }
-        card = seo.bf_card(product, today=seo.date(2026, 11, 24))
-        self.assertIn("Prix historique · à confirmer chez le marchand", card)
-        self.assertIn("367,59", card)
-        self.assertIn("chez AliExpress le 14/11/2026", card)
-
-    def test_black_friday_gap_section_uses_the_real_last_seven_days(self):
-        old_product = {
-            "id": "switch-2", "name": "Nintendo Switch 2", "brand": "Nintendo",
-            "category": "console", "category_label": "Consoles", "image": "",
-            "offers": [
-                {"date": "2026-11-14", "price_eur": 100.0, "merchant": "amazon"},
-                {"date": "2026-11-15", "price_eur": 110.0, "merchant": "fnac"},
-                {"date": "2026-11-16", "price_eur": 120.0, "merchant": "darty"},
-            ],
-        }
-        today = seo.date(2026, 11, 24)
-        self.assertEqual(seo.recent_gap(old_product, today=today), 0.0)
-        self.assertEqual(seo.bf_gap_section([old_product], today=today), "")
-
-        fresh_product = {
-            **old_product,
-            "offers": [
-                {"date": "2026-11-20", "price_eur": 100.0, "merchant": "amazon"},
-                {"date": "2026-11-21", "price_eur": 110.0, "merchant": "fnac"},
-                {"date": "2026-11-22", "price_eur": 120.0, "merchant": "darty"},
-            ],
-        }
-        section = seo.bf_gap_section([fresh_product], today=today)
-        self.assertIn("Jusqu’à 20,00 € d’écart entre marchands", section)
-        self.assertIn("Prix relevé récemment · à confirmer", section)
-        self.assertNotIn("Meilleur prix récent", section)
+        self.assertIn("Produits les plus demandés", page)
 
     def test_sitemap_and_robots_list_seo_pages(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
@@ -196,11 +109,6 @@ class SeoPagesTests(unittest.TestCase):
         page = seo.gift_index([("moins-de-30-euros", "Idées cadeaux moins de 30 €", 0, 30, [])])
         self.assertIn("Aucune offre avec prix TTC confirmé", page)
         self.assertNotIn("Toutes les idées ont une photo et le prix du marchand", page)
-
-    def test_interactive_page_points_canonical_to_static_page(self):
-        page = (ROOT / "produit.html").read_text(encoding="utf-8")
-        self.assertIn('"https://prixbasmalin.fr/prix/"+encodeURIComponent(p.id)+".html"', page)
-
 
     def test_generated_seo_outputs_are_staged_by_data_workflows(self):
         awin = (ROOT / ".github" / "workflows" / "sync-awin-products.yml").read_text(encoding="utf-8")

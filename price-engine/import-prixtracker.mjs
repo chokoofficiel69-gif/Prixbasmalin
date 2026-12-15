@@ -66,6 +66,8 @@ for (let line = 2; line <= rows.length; line++) {
     errors.push({line, reason: "Date, identité, prix ou nombre de relevés invalide"});
     continue;
   }
+  // Conformité Amazon Partenaires : aucun prix Amazon n'est stocké au-delà de 24 h, donc aucun n'est importé.
+  if (/amazon/i.test(merchant)) continue;
   offers.push({
     date,
     product_id: productId,

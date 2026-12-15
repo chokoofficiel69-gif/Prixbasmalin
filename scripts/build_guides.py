@@ -464,7 +464,7 @@ GUIDES = [
         "og_image": "/assets/og-black-friday.jpg",
         "title": "Black Friday 2026 : vrais bons plans | Prix Bas Malin",
         "h1": "Black Friday 2026 : comment repérer les vraies bonnes affaires ?",
-        "description": "Dates du Black Friday 2026, prix de référence, historique des prix, alertes, droit de rétractation : la méthode pour éviter les fausses promotions.",
+        "description": "Dates du Black Friday 2026, prix de référence, droit de rétractation : la méthode pour éviter les fausses promotions.",
         "eyebrow": "Guide pratique · Bons plans",
         "crumb": ("Offres du moment", "/offres.html"),
         "lead": "Le Black Friday 2026 tombe le vendredi 27 novembre, suivi du Cyber Monday le lundi 30 novembre. Beaucoup d'enseignes lancent leurs offres dès le début du mois. Entre vraies baisses et remises gonflées, voici une méthode simple pour acheter au bon prix.",
@@ -473,7 +473,7 @@ GUIDES = [
 <p>C'est aussi le bon moment pour préparer les cadeaux de Noël : les offres de fin novembre peuvent couvrir une bonne partie de la liste.</p>"""),
             ("2. Vérifiez le prix de référence", """<p>En France, depuis 2022, une annonce de réduction doit se calculer à partir du <strong>prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents</strong> (article L112-1-1 du Code de la consommation). Cette règle limite les hausses de prix juste avant une promotion, mais elle ne garantit pas que l'offre soit la moins chère du marché : un autre marchand peut vendre moins cher sans afficher de « remise ».</p>
 <div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> consultez l'évolution du prix sur nos fiches produits. Si le prix « remisé » est proche du prix habituel, ce n'est pas une affaire exceptionnelle.</div>"""),
-            ("3. Suivez les prix dès maintenant", """<p>Plus vous connaissez le prix habituel d'un produit, plus il est facile de repérer une vraie baisse. Créez des alertes prix sur les produits de votre liste : vous serez prévenu lorsqu'un prix descend, sans surveiller les sites tous les jours.</p>
+            ("3. Préparez votre liste dès maintenant", """<p>Plus vous connaissez le prix habituel d'un produit, plus il est facile de repérer une vraie baisse. Comparez les boutiques pour chaque produit de votre liste avant d'acheter.</p>
 <p>Les produits high-tech très demandés (consoles, écouteurs, smartphones, aspirateurs robots) sont souvent ceux dont le prix varie le plus d'un marchand à l'autre.</p>"""),
             ("4. Comparez le coût total, pas seulement l'étiquette", """<ol class="checklist">
 <li><strong>Les frais de livraison</strong>, parfois plus élevés en période de forte demande.</li>
@@ -496,7 +496,7 @@ GUIDES = [
         "slug": "guide-payer-moins-cher-en-ligne",
         "title": "Payer moins cher en ligne : 10 astuces | Prix Bas Malin",
         "h1": "10 astuces pour payer moins cher en ligne",
-        "description": "Prix total, historique, alertes, reconditionné, frais cachés : 10 astuces simples pour payer moins cher en ligne sans perdre de temps.",
+        "description": "Prix total, reconditionné, frais cachés : 10 astuces simples pour payer moins cher en ligne sans perdre de temps.",
         "eyebrow": "Guide pratique · Économies",
         "crumb": ("Offres du moment", "/offres.html"),
         "lead": "Payer moins cher en ligne ne demande ni coupons introuvables ni heures de recherche. Quelques réflexes suffisent pour éviter de payer un produit plus cher qu'ailleurs ou de tomber dans une fausse promotion.",
@@ -504,7 +504,7 @@ GUIDES = [
             ("1. Comparez toujours le même produit", """<p>Deux références proches peuvent cacher des différences de capacité, de version ou d'accessoires. Comparez le modèle exact, puis le prix chez plusieurs marchands : pour un produit identique, l'écart peut être de plusieurs dizaines d'euros.</p>"""),
             ("2. Calculez le prix total", """<p>Le prix affiché n'est pas le prix payé. Ajoutez la livraison, les éventuels frais de paiement et les accessoires indispensables. Un produit un peu plus cher mais livré gratuitement peut revenir moins cher.</p>"""),
             ("3. Regardez l'historique du prix", """<p>Un prix « barré » ne dit pas si l'offre est exceptionnelle. L'évolution du prix sur plusieurs semaines montre si le tarif actuel est bas, normal ou élevé.</p>"""),
-            ("4. Créez des alertes prix", """<p>Plutôt que de surveiller un produit tous les jours, créez une alerte : vous êtes prévenu quand le prix baisse. C'est particulièrement utile pour les achats non urgents.</p>"""),
+            ("4. Comparez plusieurs boutiques", """<p>Le même produit peut être vendu à des prix très différents selon le marchand. Ouvrez deux ou trois boutiques avant d'acheter, surtout pour les achats non urgents.</p>"""),
             ("5. Pensez à la génération précédente", """<p>À la sortie d'un nouveau modèle, l'ancien baisse souvent. Pour un smartphone, des écouteurs ou une tablette, l'écart de performance est parfois faible au regard de l'économie.</p>"""),
             ("6. Envisagez le reconditionné garanti", """<p>Un produit reconditionné vendu par un professionnel bénéficie d'une garantie légale de conformité (au moins 12 mois pour un bien d'occasion). Vérifiez l'état annoncé, la batterie pour un téléphone, la garantie et la politique de retour.</p>"""),
             ("7. Achetez au bon moment", """<p>Les soldes d'hiver et d'été, le Black Friday, les ventes de fin de série et la sortie de nouveaux modèles sont des périodes favorables. Préparez votre liste en avance pour ne pas acheter sur un coup de tête.</p>"""),
@@ -532,7 +532,7 @@ GUIDES = [
             ("1. Les dates des soldes d'hiver 2027", """<p>Dans la grande majorité de la France métropolitaine, les soldes d'hiver 2027 se déroulent <strong>du mercredi 6 janvier 2027 à 8 h au mardi 2 février 2027</strong>, soit quatre semaines. Les mêmes dates s'appliquent aux sites marchands qui vendent en France.</p>
 <p>Quelques territoires ont un calendrier décalé : en <strong>Meurthe-et-Moselle, Meuse, Moselle et Vosges</strong>, les soldes commencent plus tôt, le samedi 2 janvier 2027, et finissent le vendredi 29 janvier. Plusieurs collectivités d'outre-mer ont aussi leurs propres dates : vérifiez celles de votre département sur le site officiel entreprises.gouv.fr.</p>"""),
             ("2. Préparez votre liste dès maintenant", """<p>Les meilleures affaires partent dans les premières heures. Notez dès aujourd'hui les produits que vous voulez vraiment, leur référence exacte (taille, couleur, capacité) et le prix maximal que vous êtes prêt à payer.</p>
-<p>Ajoutez-les à vos favoris chez les marchands et suivez leur prix sur <a href="/historique-prix.html">nos historiques de prix</a> : vous saurez tout de suite si la remise annoncée est réelle.</p>
+<p>Ajoutez-les à vos favoris chez les marchands et comparez les boutiques sur <a href="/prix/">nos fiches « Où acheter »</a> avant de valider.</p>
 <div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le prix que vous voyez en décembre est votre point de comparaison. Si l'article soldé coûte à peine moins cher, ce n'est pas une vraie affaire.</div>"""),
             ("3. Comment vérifier qu'une réduction est réelle", """<p>Une annonce de réduction doit se calculer à partir du <strong>prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents</strong> (article L112-1-1 du Code de la consommation). Méfiez-vous des pourcentages spectaculaires sur des prix de départ que vous n'avez jamais vus.</p>
 <p>Pendant les soldes, les articles soldés doivent avoir été proposés à la vente depuis au moins un mois avant le début des soldes. Un produit « spécial soldes » arrivé la veille ne peut donc pas être soldé.</p>"""),
@@ -552,7 +552,7 @@ GUIDES = [
             ("Les soldes en ligne ont-elles les mêmes dates ?", "Oui. Les sites qui vendent en France suivent le même calendrier que les magasins de votre département."),
             ("Peut-on retourner un article soldé ?", "En ligne, vous avez en principe 14 jours de rétractation. En magasin, l'échange d'un article sans défaut n'est pas obligatoire, sauf si l'enseigne le propose. La garantie légale s'applique toujours en cas de défaut."),
         ],
-        "links": [("Voir le catalogue", "/catalogue.html"), ("Historique des prix", "/historique-prix.html"), ("Guide : payer moins cher en ligne", "/guide-payer-moins-cher-en-ligne.html")],
+        "links": [("Voir le catalogue", "/catalogue.html"), ("Où acheter", "/prix/"), ("Guide : payer moins cher en ligne", "/guide-payer-moins-cher-en-ligne.html")],
     },
 ]
 

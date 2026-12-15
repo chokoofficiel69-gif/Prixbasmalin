@@ -271,11 +271,10 @@ def historical_lowest_offer(p):
 
 
 def product_card(p, now=None):
-    current = verified_current_offers(p, now=now)
-    best = current[0] if current else historical_lowest_offer(p)
-    label = "Prix TTC confirmé" if current else "Plus bas relevé historique"
-    return (f'<a class="card pm-card" href="/prix/{e(p["id"])}.html">{visual(p)}<div class="c"><small>{e(p["category_label"])} · {p["offer_count"]} marchands suivis</small>'
-            f'<b>{e(p["name"])}</b><small>{label}</small><strong>{euro(best["price_eur"])}</strong><small>Relevé du {date_fr(best["date"])} chez {e(merchant_name(best["merchant"]))}</small></div></a>')
+    """Carte produit sans prix : conformité Amazon Partenaires (aucun suivi ni historique de prix)."""
+    merchants = len({o["merchant"] for o in p.get("offers") or []})
+    return (f'<a class="card pm-card" href="/prix/{e(p["id"])}.html">{visual(p)}<div class="c"><small>{e(p["category_label"])} · {e(p["brand"])}</small>'
+            f'<b>{e(p["name"])}</b><small>Où l’acheter : {merchants} boutiques</small></div></a>')
 
 
 def trend_sentence(p):
@@ -333,12 +332,6 @@ def product_ld(p, now=None):
     gtin = GTINS.get(p["id"])
     if gtin:
         data["gtin"] = gtin.lstrip("0") if len(gtin) == 14 else gtin
-    current = verified_current_offers(p, now=now)
-    if current:
-        prices = [o["price_eur"] for o in current]
-        data["offers"] = {"@type": "AggregateOffer", "priceCurrency": "EUR",
-                          "lowPrice": f"{min(prices):.2f}", "highPrice": f"{max(prices):.2f}",
-                          "offerCount": len(current)}
     return data
 
 
@@ -360,59 +353,31 @@ def similar_products(p, sheets, limit=8):
 
 
 def product_page(p, sheets, period, guide=None, now=None):
+    """Fiche « où acheter » : aucun prix, aucun historique, aucune alerte (conformité Amazon Partenaires, 15/12/2026)."""
     q = query_for(p)
-    current = verified_current_offers(p, now=now)
-    best = current[0] if current else historical_lowest_offer(p)
-    pool = current or p["offers"]
-    cheapest = [o for o in pool if o["price_eur"] == best["price_eur"]]
-    hist_low = p["offers"][0]
-    cheapest_names = " et ".join(merchant_name(o["merchant"]) for o in cheapest[:2])
-    gap = p["max_price_eur"] - p["min_price_eur"]
+    seen, merchants = set(), []
+    for o in sorted(p.get("offers") or [], key=lambda o: merchant_name(o["merchant"]).lower()):
+        if o["merchant"] in seen or o["merchant"] == "amazon":
+            continue
+        seen.add(o["merchant"])
+        merchants.append(o["merchant"])
     rows = []
-    for o in p["offers"]:
-        url, label, aff = merchant_link(o["merchant"], q, p)
+    for mid in merchants:
+        url, label, aff = merchant_link(mid, q, p)
         rel = "sponsored nofollow noopener" if aff else "nofollow noopener"
-        cls = ' class="best"' if current and o["price_eur"] == best["price_eur"] else ""
-        refurb = ' <small style="color:#6b7280;font-weight:600">· reconditionné</small>' if o["merchant"] in REFURBISHED else ""
-        if refurb:
-            cls = ""
-        rows.append(f'<tr{cls}><td><b>{e(merchant_name(o["merchant"]))}</b>{refurb}</td><td class="p">{euro(o["price_eur"])}</td>'
-                    f'<td class="h">{date_fr(o["date"])}</td><td><a class="go" href="{e(url)}" target="_blank" rel="{rel}">{label}</a></td></tr>')
+        refurb = ' <small style="color:#6b7280;font-weight:600">· reconditionné</small>' if mid in REFURBISHED else ""
+        rows.append(f'<tr><td><b>{e(merchant_name(mid))}</b>{refurb}</td><td><a class="go" href="{e(url)}" target="_blank" rel="{rel}">{label}</a></td></tr>')
     similar = similar_products(p, sheets)
-    cat_slug = CATEGORY_SLUGS.get(p["category"], p["category"])  # même slug que category_page() : jamais de lien vers une page absente
+    cat_slug = CATEGORY_SLUGS.get(p["category"], p["category"])
     amz_url, amz_label, amz_direct = amazon_link(p)
-    price = euro(best['price_eur'])
-    merchant_count = len(current) if current else p["offer_count"]
-    first_merchant = merchant_name(best["merchant"])
-    if current:
-        title = fit_title(f"Prix {p['name']} : {price} chez {first_merchant} · {merchant_count} marchands",
-                          f"Prix {p['name']} : {price} · {merchant_count} marchands relevés",
-                          f"Prix {p['name']} : {price} | Prix Bas Malin",
-                          f"Prix {p['name']}")
-        description = fit_description(f"Prix TTC confirmé pour {p['name']} : {price} chez {cheapest_names} le {date_fr(best['date'])}. "
-                                      f"{len(current)} offre(s) marchande(s) datée(s) de moins de 48 h.")
-        h1_text = f"Prix {p['name']} : offres TTC confirmées chez {len(current)} marchands"
-        hero_label = f"Prix TTC confirmé, relevé le {date_fr(best['date'])}"
-    else:
-        title = fit_title(f"Prix {p['name']} : relevé historique {price} · {date_fr(best['date'])}",
-                          f"Historique des prix {p['name']} | Prix Bas Malin",
-                          f"Prix {p['name']} | Prix Bas Malin",
-                          f"Prix {p['name']}")
-        description = fit_description(f"Historique des prix {p['name']} : plus bas relevé {price} chez {cheapest_names} le {date_fr(best['date'])}. "
-                                      "Observation passée PrixTracker, à confirmer chez le marchand ; vérifiez le prix actuel avant achat.")
-        h1_text = f"Historique des prix {p['name']} : {p['offer_count']} marchands relevés"
-        hero_label = f"Plus bas relevé historique, le {date_fr(best['date'])}"
+    title = fit_title(f"Où acheter {p['name']} : boutiques en ligne | Prix Bas Malin",
+                      f"Où acheter {p['name']} | Prix Bas Malin", f"{p['name']} : où l’acheter", p['name'])
+    description = fit_description(f"{p['name']} ({p['brand']}) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.")
     faq = [
-        (f"Quel est le dernier prix observé pour {p['name']} ?",
-         f"Au relevé du {date_fr(best['date'])}, le plus bas montant observé pour {p['name']} était de {euro(best['price_eur'])} chez {cheapest_names}. "
-         "C’est une observation historique, pas un prix actuel garanti."),
-        (f"Quel écart historique a été observé pour {p['name']} ?",
-         f"Les relevés historiques vont de {euro(p['min_price_eur'])} à {euro(p['max_price_eur'])}, soit {euro(gap)} d’écart. "
-         "Cet écart passé ne constitue pas une économie garantie aujourd’hui."),
-        (f"Le prix de {p['name']} baisse-t-il ?", trend_sentence(p) or "L’historique disponible est encore trop court pour dégager une tendance."),
-        ("D’où viennent ces prix ?",
-         "Ce sont des relevés historiques publiés par PrixTracker sous licence ouverte (data.gouv.fr). Ils ne représentent pas des offres actuelles ; "
-         + ("le bouton Amazon ouvre la fiche du produit et les autres liens une recherche chez le marchand." if amz_direct else "les liens ouvrent une recherche chez le marchand.")),
+        (f"Où acheter {p['name']} ?",
+         f"Plusieurs boutiques en ligne proposent {p['name']} : Amazon et {len(merchants)} autres marchands listés sur cette page. Les liens ouvrent la recherche du produit chez chaque marchand."),
+        ("Quel est le prix ?",
+         "Le prix et la disponibilité sont ceux affichés par le marchand au moment de l’achat : ouvrez le lien de la boutique pour les voir."),
     ]
     if guide:
         faq += [(f["q"], f["a"]) for f in guide["faq"]]
@@ -424,26 +389,21 @@ def product_page(p, sheets, period, guide=None, now=None):
         c = p["image_credit"]
         credit = f'<p class="source" style="color:#6b7280">Photo : {e(c.get("author") or "")} · {e(c.get("license") or "")} · <a style="color:#0b63ce" href="{e(c.get("file_page") or "")}">{"Wikimedia Commons" if "wikimedia.org" in (c.get("file_page") or "") else "Icecat"}</a></p>'
     body = f"""<article class="panel">
-<div class="hero"><div><h1>{e(h1_text)}</h1><div style="color:#5b6474;font-weight:700">{e(p['brand'])} · {e(p['category_label'])}</div>
-<div class="from">{e(hero_label)}<strong>{euro(best['price_eur'])}</strong>chez {e(cheapest_names)} · à confirmer chez le marchand</div></div>{visual(p)}</div>
-{credit}<a class="cta pm-btn pm-btn-compare pm-btn-block" href="#prix">Voir les relevés historiques</a>
-<a class="cta pm-btn pm-btn-amazon pm-btn-block" href="{e(amz_url)}" target="_blank" rel="sponsored nofollow noopener">{amz_label}</a>
-<p class="notice">Historique PrixTracker : les montants ci-dessous sont des observations passées, pas des offres actuelles. {"Le bouton Amazon ouvre la fiche du produit ; les autres liens ouvrent une recherche chez le marchand" if amz_direct else "Les liens ouvrent une recherche chez le marchand"} ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison.</p>
+<div class="hero"><div><h1>Où acheter {e(p['name'])}</h1><div style="color:#5b6474;font-weight:700">{e(p['brand'])} · {e(p['category_label'])}</div>
+<p class="from">Comparez les boutiques : le prix et la disponibilité sont affichés par chaque marchand.</p></div>{visual(p)}</div>
+{credit}<a class="cta pm-btn pm-btn-amazon pm-btn-block" href="{e(amz_url)}" target="_blank" rel="sponsored nofollow noopener">{amz_label}</a>
+<a class="cta pm-btn pm-btn-compare pm-btn-block" href="#boutiques">Voir les autres boutiques</a>
 </article>
-<section class="panel" id="prix"><h2>Relevés historiques par marchand pour {e(p['name'])}</h2>
-<p>L’historique contient <strong>{p['offer_count']} relevés marchands</strong>. Le plus bas relevé de l’historique était de <strong>{euro(hist_low['price_eur'])}</strong> chez {e(merchant_name(hist_low['merchant']))} le {date_fr(hist_low['date'])} ; le plus haut relevé atteint {euro(p['max_price_eur'])}. Cet écart est historique, pas une comparaison de prix actuels.</p>
-<table><thead><tr><th>Marchand</th><th>Prix observé</th><th class="h">Date du relevé</th><th><span style="position:absolute;left:-9999px">Recherche</span></th></tr></thead><tbody>{''.join(rows)}</tbody></table>
-<p class="source" style="color:#6b7280">{"Le lien Amazon ouvre la fiche du produit ; les autres liens ouvrent une recherche chez le marchand. Aucun de ces liens n’est une offre garantie." if amz_direct else "Les liens ouvrent une recherche du produit chez le marchand, pas une offre produit garantie."}</p>
+<section class="panel" id="boutiques"><h2>Boutiques en ligne pour {e(p['name'])}</h2>
+<table><thead><tr><th>Marchand</th><th><span style="position:absolute;left:-9999px">Lien</span></th></tr></thead><tbody>{''.join(rows)}</tbody></table>
+<p class="source" style="color:#6b7280">Les liens ouvrent la recherche du produit chez le marchand ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison sur son site.</p>
 </section>
-<section class="panel"><h2>Évolution des prix relevés</h2>{chart_svg(p)}<p>{e(trend_sentence(p))}</p>
-<a class="cta pm-btn pm-btn-ghost pm-btn-block" href="/produit.html?id={e(p['id'])}#alerte">Créer une alerte prix gratuite</a></section>
 {ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
-{f'<section class="panel"><h2>Autres {e(p["category_label"].lower())} comparés</h2><div class="grid pm-cards">{"".join(product_card(s) for s in similar)}</div><p><a href="/prix/{cat_slug}.html">Tous les {e(p["category_label"].lower())} →</a></p></section>' if similar else f'<p class="source"><a href="/prix/{cat_slug}.html">Historique des prix : {e(p["category_label"].lower())} →</a> · <a href="/prix/#toutes-les-fiches">Toutes les fiches</a></p>'}
-<p class="source">À lire : <a href="/guide-black-friday-2026.html">repérer les vraies bonnes affaires</a> · <a href="/guide-payer-moins-cher-en-ligne.html">10 astuces pour payer moins cher</a> · <a href="/guides.html">tous nos guides</a></p>
-<p class="source">Source : relevés historiques PrixTracker via <a href="https://www.data.gouv.fr/datasets/releves-quotidiens-de-prix-de-produits-high-tech-en-france-prixtracker" rel="noopener">data.gouv.fr</a>, Licence Ouverte 2.0. Ces montants ne sont pas des prix en direct. Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous.</p>
+{f'<section class="panel"><h2>Autres {e(p["category_label"].lower())}</h2><div class="grid pm-cards">{"".join(product_card(s) for s in similar)}</div><p><a href="/prix/{cat_slug}.html">Tous les {e(p["category_label"].lower())} →</a></p></section>' if similar else f'<p class="source"><a href="/prix/{cat_slug}.html">{e(p["category_label"])} →</a> · <a href="/prix/#toutes-les-fiches">Toutes les fiches</a></p>'}
+<p class="source">À lire : <a href="/guide-payer-moins-cher-en-ligne.html">10 astuces pour payer moins cher</a> · <a href="/guides.html">tous nos guides</a></p>
+<p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous. En tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises.</p>
 {ART_SCRIPT}"""
-    crumbs = [("Accueil", "/"), ("Historique des prix", "/prix/"), (p["category_label"], f"/prix/{cat_slug}.html"), (p["name"], f"/prix/{p['id']}.html")]
-    # Identifiant produit lu par la mesure d'audience (produits consultés).
+    crumbs = [("Accueil", "/"), ("Où acheter", "/prix/"), (p["category_label"], f"/prix/{cat_slug}.html"), (p["name"], f"/prix/{p['id']}.html")]
     extra = (f'<meta name="pm-product-id" content="{e(p["id"])}">\n<script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>\n'
              f'<script type="application/ld+json">{json.dumps(product_ld(p, now=now), ensure_ascii=False)}</script>\n')
     return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra)
@@ -461,23 +421,21 @@ def category_page(cat, label, items):
     if label == "High-Tech" and cat in GENERIC_LABELS:
         label = GENERIC_LABELS[cat]  # libellé générique partagé : titre unique par catégorie
     cheapest = min(items, key=lambda s: s["min_price_eur"])
-    title = fit_title(f"Historique des prix {label.lower()} | Prix Bas Malin",
-                      f"Historique des prix {label.lower()}", f"{label} : historique des prix")
-    description = fit_description(f"{len(items)} produits {label.lower()} avec relevés historiques PrixTracker chez jusqu’à "
-                                  f"{max(s['offer_count'] for s in items)} marchands. Données datées, pas des offres en direct.")
+    title = fit_title(f"{label} : où les acheter | Prix Bas Malin", f"{label} : où les acheter", label)
+    description = fit_description(f"{len(items)} produits {label.lower()} et les boutiques en ligne où les trouver, avec des liens directs vers chaque marchand.")
     guide = {"smartphone": ("/guide-choisir-smartphone.html", "Comment choisir un smartphone sans payer trop cher"),
              "audio": ("/guide-ecouteurs-sans-fil-petit-prix.html", "Bien choisir des écouteurs sans fil à petit prix"),
              "enceinte": ("/guide-ecouteurs-sans-fil-petit-prix.html", "Guide audio : écouteurs et enceintes"),
              "aspirateur": ("/guide-choisir-aspirateur-robot.html", "Comment choisir un aspirateur robot"),
              "console": ("/guide-quelle-ps5-choisir.html", "Quelle PS5 choisir : Slim, Digital ou Pro ?")}.get(cat, ("/guide-black-friday-2026.html", "Black Friday 2026 : repérer les vraies bonnes affaires"))
-    body = f"""<section class="panel"><p style="margin:0 0 10px">📘 Notre guide : <a href="{guide[0]}">{e(guide[1])}</a> · <a href="/guides.html">tous les guides</a></p><h1>Historique des prix : {e(label)}</h1>
-<p>{len(items)} produits avec relevés historiques PrixTracker. Les montants affichés sont des observations passées, pas des offres actuelles ni des prix en temps réel.</p>
+    body = f"""<section class="panel"><p style="margin:0 0 10px">📘 Notre guide : <a href="{guide[0]}">{e(guide[1])}</a> · <a href="/guides.html">tous les guides</a></p><h1>{e(label)} : où les acheter</h1>
+<p>{len(items)} produits, avec pour chacun les boutiques en ligne où le trouver. Le prix et la disponibilité sont affichés par chaque marchand.</p>
 <div class="grid pm-cards">{''.join(product_card(s) for s in items)}</div></section>
-<p class="source">Source : PrixTracker via data.gouv.fr, Licence Ouverte 2.0. Relevés historiques à vérifier chez le marchand ; aucune disponibilité ou livraison actuelle n’est garantie.</p>{ART_SCRIPT}"""
+<p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous.</p>{ART_SCRIPT}"""
     # Catégorie d'une ou deux fiches : page trop mince pour l'index Google (refus AdSense « contenu à faible valeur »).
     # Elle reste accessible et suivie (follow) ; les fiches produits restent indexables.
     thin = len(items) < MIN_INDEXABLE_CATEGORY_ITEMS
-    return slug, layout(title, description, f"/prix/{slug}.html", body, [("Accueil", "/"), ("Historique des prix", "/prix/"), (label, f"/prix/{slug}.html")], noindex=thin)
+    return slug, layout(title, description, f"/prix/{slug}.html", body, [("Accueil", "/"), ("Où acheter", "/prix/"), (label, f"/prix/{slug}.html")], noindex=thin)
 
 
 def index_page(groups, total):
@@ -489,11 +447,11 @@ def index_page(groups, total):
         f'<div class="grid pm-cards">{"".join(product_card(s) for s in items[:8])}</div>'
         f'<p><a href="/prix/{CATEGORY_SLUGS.get(cat, cat)}.html">Voir les {len(items)} {e(label.lower())} →</a></p></section>'
         for cat, label, items in groups)
-    body = f"""<section class="panel"><h1>Historique des prix high-tech</h1>
-<p>{total} produits avec relevés historiques PrixTracker chez plusieurs marchands : smartphones, consoles, écouteurs, tablettes, ordinateurs, montres connectées, enceintes et aspirateurs. Ces montants sont des observations passées, pas des offres en direct.</p></section>{sections}{all_links}{ART_SCRIPT}"""
-    return layout("Historique des prix high-tech | Prix Bas Malin",
-                  fit_description(f"{total} produits high-tech avec relevés historiques PrixTracker, datés et sourcés. Ces montants ne sont pas des offres en temps réel."),
-                  "/prix/", body, [("Accueil", "/"), ("Historique des prix", "/prix/")])
+    body = f"""<section class="panel"><h1>High-tech : où acheter</h1>
+<p>{total} produits high-tech (smartphones, consoles, écouteurs, tablettes, ordinateurs, montres connectées, enceintes, aspirateurs) avec les boutiques en ligne où les trouver.</p></section>{sections}{all_links}{ART_SCRIPT}"""
+    return layout("High-tech : où acheter | Prix Bas Malin",
+                  fit_description(f"{total} produits high-tech et les boutiques en ligne où les trouver, avec des liens directs vers chaque marchand."),
+                  "/prix/", body, [("Accueil", "/"), ("Où acheter", "/prix/")])
 
 
 def parse_utc(value):
@@ -658,13 +616,10 @@ def bf_price_label(offer, today=None):
 
 
 def bf_card(p, today=None, best_override=None):
-    best = best_override or best_recent(p)
-    label_text = bf_price_label(best, today=today)
+    """Carte sans prix ni relevé (conformité Amazon Partenaires)."""
     url, label, _ = amazon_link(p)
     return (f'<article class="bf-card">{visual(p)}<div class="c"><small>{e(p["category_label"])}</small><b>{e(p["name"])}</b>'
-            f'<small>{e(label_text)}</small><strong>{euro(best["price_eur"])}</strong>'
-            f'<small>chez {e(merchant_name(best["merchant"]))} le {date_fr(best["date"])}</small>'
-            f'<div class="bf-actions"><a class="pm-btn pm-btn-compare pm-btn-block" href="/prix/{e(p["id"])}.html">Comparer les prix</a>'
+            f'<div class="bf-actions"><a class="pm-btn pm-btn-compare pm-btn-block" href="/prix/{e(p["id"])}.html">Où l’acheter</a>'
             f'<a class="pm-btn pm-btn-amazon pm-btn-block" href="{e(url)}" target="_blank" rel="sponsored nofollow noopener">{e(label)}</a></div></div></article>')
 
 
@@ -738,8 +693,7 @@ CYBER_MONDAY = {
     "lead": "Cyber Monday 2026",
     "faq": [
         ("Quand a lieu le Cyber Monday 2026 ?", "Le lundi 30 novembre 2026, trois jours après le Black Friday du vendredi 27 novembre. Certaines offres durent tout le week-end."),
-        ("Les prix affichés sont-ils des prix Cyber Monday ?", "Non. Ce sont les plus bas prix relevés avant l’événement, avec leur date et le marchand. Ils servent de repère : si une « promo » Cyber Monday est plus chère que ce repère, ce n’est pas une bonne affaire."),
-        ("Cyber Monday ou Black Friday : quand acheter ?", "Comparez le prix du jour avec le plus bas prix relevé sur nos fiches. Si le repère est déjà atteint au Black Friday, inutile d’attendre ; sinon, le Cyber Monday peut offrir une seconde chance."),
+        ("Où voir le prix ?", "Le prix et la disponibilité sont affichés par chaque marchand : ouvrez le lien de la boutique."),
     ],
 }
 
@@ -772,17 +726,15 @@ def black_friday_page(sheets, today=None, event=None):
         for product_id, label in popular_products if product_id in available_ids
     )
     popular_section = (
-        '<section class="panel" id="references-a-suivre"><h2>Références à suivre avant le Black Friday</h2>'
-        '<p>Retrouvez les fiches de suivi PS5, GTA 6, Nintendo Switch 2, AirPods Pro 3 et iPhone 17. '
-        'Les montants de ces fiches sont des relevés historiques datés, pas des offres en direct.</p>'
+        '<section class="panel" id="references-a-suivre"><h2>Produits les plus demandés</h2>'
+        '<p>Où acheter PS5, GTA 6, Nintendo Switch 2, AirPods Pro 3 et iPhone 17.</p>'
         f'<div class="bf-jump">{popular_links}</div>'
         '<p>Le <a href="/catalogue.html">catalogue marchand</a> présente aussi des références Decathlon issues du flux Rakuten ; '
         'les prix des flux sont datés et affichés « à confirmer ».</p></section>'
     )
     faq = [
         ("Quand a lieu le Black Friday 2026 ?", "Le vendredi 27 novembre 2026, suivi du Cyber Monday le lundi 30 novembre. Beaucoup de marchands lancent leurs offres plusieurs jours avant."),
-        ("Les prix affichés sont-ils des prix Black Friday ?", "Non. Ce sont les plus bas prix relevés avant l’événement, avec leur date et le marchand. Ils servent de repère : si une « promo » Black Friday est plus chère que ce repère, ce n’est pas une bonne affaire."),
-        ("Comment savoir si une promotion est réelle ?", "Comparez le prix proposé avec le plus bas prix relevé sur nos fiches et chez les autres marchands. En France, une réduction affichée doit être calculée à partir du prix le plus bas des 30 derniers jours chez ce vendeur."),
+        ("Comment savoir si une promotion est réelle ?", "En France, une réduction affichée doit être calculée à partir du prix le plus bas des 30 derniers jours chez ce vendeur. Comparez aussi chez plusieurs marchands."),
     ]
     if event:
         faq = event["faq"]
@@ -801,23 +753,22 @@ def black_friday_page(sheets, today=None, event=None):
                else '<a href="/cyber-monday.html">Cyber Monday 2026</a>')
     extra = BF_CSS + "\n" + "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld) + "\n"
     body = f"""<section class="bf-hero"><h1>{e(h1)}</h1>
-<p>{count} produits très demandés, classés par budget, avec un prix relevé sur les 7 derniers jours lorsqu’il existe ; sinon, un relevé historique disponible reste affiché avec sa date. Le bon réflexe : vérifiez toujours le montant chez le marchand.</p>
+<p>{count} produits très demandés, classés par budget. Le prix et la disponibilité sont ceux affichés par le marchand.</p>
 <span class="bf-date"{"" if event else ' id="bf-countdown"'}>{e(date_line)}</span>
-<div class="bf-jump"><a href="#ecarts">Plus gros écarts</a>{jump}{sibling}</div></section>
-<p class="notice" style="margin:0 0 12px">Prix relevés avant le {e(lead.replace(" 2026", ""))} (dernier relevé : {date_fr(latest)}), pas des prix promotionnels en direct. Vérifiez toujours le prix final, le vendeur et la livraison chez le marchand.</p>
-{bf_gap_section(sheets, today=today)}{popular_section}{partner_codes_section()}{sections}
-<section class="panel"><h2>Éviter les fausses promotions</h2><p>Préparez votre liste, notez le prix repère de chaque produit et créez une alerte prix gratuite depuis la fiche du produit. Notre guide détaille la méthode : <a href="/guide-black-friday-2026.html">Black Friday 2026 : repérer les vraies bonnes affaires</a>.</p>
+<div class="bf-jump">{jump}{sibling}</div></section>
+{popular_section}{partner_codes_section()}{sections}
+<section class="panel"><h2>Éviter les fausses promotions</h2><p>Préparez votre liste et comparez les boutiques depuis la fiche de chaque produit. Notre guide détaille la méthode : <a href="/guide-black-friday-2026.html">Black Friday 2026 : repérer les vraies bonnes affaires</a>.</p>
 <p>Vous cherchez des idées cadeaux ? <a href="/idees-cadeaux/">Idées cadeaux par budget</a> · <a href="/prix/">Tout le comparateur</a></p></section>
 <section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
-<p class="source">Source des prix : relevés historiques PrixTracker via <a href="https://www.data.gouv.fr/datasets/releves-quotidiens-de-prix-de-produits-high-tech-en-france-prixtracker" rel="noopener">data.gouv.fr</a>, Licence Ouverte 2.0. Liens affiliés : Prix Bas Malin peut percevoir une commission, sans surcoût pour vous.</p>
+<p class="source">Liens affiliés : Prix Bas Malin peut percevoir une commission, sans surcoût pour vous.</p>
 {ART_SCRIPT}{BF_SCRIPT}"""
     if event:
         return layout(event["title"],
-                      fit_description(f"{lead} : repères datés pour PS5, GTA 6, Switch 2, AirPods Pro 3 et iPhone 17, plus {count} produits par budget."),
+                      fit_description(f"{lead} : où acheter PS5, GTA 6, Switch 2, AirPods Pro 3 et iPhone 17, plus {count} produits par budget."),
                       event["path"], body, [("Accueil", "/"), (event["crumb"], event["path"])], extra,
                       og_image="/assets/og-black-friday.jpg")
     return layout("Black Friday 2026 : high-tech par budget | Prix Bas Malin",
-                  fit_description(f"Black Friday 2026 : repères datés pour PS5, GTA 6, Switch 2, AirPods Pro 3 et iPhone 17, plus {count} produits par budget."),
+                  fit_description(f"Black Friday 2026 : où acheter PS5, GTA 6, Switch 2, AirPods Pro 3 et iPhone 17, plus {count} produits par budget."),
                   "/black-friday.html", body, [("Accueil", "/"), ("Black Friday 2026", "/black-friday.html")], extra,
                   og_image="/assets/og-black-friday.jpg")
 

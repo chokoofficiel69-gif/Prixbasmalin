@@ -240,6 +240,7 @@ $("pmAlertSaveButton").addEventListener("click", async () => {
 });
 
 function installAlertButtons() {
+  return; // alertes prix retirées (conformité Amazon Partenaires, 15/12/2026)
   const cards = document.querySelectorAll(".product");
   cards.forEach((card, index) => {
     const nameEl = card.querySelector(".name, h3, .verified-name, [data-pm-product-name]");

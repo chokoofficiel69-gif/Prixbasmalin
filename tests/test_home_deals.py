@@ -269,13 +269,9 @@ class HomeDealsTests(unittest.TestCase):
         self.assertIn("g.image_verified!==true", page)
         self.assertIn("Consultez le prix chez le marchand", page)
         self.assertIn('giftRail.querySelectorAll("img")', page)
-        self.assertIn("Prix observés", page)
         self.assertIn("prix affichés seulement si date marchande récente et TTC confirmé", page)
-        product_page = (ROOT / "produit.html").read_text(encoding="utf-8")
-        self.assertIn("Historique des prix", product_page)
-        self.assertIn("Relevés historiques par marchand", product_page)
-        self.assertIn("pas des offres actuelles", product_page)
-        self.assertIn('label:"Rechercher"', product_page)
+        # produit.html (historique et alertes) retiré : conformité Amazon Partenaires.
+        self.assertFalse((ROOT / "produit.html").exists())
 
 
     def test_gifts_do_not_repeat_the_same_image_and_keep_filling_with_unique_photos(self):

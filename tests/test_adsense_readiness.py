@@ -12,7 +12,7 @@ class AdsenseReadinessTests(unittest.TestCase):
         self.assertIn("En tant que Partenaire Amazon", page)
 
     def test_public_pages_link_to_privacy_and_about(self):
-        for name in ("index.html", "catalogue.html", "produit.html", "a-propos.html", "404.html"):
+        for name in ("index.html", "catalogue.html", "a-propos.html", "404.html"):
             page = (ROOT / name).read_text(encoding="utf-8")
             self.assertIn('id="pm-site-footer"', page, name)
             self.assertIn('href="/confidentialite.html"', page, name)

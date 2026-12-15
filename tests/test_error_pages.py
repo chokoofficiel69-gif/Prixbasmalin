@@ -9,7 +9,8 @@ class ErrorPagesTests(unittest.TestCase):
     def test_custom_404_page_is_useful_and_not_indexed(self):
         page = (ROOT / "404.html").read_text(encoding="utf-8")
         self.assertIn('<meta name="robots" content="noindex">', page)
-        self.assertIn('action="/produit.html"', page)
+        self.assertIn('action="/catalogue.html"', page)
+        self.assertIn('location.replace(pid&&/^[a-z0-9-]+$/.test(pid)?"/prix/"+pid+".html":"/prix/")', page)
         self.assertIn('fetch("/data/home-deals.json"', page)
         self.assertIn('location.replace("/prix/"+encodeURIComponent(m[1])+".html")', page)
         # Les sondes de robots (wp-login, admin…) ne préremplissent pas la recherche.

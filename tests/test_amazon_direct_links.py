@@ -67,7 +67,6 @@ class GeneratedPagesTests(unittest.TestCase):
         page = seo.product_page(p, SHEETS, None)
         self.assertIn(f"https://www.amazon.fr/dp/{TEST_ASIN}?tag=prixbasmalin2-21", page)
         self.assertIn("Voir sur Amazon", page)
-        self.assertIn("Le bouton Amazon ouvre la fiche du produit", page)
 
     def test_catalogue_known_asins_use_direct_product_urls(self):
         catalogue = (ROOT / "catalogue.html").read_text(encoding="utf-8").replace("&amp;", "&")
@@ -89,7 +88,8 @@ class GeneratedPagesTests(unittest.TestCase):
 
     def test_black_friday_page_is_honest_and_tagged(self):
         page = (ROOT / "black-friday.html").read_text(encoding="utf-8").replace("&amp;", "&")
-        self.assertIn("pas des prix promotionnels en direct", page)
+        # Conformité Amazon Partenaires : aucun prix ni relevé sur la page.
+        self.assertNotIn("relevé historique", page)
         self.assertNotRegex(page, r"-\s?\d+\s?%|remise de|prix barré", "aucune remise inventée")
         amazon = re.findall(r'href="(https://www\.amazon\.fr/[^"]+)"', page)
         self.assertGreater(len(amazon), 10)
