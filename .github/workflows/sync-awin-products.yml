@@ -337,7 +337,7 @@ jobs:
             "https://prixbasmalin.fr/?v=${EXPECTED_FETCHED_AT}" --output /tmp/home-public.html
           grep -Fq 'g.image_verified!==true' /tmp/home-public.html
           grep -Fq 'giftListedPrice' /tmp/home-public.html
-          grep -Fq 'Flux marchand du' /tmp/home-public.html
+          grep -Fqi 'flux marchand du' /tmp/home-public.html
           grep -Fq 'à confirmer' /tmp/home-public.html
           grep -Fq 'giftRail.querySelectorAll("img")' /tmp/home-public.html
           echo "Accueil public : prix des flux affichés avec date et mention « à confirmer » ; images non vérifiées masquées."

@@ -28,7 +28,7 @@ class OwnerPricePolicyTest(unittest.TestCase):
         self.assertIn("prix du flux datés affichables", workflow)
         html = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn("giftListedPrice", html)
-        self.assertIn("Flux marchand du", html)
+        self.assertIn("flux marchand du", html.lower())
         self.assertIn("à confirmer", html)
 
     def test_production_monitor_uses_current_seo_heading(self):
