@@ -154,6 +154,7 @@ CSS = """<style id="pm-showcase-style">
 .pmx-trust span{display:flex;align-items:center;gap:8px;text-shadow:0 1px 8px #000}
 .pmx-trust i{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:2px solid #fff;font-style:normal;font-size:15px}
 .pmx-sec{margin:22px 0 6px}
+.pmx-promo-card h3{margin:6px 0;font-size:15px;line-height:1.3}.pmx-promo-code{margin:4px 0 10px;font-size:14px}.pmx-promo-code b{display:inline-block;padding:3px 8px;border:2px dashed #ff7a1a;border-radius:7px;color:#ff7a1a;letter-spacing:.04em}
 .pmx-hero+.pmx-sec{margin-top:8px}
 .pmx-head{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
 .pmx-head h2{margin:0;font:900 clamp(21px,2.4vw,28px)/1.15 Inter,system-ui,sans-serif;letter-spacing:-.6px;color:#fff}
@@ -415,6 +416,39 @@ def partner_card(p, day):
             f'<small>Prix du flux marchand du {seo.date_fr(day)} · à confirmer</small>{action}</article>')
 
 
+# Partenaires Awin les mieux rémunérés d'abord (taux Awin relevés le 15/12/2026) ; un code n'apparaît
+# que pour un programme rejoint et pendant sa période de validité.
+PROMO_PRIORITY = ["87255", "59933", "107814", "115393", "36144", "131739", "122426"]
+
+
+def promo_codes_section(today=None):
+    path = ROOT / "data" / "partner-codes.json"
+    if not path.exists():
+        return ""
+    today = today or dt.date.today().isoformat()
+    joined = joined_advertisers()
+    codes = []
+    for c in json.loads(path.read_text(encoding="utf-8")).get("codes", []):
+        mid = advertiser_id(c.get("url", ""))
+        if not c.get("code") or not str(c.get("url", "")).startswith("https://") or mid not in joined:
+            continue
+        if not (str(c.get("start", "")) <= today <= str(c.get("end", ""))):
+            continue
+        codes.append((PROMO_PRIORITY.index(mid) if mid in PROMO_PRIORITY else 99, c))
+    codes.sort(key=lambda x: x[0])
+    if len(codes) < 2:
+        return ""
+    cards = "".join(
+        f'<article class="pmx-card pmx-promo-card" data-end="{e(c["end"])}"><small>{e(c["merchant"])} · jusqu’au {seo.date_fr(c["end"])}</small>'
+        f'<h3>{e(c["description"])}</h3><p class="pmx-promo-code">Code <b>{e(c["code"])}</b> · {e(c["discount"])}</p>'
+        f'<a class="pmx-go" href="{e(c["url"])}" target="_blank" rel="sponsored nofollow noopener">J’en profite →</a></article>'
+        for _, c in codes[:8])
+    return ('<section class="pmx-sec" id="pm-promo-codes" aria-labelledby="pmx-codes-t"><div class="pmx-head"><h2 id="pmx-codes-t">🎁 Codes promo de Noël <span>chez nos partenaires</span></h2>'
+            '<a href="/boutiques-partenaires.html">Toutes les boutiques →</a><small>Codes officiels fournis par les marchands · liens partenaires, sans surcoût pour vous</small></div>'
+            f'<div class="pmx-rail pmx-offers">{cards}</div></section>'
+            '<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".pmx-promo-card").forEach(function(el){if(d>el.dataset.end)el.remove();});})();</script>')
+
+
 def partner_section():
     picks, day = partner_picks()
     if len(picks) < 3:
@@ -484,6 +518,7 @@ def build_block():
 {CSS}
 <div class="pmx">
 {hero}
+{promo_codes_section()}
 {gta_feature_section()}
 {popular_section(all_sheets)}
 <section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tout le comparateur →</a><small>Les produits les plus recherchés, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
