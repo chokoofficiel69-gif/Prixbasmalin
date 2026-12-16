@@ -31,7 +31,6 @@ on:
       - "css/partner-ads.css"
       - "js/partner-ads.js"
       - "data/partner-ads.json"
-      - "produit.html"
       - "index.html"
       - "partenaires.html"
       - "publicite.html"
@@ -39,10 +38,8 @@ on:
       - "mode.html"
       - "offres.html"
       - "etat-prix.html"
-      - "historique-prix.html"
       - "data/prixtracker-prices.json"
       - "data/prixtracker-best-daily.json"
-      - "historique-prix.html"
       - "data/prixtracker-prices.json"
       - "data/prixtracker-best-daily.json"
       - "data/prices.json"
@@ -95,7 +92,6 @@ on:
       - "css/partner-ads.css"
       - "js/partner-ads.js"
       - "data/partner-ads.json"
-      - "produit.html"
       - "index.html"
       - "partenaires.html"
       - "publicite.html"
@@ -271,19 +267,6 @@ jobs:
           NODE
       - name: Vérifier la syntaxe JavaScript du catalogue
         run: node --check /tmp/catalogue-inline.js
-      - name: Extraire le JavaScript de la page historique produit
-        run: |
-          node --input-type=module <<'NODE'
-          import fs from "node:fs";
-          const html = fs.readFileSync("produit.html", "utf8");
-          const scripts = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)]
-            .filter(([, attrs, body]) => !/\bsrc\s*=/i.test(attrs) && !/\btype\s*=\s*["\']application\/ld\+json["\']/i.test(attrs) && body.trim())
-            .map(([, , body]) => body);
-          if (scripts.length === 0) throw new Error("Aucun script inline trouvé dans produit.html");
-          fs.writeFileSync("/tmp/produit-inline.js", scripts.join("\n;\n"));
-          NODE
-      - name: Vérifier la syntaxe JavaScript de la page historique produit
-        run: node --check /tmp/produit-inline.js
       - name: Vérifier la séparation catalogue découverte / tarifs vérifiés
         run: |
           node --input-type=module <<'NODE'
@@ -431,11 +414,13 @@ jobs:
           }
           console.log("Emplacements partenaires publiés ; inventaire valide :", data.campaigns.length, "campagne(s).");
           NODE
-      - name: Vérifier la page d'historique publiée
+      - name: Vérifier que les anciennes pages d'historique restent retirées (conformité Amazon Partenaires)
         run: |
-          curl --fail --silent --show-error --location --retry 2 --retry-all-errors --max-time 25 \
-            https://prixbasmalin.fr/historique-prix.html --output /tmp/historique-prix.html
-          grep -q "Les prix dans le temps" /tmp/historique-prix.html
+          for page in historique-prix.html comparateur-historique.html produit.html; do
+            code=$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 25 "https://prixbasmalin.fr/$page")
+            if [ "$code" != "404" ]; then echo "::error::$page répond $code au lieu de 404"; exit 1; fi
+          done
+          echo "Pages d'historique et d'alertes absentes de la production."
       - name: Vérifier les pages SEO et mentions de contexte publiques
         if: github.event_name != 'pull_request'
         run: |
@@ -447,10 +432,9 @@ jobs:
             "https://prixbasmalin.fr/prix/airpods-4.html?pm-deploy-check=${cache_bust}" --output /tmp/prix-airpods.html
           curl --fail --silent --show-error --location --retry 12 --retry-all-errors --retry-delay 5 --max-time 25 \
             "https://prixbasmalin.fr/idees-cadeaux/index.html?pm-deploy-check=${cache_bust}" --output /tmp/idees-cadeaux.html
-          grep -Fq "Historique des prix high-tech" /tmp/prix-index.html
-          grep -Fq "pas des offres en direct" /tmp/prix-index.html
-          grep -Fq "Prix AirPods 4 : relevé historique" /tmp/prix-airpods.html
-          grep -Fq "pas des offres actuelles" /tmp/prix-airpods.html
+          grep -Fq "High-tech : où acheter" /tmp/prix-index.html
+          grep -Fq "Où acheter AirPods 4" /tmp/prix-airpods.html
+          if grep -Fqi "historique" /tmp/prix-airpods.html; then echo "::error::historique de prix encore publié"; exit 1; fi
           grep -Fq "date marchande récente" /tmp/idees-cadeaux.html
           echo "Titres SEO actuels et mentions de contexte visibles publiquement."
       - name: Vérifier les relevés historiques publiés
