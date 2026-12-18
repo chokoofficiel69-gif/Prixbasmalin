@@ -103,7 +103,6 @@ def offer_card(p):
             f'<a class="pmx-ph" href="/prix/{e(p["id"])}.html"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy" decoding="async"></a>'
             f'<h3>{e(p["name"])}</h3><small>Plus bas prix relevé</small><strong>{seo.euro(best["price_eur"])}</strong>'
             f'<small>chez {e(seo.merchant_name(best["merchant"]))} · le {seo.date_fr(best["date"])}</small>'
-            f'<span class="pmx-gap" title="Écart entre le plus bas et le plus haut prix relevés ces derniers jours (neuf uniquement)">Écart relevé : {seo.euro(p["max_price_eur"] - p["min_price_eur"])}</span>'
             f'<ul>{rows}</ul><a class="pmx-go" href="/prix/{e(p["id"])}.html">Comparer les prix →</a></article>')
 
 

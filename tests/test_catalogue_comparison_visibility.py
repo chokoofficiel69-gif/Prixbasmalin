@@ -113,7 +113,7 @@ class CatalogueComparisonVisibilityTests(unittest.TestCase):
         source = CATALOGUE.read_text(encoding="utf-8")
         self.assertIn('id="pmVerifiedComparisonEmpty"', source)
         self.assertIn("Aucune offre marchande en direct", source)
-        self.assertIn("comparaisons historiques multi-marchands", source)
+        self.assertNotIn("comparaisons historiques multi-marchands", source.lower())
         self.assertIn('href="/prix/"', source)
         self.assertIn("TVA sont confirmées", source)
         self.assertIn('if(pmVerifiedComparisonEmpty)pmVerifiedComparisonEmpty.hidden=false;', source)

@@ -34,7 +34,7 @@ overlay.className = "pm-auth-overlay";
 overlay.innerHTML = `<section class="pm-auth-panel" role="dialog" aria-modal="true" aria-labelledby="pmAuthTitle">
 <button class="pm-auth-close" type="button" aria-label="Fermer">×</button>
 <h2 id="pmAuthTitle">Mon espace Prix Bas Malin</h2>
-<p id="pmAuthIntro">Crée ton compte gratuit pour retrouver tes alertes et tes produits suivis.</p>
+<p id="pmAuthIntro">Crée ton compte gratuit pour retrouver tes produits favoris.</p>
 <form id="pmAuthForm">
 <label for="pmAuthEmail">Adresse e-mail</label><input id="pmAuthEmail" type="email" autocomplete="email" required>
 <label for="pmAuthPassword">Mot de passe</label><input id="pmAuthPassword" type="password" minlength="8" autocomplete="current-password" required>
@@ -82,15 +82,15 @@ function closeAuth() { overlay.classList.remove("open"); document.body.style.ove
 async function refreshAuthUI() {
   const { data: { session } } = await supabase.auth.getSession();
   $("pmAuthLogout").hidden = !session;
-  $("pmAuthAlerts").hidden = !session;
+  $("pmAuthAlerts").hidden = true; // alertes prix retirées (conformité Amazon Partenaires)
   $("pmAuthSignup").hidden = !!session;
   $("pmAuthSubmit").hidden = !!session;
   $("pmAuthReset").hidden = !!session;
-  $("pmAuthIntro").textContent = session ? `Connecté : ${session.user.email}. Tes alertes sont associées à ce compte.` : "Crée ton compte gratuit pour retrouver tes alertes et tes produits suivis.";
+  $("pmAuthIntro").textContent = session ? `Connecté : ${session.user.email}.` : "Crée ton compte gratuit pour retrouver tes produits favoris.";
   $("pmAuthTitle").textContent = session ? "Mon espace Prix Bas Malin" : "Mon espace Prix Bas Malin";
   if (session) {
     authForm.hidden = true;
-    $("pmAuthIntro").textContent = `Connecté : ${session.user.email}. Tu peux maintenant enregistrer tes alertes.`;
+    $("pmAuthIntro").textContent = `Connecté : ${session.user.email}.`;
   } else {
     authForm.hidden = false;
   }

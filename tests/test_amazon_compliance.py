@@ -48,6 +48,10 @@ class AmazonComplianceTests(unittest.TestCase):
         self.assertNotIn("card.append(alertButton", catalogue)
         self.assertNotIn("document.body.append(pmGlobalAlert)", catalogue)
         self.assertIn("const historyLink=null;", catalogue)
+        for word in ("Mes alertes prix", "pmOpenAlert(", "Historique des prix", "alerte de prix"):
+            self.assertNotIn(word, catalogue)
+        for word in ("alertes de prix", "alertes pour suivre", "Historique des prix"):
+            self.assertNotIn(word, index)
 
 
 if __name__ == "__main__":

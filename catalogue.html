@@ -738,177 +738,11 @@ main{max-width:1180px!important;margin:0 auto!important;padding:18px 14px 100px!
   </div>
   <div class="grid" id="verifiedProducts"></div>
 </section>
-<p id="pmVerifiedComparisonEmpty" class="pm-verified-comparison-empty" role="status" aria-live="polite" hidden>Aucune offre marchande en direct avec prix TTC et date récemment confirmés n’est disponible pour le moment. Les comparaisons historiques multi-marchands restent consultables dans les fiches ci-dessous et sur <a href="/prix/">la page des relevés historiques</a> : ces prix sont datés et doivent être confirmés chez le marchand. Les offres en direct ne sont signalées comme vérifiées que si l’identité, la devise, la date et la TVA sont confirmées.</p>
-<section id="pmHistoryComparisonShelf" class="pm-history-shelf" aria-labelledby="pmHistoryComparisonTitle" hidden>
-  <div class="pm-history-shelf-head">
-    <div><h2 id="pmHistoryComparisonTitle">Comparaisons historiques multi-marchands</h2>
-      <p>Les prix observés restent consultables même s’ils ne datent pas d’aujourd’hui. Vérifiez le prix final chez le vendeur.</p>
-    </div>
-  </div>
-  <div id="pmHistoryComparisonProducts" class="pm-history-rail" aria-label="Produits avec relevés historiques chez plusieurs marchands"></div>
-  <a class="pm-history-all" href="/prix/">Voir tous les relevés historiques ↗</a>
-</section>
-<style id="pm-history-comparison-shelf-style">
-#pmHistoryComparisonShelf{margin:16px 0 22px;padding:14px;background:#fff;border:1px solid #e7e7e7;border-radius:16px}
-#pmHistoryComparisonShelf[hidden]{display:none!important}
-.pm-history-shelf-head{margin-bottom:10px}
-.pm-history-shelf-head h2{margin:0;color:#172235;font-size:clamp(18px,3vw,23px)}
-.pm-history-shelf-head p{margin:4px 0 0;color:#68758a;font-size:13px;line-height:1.5}
-.pm-history-rail{display:flex;flex-flow:row nowrap;gap:10px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;padding:3px 2px 8px;-webkit-overflow-scrolling:touch}
-.pm-history-card{display:flex;flex:0 0 220px;flex-direction:column;gap:7px;min-width:0;scroll-snap-align:start;border:1px solid #e4e8ee;border-radius:13px;padding:12px;background:#f9fafb;color:#172235;text-decoration:none}
-.pm-history-card:focus-visible{outline:3px solid #f97316;outline-offset:2px}
-.pm-history-card .tag{align-self:flex-start;background:#eef2f7;color:#526078;border-radius:6px;padding:4px 7px;font-size:10px;font-weight:800}
-.pm-history-card h3{margin:0;font-size:14px;line-height:1.35;min-height:38px}
-.pm-history-card .price{font-size:20px;line-height:1.2;color:#e64b00;font-weight:850}
-.pm-history-card .meta{font-size:12px;color:#68758a;line-height:1.45}
-.pm-history-card .cta{margin-top:auto;font-size:12px;font-weight:800;color:#b9470b}
-.pm-history-all{display:inline-block;margin-top:10px;color:#b9470b;font-size:13px;font-weight:800;text-decoration:underline}
-@media(prefers-reduced-motion:reduce){.pm-history-rail{scroll-behavior:auto}}
-</style>
-<script id="pm-history-comparison-shelf-script">
-(function(){
-  const shelf=document.getElementById("pmHistoryComparisonShelf");
-  const rail=document.getElementById("pmHistoryComparisonProducts");
-  if(!shelf||!rail)return;
-  const money=value=>new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(value);
-  const dateLabel=value=>{
-    const date=new Date(String(value||"")+"T00:00:00Z");
-    return Number.isFinite(date.getTime())?date.toLocaleDateString("fr-FR",{timeZone:"UTC"}):"";
-  };
-  fetch("/data/home-deals.json",{cache:"no-cache"}).then(response=>{
-    if(!response.ok)throw new Error("historical data unavailable");
-    return response.json();
-  }).then(feed=>{
-    if(!Array.isArray(feed?.top))return;
-    const products=feed.top.filter(product=>{
-      const price=Number(product?.min_price_eur),count=Number(product?.offer_count);
-      return product&&/^[a-z0-9-]+$/.test(String(product.id||""))&&
-        String(product.name||"").trim()&&product.price_kind==="historical"&&
-        Number.isFinite(price)&&price>0&&Number.isFinite(count)&&count>1&&
-        /^\d{4}-\d{2}-\d{2}$/.test(String(product.last_date||""))&&
-        Number.isFinite(Date.parse(product.last_date+"T00:00:00Z"));
-    });
-    if(!products.length)return;
-    products.forEach(product=>{
-      const card=document.createElement("a");
-      card.className="pm-history-card";
-      card.href="/prix/"+product.id+".html";
-      const tag=document.createElement("span");tag.className="tag";tag.textContent="Relevés historiques";
-      const name=document.createElement("h3");name.textContent=product.name;
-      const price=document.createElement("span");price.className="price";price.textContent=money(Number(product.min_price_eur));
-      const count=document.createElement("span");count.className="meta";count.textContent=Number(product.offer_count)+" marchands suivis";
-      const date=document.createElement("span");date.className="meta";date.textContent="Dernier relevé : "+dateLabel(product.last_date);
-      const note=document.createElement("span");note.className="cta";note.textContent="Consulter les relevés ↗";
-      card.append(tag,name,price,count,date,note);rail.append(card);
-    });
-    shelf.hidden=false;
-  }).catch(()=>{});
-})();
-</script>
+<p id="pmVerifiedComparisonEmpty" class="pm-verified-comparison-empty" role="status" aria-live="polite" hidden>Aucune offre marchande en direct avec prix TTC et date récemment confirmés n’est disponible pour le moment. Retrouvez les boutiques de chaque produit sur <a href="/prix/">la page « Où acheter »</a>. Les offres en direct ne sont signalées comme vérifiées que si l’identité, la devise, la date et la TVA sont confirmées.</p>
 <style id="pm-verified-comparison-empty-style">
 #pmVerifiedComparisonEmpty{margin:12px 0 18px;padding:12px 14px;border:1px solid rgba(249,115,22,.32);border-left:3px solid #f97316;border-radius:10px;background:#fff8f1;color:#5b3b24;font-size:13px;line-height:1.5}
 #pmVerifiedComparisonEmpty[hidden]{display:none!important}
 </style>
-
-<style id="pm-amazon-sheet-shelf-style">
-.pm-amazon-sheet-shelf{margin:22px 0 28px;padding:18px;background:#f5f7fa;border:1px solid #e1e6ed;border-radius:16px}
-.pm-amazon-sheet-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:8px;margin-bottom:14px}
-.pm-amazon-sheet-head h2{margin:0;color:#172235;font-size:clamp(19px,3vw,25px)}
-.pm-amazon-sheet-head p{margin:3px 0 0;color:#596579;font-size:13px;line-height:1.45}
-.pm-amazon-sheet-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.pm-amazon-sheet-card{display:flex;flex-direction:column;min-width:0;overflow:hidden;background:#fff;border:1px solid #e0e5ec;border-radius:12px}
-.pm-amazon-sheet-photo{height:132px;display:flex;align-items:center;justify-content:center;background:#f7f8fa;overflow:hidden}
-.pm-amazon-sheet-photo img{width:100%;height:100%;object-fit:contain;padding:10px}
-.pm-amazon-sheet-photo .pm-amazon-sheet-fallback{font-size:34px;color:#9aa4b2}
-.pm-amazon-sheet-copy{display:flex;flex:1;flex-direction:column;gap:7px;padding:11px}
-.pm-amazon-sheet-brand{color:#64748b;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:.04em}
-.pm-amazon-sheet-name{margin:0;color:#172235;font-size:14px;line-height:1.3;font-weight:800}
-.pm-amazon-sheet-meta{margin:0;color:#596579;font-size:11px;line-height:1.4}
-.pm-amazon-sheet-actions{display:grid;grid-template-columns:1fr;gap:7px;margin-top:auto;padding-top:3px}
-.pm-amazon-sheet-actions a{display:flex;align-items:center;justify-content:center;min-height:36px;padding:8px 9px;border-radius:7px;font-size:12px;font-weight:800;text-align:center;text-decoration:none}
-.pm-amazon-sheet-compare{background:#0b63ce;color:#fff}
-.pm-amazon-sheet-amazon{background:#f4f5f7;border:1px solid #d9dee6;color:#243247}
-@media(max-width:900px){.pm-amazon-sheet-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-@media(max-width:620px){.pm-amazon-sheet-shelf{padding:13px;margin:16px 0 22px}.pm-amazon-sheet-grid{display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:8px}.pm-amazon-sheet-card{flex:0 0 min(76vw,220px);scroll-snap-align:start}.pm-amazon-sheet-photo{height:112px}.pm-amazon-sheet-copy{padding:9px}.pm-amazon-sheet-name{font-size:13px}}
-</style>
-<section id="pm-amazon-sheet-shelf" class="pm-amazon-sheet-shelf" aria-labelledby="pmAmazonSheetTitle" hidden>
-  <div class="pm-amazon-sheet-head">
-    <div>
-      <h2 id="pmAmazonSheetTitle">Historique des prix — produits avec fiche Amazon</h2>
-      <p>Relevés historiques PrixTracker (Licence Ouverte 2.0), issus de plusieurs marchands. Le dernier relevé est indiqué pour chaque produit : ce ne sont pas des offres en direct. Vérifiez le prix et la disponibilité chez le vendeur avant achat.</p>
-    </div>
-  </div>
-  <div id="pm-amazon-sheet-grid" class="pm-amazon-sheet-grid" aria-live="polite"></div>
-</section>
-<script id="pm-amazon-sheet-shelf-loader">
-(async function pmLoadAmazonProductSheets(){
-  const shelf=document.getElementById("pm-amazon-sheet-shelf");
-  const grid=document.getElementById("pm-amazon-sheet-grid");
-  if(!shelf||!grid)return;
-  const formatDate=value=>{
-    const match=String(value||"").match(/^(\d{4})-(\d{2})-(\d{2})$/);
-    return match?match[3]+"/"+match[2]+"/"+match[1]:"date non renseignée";
-  };
-  try{
-    const [asinResponse,sheetResponse]=await Promise.all([
-      fetch("/data/amazon-asins.json",{cache:"no-cache"}),
-      fetch("/data/fiches-produits.json",{cache:"no-cache"})
-    ]);
-    if(!asinResponse.ok||!sheetResponse.ok)throw new Error("Sources Amazon ou fiches produits indisponibles");
-    const [asinData,sheetData]=await Promise.all([asinResponse.json(),sheetResponse.json()]);
-    const asins=asinData&&asinData.products&&typeof asinData.products==="object"?asinData.products:{};
-    const sheets=Array.isArray(sheetData&&sheetData.products)?sheetData.products:[];
-    const byId=new Map(sheets.filter(p=>p&&p.id).map(p=>[String(p.id),p]));
-    const entries=Object.entries(asins).filter(([id,entry])=>
-      /^[A-Z0-9]{10}$/.test(String(entry&&entry.asin||""))&&byId.has(id)
-    );
-    if(!entries.length)return;
-    const fragment=document.createDocumentFragment();
-    entries.forEach(([id,entry])=>{
-      const product=byId.get(id);
-      const card=document.createElement("article");card.className="pm-amazon-sheet-card";
-      const photo=document.createElement("div");photo.className="pm-amazon-sheet-photo";
-      const image=String(product.image||"").trim();
-      if(image){
-        const img=document.createElement("img");img.src=image;img.alt=product.name||"";img.loading="lazy";img.decoding="async";
-        img.onerror=()=>{img.remove();const fallback=document.createElement("span");fallback.className="pm-amazon-sheet-fallback";fallback.setAttribute("aria-hidden","true");fallback.textContent="▧";photo.append(fallback);};
-        photo.append(img);
-      }else{
-        const fallback=document.createElement("span");fallback.className="pm-amazon-sheet-fallback";fallback.setAttribute("aria-hidden","true");fallback.textContent="▧";photo.append(fallback);
-      }
-      const copy=document.createElement("div");copy.className="pm-amazon-sheet-copy";
-      const brand=document.createElement("div");brand.className="pm-amazon-sheet-brand";brand.textContent=product.brand||"Produit suivi";
-      const name=document.createElement("h3");name.className="pm-amazon-sheet-name";name.textContent=product.name||id;
-      const offers=Array.isArray(product.offers)?product.offers.length:Number(product.offer_count||0);
-      const meta=document.createElement("p");meta.className="pm-amazon-sheet-meta";
-      // Plus bas prix relevé (offre datée et sourcée) : affiché comme repère, avec le marchand et la date.
-      const offerRows=Array.isArray(product.offers)?product.offers.filter(o=>o&&Number(o.price_eur)>0):[];
-      const best=offerRows.slice().sort((a,b)=>Number(a.price_eur)-Number(b.price_eur))[0]||null;
-      const merchantNames={amazon:"Amazon",cdiscount:"Cdiscount",fnac:"Fnac",darty:"Darty",boulanger:"Boulanger",ebay:"eBay",aliexpress:"AliExpress",pixmaniafr:"Pixmania",galaxusfr:"Galaxus",carrefourfr:"Carrefour",rueducommercefrmarke:"Rue du Commerce",eleclercfrmarketplac:"E.Leclerc",eleclerchightechfr:"E.Leclerc High-Tech",joybuyfr:"Joybuy",kauflandfr:"Kaufland",topbizfr:"Topbiz"};
-      const bestMerchant=best?(merchantNames[String(best.merchant||"").toLowerCase()]||String(best.merchant||"")):"";
-      if(best){
-        const priceLine=document.createElement("p");priceLine.className="pm-amazon-sheet-price";
-        priceLine.style.cssText="margin:4px 0 0;font-weight:900;color:#f05a00;font-size:19px";
-        priceLine.textContent=new Intl.NumberFormat("fr-FR",{style:"currency",currency:"EUR"}).format(Number(best.price_eur));
-        copy.append(brand,name,priceLine);
-      }
-      meta.textContent=best
-        ?"Plus bas prix relevé chez "+bestMerchant+" le "+formatDate(best.date||product.last_date)+" · "+offers+" marchands comparés"
-        :offers+" relevés historiques · dernier relevé : "+formatDate(product.last_date);
-      const actions=document.createElement("div");actions.className="pm-amazon-sheet-actions";
-      const compare=document.createElement("a");compare.className="pm-amazon-sheet-compare";compare.href="/prix/"+encodeURIComponent(id)+".html";compare.textContent=best?"Comparer les "+offers+" prix":"Voir l’historique des prix";
-      const amazon=document.createElement("a");amazon.className="pm-amazon-sheet-amazon";
-      amazon.href="https://www.amazon.fr/dp/"+entry.asin+"?tag="+encodeURIComponent(String(asinData.tag||"prixbasmalin2-21"));
-      amazon.target="_blank";amazon.rel="sponsored nofollow noopener noreferrer";amazon.textContent="Voir chez Amazon ↗";
-      actions.append(compare,amazon);if(!best)copy.append(brand,name);copy.append(meta,actions);card.append(photo,copy);fragment.append(card);
-    });
-    grid.replaceChildren(fragment);
-    shelf.hidden=false;
-  }catch(error){
-    console.warn("Rubrique Amazon momentanément indisponible ; le catalogue principal reste accessible.");
-  }
-})();
-</script>
 
 <section class="discovery-shelf" aria-labelledby="discoveryTitle">
  <div class="discovery-shelf-head"><div><span class="pm-catalogue-kicker">SÉLECTION PRIX BAS MALIN</span><h2 id="discoveryTitle">À découvrir maintenant</h2><p>Faites défiler les sélections horizontalement, explorez chaque univers et trouvez votre prochain bon plan.</p></div></div>
@@ -7012,7 +6846,7 @@ function renderVerifiedProducts(products){
     date.textContent="Comparaison frais de livraison inclus lorsqu’ils sont connus. Vérifiez le modèle et le prix final chez le marchand.";
     if(!(original>bestComparablePrice)) card.append(photo,model,name,price);
     card.append(meta,list,date);
-    const alertButton=document.createElement("button");alertButton.type="button";alertButton.className="pm-alert-btn";alertButton.textContent="♧ Créer une alerte gratuite";alertButton.setAttribute("aria-label","Créer une alerte de prix gratuite pour "+p.name);void(alertButton);
+
     card.dataset.pmProductName=p.name;
     card.dataset.pmProductQuery=p.name;
     card.dataset.pmProductCategory="verified";
@@ -7051,7 +6885,8 @@ function openMerchantSearch(p){
 }
 
 
-const pmAlertOverlay=document.createElement('div');pmAlertOverlay.className='pm-alert-overlay';pmAlertOverlay.id='pmPriceAlert';pmAlertOverlay.setAttribute('role','dialog');pmAlertOverlay.setAttribute('aria-modal','true');pmAlertOverlay.setAttribute('aria-labelledby','pmAlertTitle');pmAlertOverlay.innerHTML='<section class="pm-alert-panel"><div class="pm-alert-top"><div><h2 class="pm-alert-title" id="pmAlertTitle">Ne ratez pas une baisse de prix</h2><p class="pm-alert-sub" id="pmAlertProduct"></p></div><button type="button" class="pm-alert-close" aria-label="Fermer">×</button></div><div class="pm-alert-benefits"><div class="pm-alert-benefit"><strong>Alertes par e-mail</strong><p>Le canal envisagé pour le lancement de Prix Bas Malin. Les alertes automatiques ne sont pas encore actives.</p></div><div class="pm-alert-benefit"><strong>Suivi de prix transparent</strong><p>Les seuils de prix et l’envoi automatique seront proposés quand le service sera réellement opérationnel.</p></div></div><div class="pm-alert-status"><strong>Inscription e-mail en préparation</strong><p>Aucune alerte automatique n’est envoyée pour le moment. Vous pouvez nous écrire pour manifester votre intérêt ; aucune inscription ni alerte n’est créée automatiquement.</p></div><a class="pm-alert-cta" href="mailto:contact@prixbasmalin.fr?subject=Interet%20pour%20les%20alertes%20Prix%20Malin">Me prévenir du lancement par e-mail</a></section>';document.body.append(pmAlertOverlay);function pmOpenAlert(name){document.getElementById('pmAlertProduct').textContent='Produit souhaité : '+name;pmAlertOverlay.classList.add('open');document.body.style.overflow='hidden';pmAlertOverlay.querySelector('.pm-alert-close').focus()}function pmCloseAlert(){pmAlertOverlay.classList.remove('open');document.body.style.overflow=''}pmAlertOverlay.querySelector('.pm-alert-close').addEventListener('click',pmCloseAlert);pmAlertOverlay.addEventListener('click',e=>{if(e.target===pmAlertOverlay)pmCloseAlert()});document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pmAlertOverlay.classList.contains('open'))pmCloseAlert()});verifiedProductsEl.addEventListener('click',e=>{const button=e.target.closest('.pm-alert-btn');if(button){const card=button.closest('.product');pmOpenAlert(card?.dataset.pmProductName||'Produit suivi')}});const pmGlobalAlert=document.createElement("button");pmGlobalAlert.type="button";pmGlobalAlert.className="pm-alert-btn pm-global-alert";pmGlobalAlert.textContent="🔔 Mes alertes prix";pmGlobalAlert.style.cssText="position:fixed;left:16px;right:16px;bottom:max(14px,env(safe-area-inset-bottom));z-index:1000;width:auto;max-width:520px;margin:0 auto;box-shadow:0 8px 28px #17203324";pmGlobalAlert.addEventListener("click",()=>pmOpenAlert("Tous les produits"));/* alertes prix retirées (conformité Amazon Partenaires) */if(new URLSearchParams(location.search).get("alerte")==="1"){setTimeout(()=>pmOpenAlert("Tous les produits"),150);history.replaceState(null,"",location.pathname+location.hash);} if(new URLSearchParams(location.search).get("favoris")==="1"){setTimeout(()=>document.querySelector(".pm-fav-launch")?.click(),180);history.replaceState(null,"",location.pathname+location.hash);}
+/* alertes prix retirées (conformité Amazon Partenaires) */
+if(new URLSearchParams(location.search).get("favoris")==="1"){setTimeout(()=>document.querySelector(".pm-fav-launch")?.click(),180);history.replaceState(null,"",location.pathname+location.hash);}
 /* Fiches relationnelles : les liens ouvrent une recherche marchande, sans inventer de prix. */
 const pmDetailOverlay=document.createElement("div");
 pmDetailOverlay.className="pm-detail-overlay";
@@ -7321,7 +7156,7 @@ searchEl.addEventListener("input",()=>{selectedBrand="";render();if(searchEl.val
  panel.addEventListener('click',e=>{if(e.target===panel)closePanel()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape')closePanel()});
  function showPanel(title,html){document.getElementById('pmMobilePanelTitle').textContent=title;document.getElementById('pmMobilePanelContent').innerHTML=html;panel.classList.add('open')}
- const alertOpen=()=>{const b=document.querySelector('.pm-global-alert');if(b)b.click();else if(typeof window.pmOpenAlert==='function')window.pmOpenAlert('Tous les produits');else location.href='catalogue.html?alerte=1'};
+ const alertOpen=()=>{location.href='/prix/'};
  const favOpen=()=>{const b=document.querySelector('.pm-fav-launch');if(b)b.click();else showPanel('Mes favoris','<p>Utilise le cœur sur une fiche produit pour enregistrer un favori.</p>')};
  function makeFloat(id,hideKey,name,icon,html,positionKey){
   const box=document.createElement('div');box.id=id;
@@ -7340,7 +7175,7 @@ searchEl.addEventListener("input",()=>{selectedBrand="";render();if(searchEl.val
   return {box,main};
  }
  const assistant=makeFloat('pmAssistFloat','pmHideAgent','Assistant','🤖','<img src="/assets/mascotte-malin.svg" alt="">','pmAgentPosition');
- assistant.main.addEventListener('click',()=>{if(assistant.box.dataset.dragged==='1')return;showPanel('Assistant Prix Bas Malin','<p>Je peux t’aider à naviguer dans le comparateur, retrouver une offre ou comparer les boutiques.</p><div class="pm-panel-actions"><button type="button" data-pm-assist="products">Voir les produits</button><button type="button" data-pm-assist="alerts">Gérer mes alertes prix</button></div>')});
+ assistant.main.addEventListener('click',()=>{if(assistant.box.dataset.dragged==='1')return;showPanel('Assistant Prix Bas Malin','<p>Je peux t’aider à naviguer dans le comparateur, retrouver une offre ou comparer les boutiques.</p><div class="pm-panel-actions"><button type="button" data-pm-assist="products">Voir les produits</button><button type="button" data-pm-assist="alerts">Comparer les boutiques</button></div>')});
  const access=makeFloat('pmAccessFloat','pmHideAccessibility','Accessibilité','♿','♿','pmAccessPosition');
  access.main.addEventListener('click',()=>showPanel('Accessibilité','<div class="pm-panel-actions"><button type="button" data-pm-access="text" aria-pressed="'+document.body.classList.contains('pm-large-text')+'">Agrandir le texte</button><button type="button" data-pm-access="contrast" aria-pressed="'+document.body.classList.contains('pm-high-contrast')+'">Contraste renforcé</button><button type="button" data-pm-access="reset">Réinitialiser</button></div>'));
  panel.addEventListener('click',e=>{

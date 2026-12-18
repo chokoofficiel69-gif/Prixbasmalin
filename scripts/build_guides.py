@@ -58,7 +58,7 @@ GUIDES = [
 <p>À comparer : {out("plaids", amazon("plaid"))} · {out("coffrets gourmands", amazon("coffret cadeau gourmand"))} · {out("batteries externes", amazon("batterie externe"))}.</p>"""),
             ("3. Budget moyen : les valeurs sûres", f"""<p>Pour un cadeau plus marquant : un <strong>bijou</strong> simple (voir <a href="/guide-quel-bijou-offrir.html">quel bijou offrir</a>), une <strong>montre</strong> (voir <a href="/guide-quelle-montre-offrir.html">quelle montre offrir</a>), un <strong>air fryer</strong> (voir <a href="/guide-air-fryer-pas-cher.html">notre guide</a>) ou une <strong>machine à café</strong> (voir <a href="/guide-quelle-machine-a-cafe-choisir.html">notre guide</a>).</p>
 <p>À comparer : {out("bijoux", amazon("bijoux femme"))} · {out("montres", amazon("montre"))} · {out("air fryers", amazon("air fryer"))}.</p>"""),
-            ("4. Gros cadeau à plusieurs", """<p>Une console (voir <a href="/guide-quelle-ps5-choisir.html">quelle PS5 choisir</a>), un <a href="/guide-velo-electrique-choisir.html">vélo électrique</a> ou un <a href="/guide-choisir-aspirateur-robot.html">aspirateur robot</a> : en dernière minute, vérifiez surtout le <strong>stock</strong> et la <strong>date de livraison</strong>, car les modèles les plus demandés partent vite en décembre. Consultez aussi <a href="/prix/">l'historique des prix</a> pour éviter de payer une « fausse promo ».</p>"""),
+            ("4. Gros cadeau à plusieurs", """<p>Une console (voir <a href="/guide-quelle-ps5-choisir.html">quelle PS5 choisir</a>), un <a href="/guide-velo-electrique-choisir.html">vélo électrique</a> ou un <a href="/guide-choisir-aspirateur-robot.html">aspirateur robot</a> : en dernière minute, vérifiez surtout le <strong>stock</strong> et la <strong>date de livraison</strong>, car les modèles les plus demandés partent vite en décembre. Consultez aussi <a href="/prix/">les boutiques</a> pour éviter de payer une « fausse promo ».</p>"""),
             ("5. Les cadeaux sans livraison", """<p>Quand il est vraiment trop tard pour une livraison, il reste les cadeaux <strong>dématérialisés</strong> : carte cadeau d'une enseigne que la personne aime, abonnement (musique, vidéo, magazine), place de concert ou de spectacle, bon pour une activité ou un restaurant. Ajoutez un petit mot écrit à la main : c'est ce qui fait la différence.</p>"""),
             ("6. Les pièges de l'achat en urgence", """<ol class="checklist">
 <li><strong>Payer plus cher sans le voir</strong> : ajoutez les frais de livraison express avant de comparer.</li>
@@ -287,7 +287,7 @@ GUIDES = [
             ("7. Les pièges à éviter à Noël", """<ol class="checklist">
 <li><strong>Commander trop tard</strong> : vérifiez la date de livraison garantie avant le 24 décembre (et voyez nos <a href="/guide-cadeaux-derniere-minute.html">idées de dernière minute</a>).</li>
 <li><strong>Oublier le ticket cadeau</strong> : beaucoup de boutiques prolongent le délai de retour pour les achats de fin d'année, mais pas toutes.</li>
-<li><strong>Se fier à une fausse promotion</strong> : comparez avec <a href="/prix/">l'historique des prix</a> et chez plusieurs marchands.</li>
+<li><strong>Se fier à une fausse promotion</strong> : comparez avec <a href="/prix/">les boutiques</a> et chez plusieurs marchands.</li>
 <li><strong>Négliger les frais de port</strong> : sur un petit cadeau, ils peuvent changer le meilleur choix.</li>
 </ol>"""),
         ],
@@ -337,7 +337,7 @@ GUIDES = [
 <li><strong>Confondre les éditions</strong> : vérifiez la mention « Digital » ou « Pro » et la présence du lecteur dans le titre de l'annonce.</li>
 <li><strong>Les packs qui gonflent le prix</strong> : un pack avec un jeu déjà possédé ou un accessoire inutile n'est pas une bonne affaire.</li>
 <li><strong>Les vendeurs tiers des marketplaces</strong> : regardez qui vend et qui expédie, la garantie et les frais de port.</li>
-<li><strong>Les « promotions » non vérifiables</strong> : comparez avec <a href="/prix/ps5-slim.html">l'historique des prix de la PS5</a> avant de craquer.</li>
+<li><strong>Les « promotions » non vérifiables</strong> : comparez avec <a href="/prix/ps5-slim.html">les boutiques qui vendent la PS5</a> avant de craquer.</li>
 </ol>"""),
         ],
         "faq": [
@@ -346,7 +346,7 @@ GUIDES = [
             ("La PS5 Pro vaut-elle le coup sans téléviseur 4K ?", "Rarement. Ses gains se voient surtout sur un téléviseur 4K, idéalement compatible 120 Hz. Sur un écran Full HD, une PS5 Slim offre l'essentiel pour bien moins cher."),
             ("Peut-on ajouter du stockage à une PS5 ?", "Oui. Toutes les PS5 acceptent un SSD M.2 NVMe compatible dans un emplacement interne, et un disque USB pour stocker et lancer les jeux PS4 ou archiver les jeux PS5."),
         ],
-        "links": [("Historique des prix PS5 Slim", "/prix/ps5-slim.html"), ("Historique des prix PS5 Pro", "/prix/ps5-pro.html"), ("Voir les PS5 sur Amazon", amazon("console ps5"))],
+        "links": [("Où acheter la PS5 Slim", "/prix/ps5-slim.html"), ("Où acheter la PS5 Pro", "/prix/ps5-pro.html"), ("Voir les PS5 sur Amazon", amazon("console ps5"))],
     },
     {
         "slug": "guide-air-fryer-pas-cher",
@@ -686,7 +686,7 @@ def render_index(style, footer):
   <section class="hero"><div class="eyebrow">Guides d’achat</div><h1>Bien choisir et payer moins cher</h1>
   <p class="lead">Nos guides pratiques pour comprendre les critères qui comptent vraiment, éviter les options inutiles et repérer les vraies bonnes affaires.</p></section>
   {cards}
-  <section class="faq"><h2>Comment lire les prix affichés ?</h2><p>Avant de comparer deux produits, vérifiez leur référence exacte, la date du relevé et la différence entre un prix historique, une offre marchande et un lien de recherche.</p><p><a class="cta" href="/methodologie-prix.html">Comprendre notre méthode de comparaison</a></p></section>
+  <section class="faq"><h2>Comment lire les prix affichés ?</h2><p>Avant de comparer deux produits, vérifiez leur référence exacte, la date du relevé et la différence entre un relevé daté, une offre marchande et un lien de recherche.</p><p><a class="cta" href="/methodologie-prix.html">Comprendre notre méthode de comparaison</a></p></section>
   <h2>Comparer les prix</h2>
   <p><a class="cta" href="/prix/">Comparateur high-tech</a> <a class="cta" href="/idees-cadeaux/">Idées cadeaux par budget</a> <a class="cta" href="/catalogue.html">Catalogue</a></p>
 </main>

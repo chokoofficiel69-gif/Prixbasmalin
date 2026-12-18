@@ -77,8 +77,9 @@ class HomepageOffersTests(unittest.TestCase):
 
     def test_prixtracker_history_is_never_rendered_as_a_current_offer(self):
         self.assertIn('data.status!=="historical_reference"', self.source)
-        self.assertIn('note.textContent=sheet.last_date?"Historique · dernier relevé le "+day(sheet.last_date):"Historique des prix";', self.source)
-        self.assertIn('cta.textContent="Voir l’historique →";', self.source)
+        self.assertNotIn("Historique des prix", self.source)
+        self.assertNotIn("Écart relevé", self.source)
+        self.assertIn('cta.textContent="Où l’acheter →";', self.source)
         self.assertNotIn('sheet.offer_count+\' offres à partir de\'', self.source)
         self.assertNotIn('euro.format(sheet.min_price_eur)', self.source)
         self.assertNotIn('cta.textContent="Comparer les "+sheet.offer_count+" prix →";', self.source)
