@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-17T11:17:00.455Z",
+  "fetched_at": "2026-12-18T09:25:50.191Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 29,
+  "joined_advertisers_checked": 30,
   "pending_advertisers_detected": 19,
   "joined_advertisers": [
     {
@@ -82,6 +82,10 @@
       "name": "House-of-Sneakers DE"
     },
     {
+      "id": "114674",
+      "name": "Narwal FR"
+    },
+    {
       "id": "115393",
       "name": "ANITA & ZAHA"
     },
@@ -128,19 +132,19 @@
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 29,
+    "joined_advertisers_checked": 30,
     "pending_advertisers_detected": 19,
     "additional_authorized_offers_imported": 25000,
-    "products": 22644,
+    "products": 22629,
     "merchant_offers": 25000,
-    "merchants": 19,
-    "brands": 439,
-    "products_with_gtin": 16950,
-    "products_with_mpn": 14541,
-    "products_with_brand_mpn": 14536,
+    "merchants": 20,
+    "brands": 428,
+    "products_with_gtin": 16931,
+    "products_with_mpn": 14588,
+    "products_with_brand_mpn": 14583,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 16018,
-    "offers_with_availability": 17447,
+    "offers_with_shipping": 16019,
+    "offers_with_availability": 17404,
     "offers_with_tax_included": 0,
     "products_other_category": 0,
     "offers_fresh_last_48h": 0,
