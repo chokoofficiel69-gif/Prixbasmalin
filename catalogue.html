@@ -6456,7 +6456,7 @@ function render(){
     priceBox.append(price,shippingLine);
     const note=document.createElement("p");
     note.className="discovery-disclaimer pm-c2-date";
-    note.textContent=sheet?"Prix historique relevé le "+sheetDate+"."
+    note.textContent=sheet?"Prix relevé le "+sheetDate+"."
       :!hasVerifiedPrice&&listedPrice!==null
       ?listedStatusText+"."
       :!hasVerifiedPrice
@@ -6588,7 +6588,7 @@ function render(){
       const dt=document.createElement("dt");dt.textContent=label;const dd=document.createElement("dd");dd.textContent=value;specs.append(dt,dd);
     });
     const historyLink=null; /* historique des prix retiré (conformité Amazon Partenaires) */
-    if(historyLink){historyLink.className="pm-history-link";historyLink.href="/historique-prix.html?q="+encodeURIComponent(p.name);historyLink.textContent="Voir l’historique des prix ↗";historyLink.setAttribute("aria-label","Consulter les relevés historiques PrixTracker pour "+p.name);}
+    
     const desc=document.createElement("div");
     desc.className="desc";
     desc.textContent=p.desc;
@@ -6805,7 +6805,7 @@ function renderVerifiedProducts(products){
     if(isHistorical){
       meta.textContent="Dernier prix connu — actualisation à vérifier. Aucun tarif actuel confirmé.";
     }else{
-      meta.textContent=fresh.length+" offre(s) actuelle(s) lue(s)"+(stale.length?" • "+stale.length+" offre(s) historique(s) à vérifier":"");
+      meta.textContent=fresh.length+" offre(s) actuelle(s) lue(s)"+(stale.length?" • "+stale.length+" offre(s) à vérifier":"");
     }
     const list=document.createElement("div");
     list.className="verified-offers";
@@ -7141,7 +7141,7 @@ searchEl.addEventListener("input",()=>{selectedBrand="";render();if(searchEl.val
  nav.innerHTML=
  '<button data-pm-nav="home"><span class="pm-nav-icon">⌂</span><span>Accueil</span></button>'+
  '<button data-pm-nav="categories"><span class="pm-nav-icon">▦</span><span>Catégories</span></button>'+
- '<button data-pm-nav="alerts"><span class="pm-nav-icon">♧</span><span>Alertes</span></button>'+
+ '<button data-pm-nav="alerts"><span class="pm-nav-icon">⚖</span><span>Comparer</span></button>'+
  '<button data-pm-nav="deals"><span class="pm-nav-icon">％</span><span>Plans</span></button>'+
  '<button data-pm-nav="favorites"><span class="pm-nav-icon">♡</span><span>Favoris</span></button>'+
  '<button data-pm-nav="account"><span class="pm-nav-icon">♙</span><span>Compte</span></button>'+
