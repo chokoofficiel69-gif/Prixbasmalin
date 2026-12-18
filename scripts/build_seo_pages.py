@@ -398,7 +398,7 @@ def product_page(p, sheets, period, guide=None, now=None):
 <table><thead><tr><th>Marchand</th><th><span style="position:absolute;left:-9999px">Lien</span></th></tr></thead><tbody>{''.join(rows)}</tbody></table>
 <p class="source" style="color:#6b7280">Les liens ouvrent la recherche du produit chez le marchand ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison sur son site.</p>
 </section>
-{ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
+{category_partners_html(p["category"])}{ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
 {f'<section class="panel"><h2>Autres {e(p["category_label"].lower())}</h2><div class="grid pm-cards">{"".join(product_card(s) for s in similar)}</div><p><a href="/prix/{cat_slug}.html">Tous les {e(p["category_label"].lower())} →</a></p></section>' if similar else f'<p class="source"><a href="/prix/{cat_slug}.html">{e(p["category_label"])} →</a> · <a href="/prix/#toutes-les-fiches">Toutes les fiches</a></p>'}
 <p class="source">À lire : <a href="/guide-payer-moins-cher-en-ligne.html">10 astuces pour payer moins cher</a> · <a href="/guides.html">tous nos guides</a></p>
 <p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous. En tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises.</p>
@@ -407,6 +407,22 @@ def product_page(p, sheets, period, guide=None, now=None):
     extra = (f'<meta name="pm-product-id" content="{e(p["id"])}">\n<script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>\n'
              f'<script type="application/ld+json">{json.dumps(product_ld(p, now=now), ensure_ascii=False)}</script>\n')
     return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra)
+
+# Boutiques partenaires par catégorie (programmes Awin rejoints) : lien affilié vers la boutique officielle, sans prix.
+CATEGORY_PARTNERS = {
+    "aspirateur": [("Narwal", "Boutique officielle des robots aspirateurs laveurs Narwal (livraison rapide, retour 30 jours, garantie 2 ans).",
+                    "https://www.awin1.com/cread.php?awinmid=114674&awinaffid=3137386")],
+}
+
+
+def category_partners_html(cat):
+    partners = CATEGORY_PARTNERS.get(cat)
+    if not partners:
+        return ""
+    rows = "".join(f'<tr><td><b>{e(n)}</b><br><small style="color:#6b7280">{e(d)}</small></td>'
+                   f'<td><a class="go" href="{e(u)}" target="_blank" rel="sponsored nofollow noopener">Voir la boutique ↗</a></td></tr>' for n, d, u in partners)
+    return (f'<section class="panel" id="boutiques-officielles"><h2>Boutiques officielles partenaires</h2><table><tbody>{rows}</tbody></table>'
+            '<p class="source" style="color:#6b7280">Lien partenaire : le prix et les offres sont ceux affichés par la boutique.</p></section>')
 
 
 GENERIC_LABELS = {"cuisine": "Cuisine high-tech", "casque-vr": "Casques VR", "coiffure": "Appareils de coiffure",
@@ -431,7 +447,7 @@ def category_page(cat, label, items):
     body = f"""<section class="panel"><p style="margin:0 0 10px">📘 Notre guide : <a href="{guide[0]}">{e(guide[1])}</a> · <a href="/guides.html">tous les guides</a></p><h1>{e(label)} : où les acheter</h1>
 <p>{len(items)} produits, avec pour chacun les boutiques en ligne où le trouver. Le prix et la disponibilité sont affichés par chaque marchand.</p>
 <div class="grid pm-cards">{''.join(product_card(s) for s in items)}</div></section>
-<p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous.</p>{ART_SCRIPT}"""
+{category_partners_html(cat)}<p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous.</p>{ART_SCRIPT}"""
     # Catégorie d'une ou deux fiches : page trop mince pour l'index Google (refus AdSense « contenu à faible valeur »).
     # Elle reste accessible et suivie (follow) ; les fiches produits restent indexables.
     thin = len(items) < MIN_INDEXABLE_CATEGORY_ITEMS
