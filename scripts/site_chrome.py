@@ -20,7 +20,8 @@ CSS_LINK = '<link rel="stylesheet" href="/css/pm-design.css">'
 # Gestionnaire de consentement : la mesure d'audience et le suivi des clics ne se chargent qu'après accord.
 CONSENT_SCRIPT = '<script src="/js/cookie-consent.js" defer></script>'
 START, END = "<!-- pm-site-header -->", "<!-- /pm-site-header -->"
-AMAZON_DEALS = "https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21"
+# Compte Amazon Partenaires bloqué depuis le 14/12/2026 : le bouton de l'en-tête mène aux programmes actifs.
+PARTNERS_PAGE = "/boutiques-partenaires.html#reseaux-partenaires"
 
 ICONS = {
     "home": '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>',
@@ -73,7 +74,7 @@ def header_html(current=None, query="", variant=""):
  <div class="pm-sh-inner">
   <div class="pm-sh-top">
    <a class="pm-sh-brand" href="/" aria-label="Prix Bas Malin, accueil"><img src="/assets/logo-sac-prix-malin-hq.webp" alt="" width="44" height="38"><span><b>Prix Bas <span>Malin</span></b><small>Comparez · Trouvez · Économisez</small></span></a>
-   <a class="pm-sh-deals" href="{AMAZON_DEALS}" target="_blank" rel="sponsored nofollow noopener">Offres Amazon ↗</a>
+   <a class="pm-sh-deals" href="{PARTNERS_PAGE}">Nos partenaires</a>
   </div>{search}
   <nav class="pm-sh-nav" aria-label="Rubriques">{nav}</nav>
  </div>

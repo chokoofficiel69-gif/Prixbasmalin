@@ -38,6 +38,15 @@ class AmazonComplianceTests(unittest.TestCase):
                 for word in ("historique", "alerte", "relevé", "évolution des prix"):
                     self.assertNotIn(word, text)
 
+    def test_no_price_curve_or_tracking_promise_on_public_pages(self):
+        for page in sorted(ROOT.glob("*.html")):
+            raw = page.read_text(encoding="utf-8")
+            text = visible_text(page).lower()
+            with self.subTest(page=page.name):
+                self.assertNotIn("Évolution du plus bas prix", raw)
+                for word in ("évolution du prix", "évolution des prix", "historique du prix", "historique des prix", "et son évolution"):
+                    self.assertNotIn(word, text)
+
     def test_history_and_alert_pages_are_gone(self):
         for name in ("produit.html", "historique-prix.html", "comparateur-historique.html"):
             self.assertFalse((ROOT / name).exists(), name)

@@ -44,7 +44,8 @@ class HomeShowcaseTests(unittest.TestCase):
         for amount in re.findall(r"(\d[\d \u00a0\u202f]*,\d{2})\s?€", self.block):
             amount = re.sub(r"[ \u00a0\u202f]", "", amount)
             self.assertIn(amount, known, amount)
-        self.assertIn("Plus bas prix relevé", self.block)
+        self.assertIn("Prix le plus bas", self.block)
+        self.assertNotIn("<polyline", self.block, "aucune courbe de prix (conformité Amazon Partenaires)")
         self.assertRegex(self.block, r"le \d{2}/\d{2}/\d{4}")
 
 

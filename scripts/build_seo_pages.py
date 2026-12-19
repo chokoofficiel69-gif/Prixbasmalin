@@ -394,11 +394,11 @@ def product_page(p, sheets, period, guide=None, now=None):
 {credit}<a class="cta pm-btn pm-btn-amazon pm-btn-block" href="{e(amz_url)}" target="_blank" rel="sponsored nofollow noopener">{amz_label}</a>
 <a class="cta pm-btn pm-btn-compare pm-btn-block" href="#boutiques">Voir les autres boutiques</a>
 </article>
-<section class="panel" id="boutiques"><h2>Boutiques en ligne pour {e(p['name'])}</h2>
+{category_partners_html(p["category"])}<section class="panel" id="boutiques"><h2>Boutiques en ligne pour {e(p['name'])}</h2>
 <table><thead><tr><th>Marchand</th><th><span style="position:absolute;left:-9999px">Lien</span></th></tr></thead><tbody>{''.join(rows)}</tbody></table>
 <p class="source" style="color:#6b7280">Les liens ouvrent la recherche du produit chez le marchand ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison sur son site.</p>
 </section>
-{category_partners_html(p["category"])}{ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
+{ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
 {f'<section class="panel"><h2>Autres {e(p["category_label"].lower())}</h2><div class="grid pm-cards">{"".join(product_card(s) for s in similar)}</div><p><a href="/prix/{cat_slug}.html">Tous les {e(p["category_label"].lower())} →</a></p></section>' if similar else f'<p class="source"><a href="/prix/{cat_slug}.html">{e(p["category_label"])} →</a> · <a href="/prix/#toutes-les-fiches">Toutes les fiches</a></p>'}
 <p class="source">À lire : <a href="/guide-payer-moins-cher-en-ligne.html">10 astuces pour payer moins cher</a> · <a href="/guides.html">tous nos guides</a></p>
 <p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous. En tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises.</p>

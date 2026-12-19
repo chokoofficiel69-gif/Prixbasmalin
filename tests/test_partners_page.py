@@ -54,6 +54,8 @@ class PartnersPageTests(unittest.TestCase):
         self.assertIn('href="/catalogue.html"', page)
         self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21"', page)
         self.assertIn("Offres de nos réseaux partenaires", page)
+        for mid in ("114674", "132460"):  # Narwal et BESHAP : programmes Awin acceptés le 18/12/2026
+            self.assertLess(page.index(f"awinmid={mid}&amp;awinaffid=3137386"), page.index("amazon.fr/gp/goldbox"))
 
     def test_jowissa_campaign_code_is_removed_after_expiry(self):
         page = bp.build(today="2026-12-02")

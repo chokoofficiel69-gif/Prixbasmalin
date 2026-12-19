@@ -408,10 +408,10 @@ GUIDES = [
             ("6. Comment payer moins cher", """<ol class="checklist">
 <li><strong>Visez la génération précédente</strong> : à la sortie d'un nouveau modèle, l'ancien baisse souvent sans être dépassé pour un usage courant.</li>
 <li><strong>Comparez le même modèle chez plusieurs marchands</strong> : l'écart peut être important pour un produit identique.</li>
-<li><strong>Regardez l'évolution du prix</strong> avant d'acheter, surtout à l'approche des grandes promotions.</li>
+<li><strong>Comparez avec le prix habituel</strong> avant d'acheter, surtout à l'approche des grandes promotions.</li>
 <li><strong>Méfiez-vous des copies</strong> vendues par des vendeurs inconnus : achetez auprès d'un marchand identifiable.</li>
 </ol>
-<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> sur nos fiches AirPods, JBL ou Bose, vous voyez le prix relevé chez chaque marchand et son évolution, pour acheter au bon moment.</div>"""),
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> sur nos fiches AirPods, JBL ou Bose, vous trouvez les boutiques qui vendent chaque modèle, pour comparer leurs prix avant d'acheter.</div>"""),
         ],
         "faq": [
             ("Les AirPods fonctionnent-ils avec Android ?", "Oui, en Bluetooth classique, mais certaines fonctions (appairage automatique, réglages avancés) sont réservées aux appareils Apple."),
@@ -446,7 +446,7 @@ GUIDES = [
 <li><strong>Les consommables</strong> : brosses, filtres, sacs et serpillières se remplacent ; vérifiez qu'ils sont faciles à trouver.</li>
 <li><strong>L'application</strong> : zones interdites, nettoyage par pièce et programmation sont plus utiles que la commande vocale.</li>
 </ol>
-<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> les robots haut de gamme changent souvent de prix. Sur nos fiches Roborock, Dreame, Ecovacs ou iRobot, comparez les marchands et l'évolution du prix avant de vous décider.</div>"""),
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> les robots haut de gamme changent souvent de prix. Sur nos fiches Roborock, Dreame, Ecovacs ou iRobot, retrouvez les boutiques et comparez leurs prix avant de vous décider.</div>"""),
             ("6. Quel robot pour quel logement ?", """<p><strong>Studio ou petit appartement :</strong> un modèle simple avec cartographie suffit souvent ; la station est un luxe.</p>
 <p><strong>Appartement familial ou maison :</strong> navigation laser, carte multi-niveaux si vous avez un étage, et station d'auto-vidage pour limiter l'entretien.</p>
 <p><strong>Avec animaux :</strong> brosse anti-enchevêtrement, bon filtre et bac ou station de grande capacité.</p>
@@ -472,7 +472,7 @@ GUIDES = [
             ("1. Préparez votre liste avant les promotions", """<p>Les meilleures affaires profitent à ceux qui savent déjà ce qu'ils veulent. Notez les produits dont vous avez réellement besoin, la référence exacte (capacité, couleur, version) et un prix maximal. Sans liste, on achète surtout ce qui est mis en avant.</p>
 <p>C'est aussi le bon moment pour préparer les cadeaux de Noël : les offres de fin novembre peuvent couvrir une bonne partie de la liste.</p>"""),
             ("2. Vérifiez le prix de référence", """<p>En France, depuis 2022, une annonce de réduction doit se calculer à partir du <strong>prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents</strong> (article L112-1-1 du Code de la consommation). Cette règle limite les hausses de prix juste avant une promotion, mais elle ne garantit pas que l'offre soit la moins chère du marché : un autre marchand peut vendre moins cher sans afficher de « remise ».</p>
-<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> consultez l'évolution du prix sur nos fiches produits. Si le prix « remisé » est proche du prix habituel, ce n'est pas une affaire exceptionnelle.</div>"""),
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> ouvrez plusieurs boutiques depuis nos fiches produits. Si le prix « remisé » est proche du prix habituel, ce n'est pas une affaire exceptionnelle.</div>"""),
             ("3. Préparez votre liste dès maintenant", """<p>Plus vous connaissez le prix habituel d'un produit, plus il est facile de repérer une vraie baisse. Comparez les boutiques pour chaque produit de votre liste avant d'acheter.</p>
 <p>Les produits high-tech très demandés (consoles, écouteurs, smartphones, aspirateurs robots) sont souvent ceux dont le prix varie le plus d'un marchand à l'autre.</p>"""),
             ("4. Comparez le coût total, pas seulement l'étiquette", """<ol class="checklist">
@@ -483,7 +483,7 @@ GUIDES = [
 <li><strong>Les accessoires</strong> indispensables non inclus (chargeur, câble, sacs pour une station…).</li>
 </ol>"""),
             ("5. Achetez sereinement en ligne", """<p>Pour un achat à distance auprès d'un professionnel, vous disposez en principe d'un <strong>droit de rétractation de 14 jours</strong> après la réception, avec quelques exceptions. Vérifiez qui paie les frais de retour. Méfiez-vous des sites inconnus aux prix très inférieurs au marché, des paiements par virement à l'étranger et des offres reçues par SMS ou message privé.</p>"""),
-            ("6. Nos raccourcis pour le Black Friday", """<p>Notre <a href="/black-friday.html">sélection Black Friday par budget</a> réunit les produits les plus recherchés avec leur plus bas prix relevé. Pour gagner du temps : le comparateur Prix Bas Malin classe les offres du moins cher au plus cher pour des dizaines de produits high-tech, et nos pages d'idées cadeaux sont organisées par budget. Les offres du jour Amazon regroupent aussi des promotions limitées dans le temps.</p>"""),
+            ("6. Nos raccourcis pour le Black Friday", """<p>Notre <a href="/black-friday.html">sélection Black Friday par budget</a> réunit les produits les plus recherchés. Pour gagner du temps : le comparateur Prix Bas Malin réunit les boutiques en ligne pour des dizaines de produits high-tech, et nos pages d'idées cadeaux sont organisées par budget. Les offres du jour Amazon regroupent aussi des promotions limitées dans le temps.</p>"""),
         ],
         "faq": [
             ("Quand a lieu le Black Friday 2026 ?", "Le vendredi 27 novembre 2026. Le Cyber Monday suit le lundi 30 novembre, et de nombreuses enseignes proposent des offres sur plusieurs jours, voire tout le mois."),
@@ -503,7 +503,7 @@ GUIDES = [
         "sections": [
             ("1. Comparez toujours le même produit", """<p>Deux références proches peuvent cacher des différences de capacité, de version ou d'accessoires. Comparez le modèle exact, puis le prix chez plusieurs marchands : pour un produit identique, l'écart peut être de plusieurs dizaines d'euros.</p>"""),
             ("2. Calculez le prix total", """<p>Le prix affiché n'est pas le prix payé. Ajoutez la livraison, les éventuels frais de paiement et les accessoires indispensables. Un produit un peu plus cher mais livré gratuitement peut revenir moins cher.</p>"""),
-            ("3. Regardez l'historique du prix", """<p>Un prix « barré » ne dit pas si l'offre est exceptionnelle. L'évolution du prix sur plusieurs semaines montre si le tarif actuel est bas, normal ou élevé.</p>"""),
+            ("3. Comparez avec le prix habituel", """<p>Un prix « barré » ne dit pas si l'offre est exceptionnelle. Regardez le prix du même produit chez plusieurs marchands pour savoir si le tarif est vraiment intéressant.</p>"""),
             ("4. Comparez plusieurs boutiques", """<p>Le même produit peut être vendu à des prix très différents selon le marchand. Ouvrez deux ou trois boutiques avant d'acheter, surtout pour les achats non urgents.</p>"""),
             ("5. Pensez à la génération précédente", """<p>À la sortie d'un nouveau modèle, l'ancien baisse souvent. Pour un smartphone, des écouteurs ou une tablette, l'écart de performance est parfois faible au regard de l'économie.</p>"""),
             ("6. Envisagez le reconditionné garanti", """<p>Un produit reconditionné vendu par un professionnel bénéficie d'une garantie légale de conformité (au moins 12 mois pour un bien d'occasion). Vérifiez l'état annoncé, la batterie pour un téléphone, la garantie et la politique de retour.</p>"""),
@@ -511,7 +511,7 @@ GUIDES = [
             ("8. Vérifiez le vendeur", """<p>Sur une place de marché, le vendeur peut être un tiers. Regardez qui expédie, les conditions de retour et les avis. Fuyez les sites inconnus aux prix anormalement bas.</p>"""),
             ("9. Ne payez pas les options inutiles", """<p>Extensions de garantie, assurances et services ajoutés au panier augmentent la facture. La garantie légale de 2 ans couvre déjà les produits neufs achetés auprès d'un professionnel.</p>"""),
             ("10. Gardez vos droits en tête", """<p>Pour un achat à distance auprès d'un professionnel, le droit de rétractation de 14 jours permet en principe de renvoyer un produit, sauf exceptions. Conservez les confirmations de commande et les factures.</p>
-<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le comparateur classe les offres du moins cher au plus cher, affiche la date de chaque prix et son évolution. Le prix final reste celui du marchand au moment de l'achat.</div>"""),
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le comparateur réunit les boutiques qui vendent chaque produit, pour vérifier leurs prix en quelques clics. Le prix final reste celui du marchand au moment de l'achat.</div>"""),
         ],
         "faq": [
             ("Les prix barrés sont-ils fiables ?", "En France, une réduction doit être calculée par rapport au prix le plus bas pratiqué par le vendeur sur les 30 jours précédents. Comparez tout de même avec les autres marchands."),

@@ -148,8 +148,15 @@ def build(today=None):
     network_html = """<section class="panel" id="reseaux-partenaires"><h2>Offres de nos réseaux partenaires</h2>
 <div class="bp-grid">
 <article class="bp-shop"><h3>Decathlon via Rakuten</h3>
-<p>Le catalogue Prix Bas Malin présente des références Decathlon reçues via le flux Rakuten. Les prix du flux sont datés et affichés « à confirmer » ; vérifiez le prix final, les frais et la disponibilité chez le marchand.</p>
-<a class="bp-go" href="/catalogue.html">Voir les références Decathlon ↗</a></article>
+<p>Vêtements, chaussures et matériel de sport. Le prix, les frais et la disponibilité sont ceux affichés par Decathlon.</p>
+<a class="bp-go" href="https://click.linksynergy.com/deeplink?id=GnFjGr9kD3Y&amp;mid=44806&amp;murl=https%3A%2F%2Fwww.decathlon.fr%2F" target="_blank" rel="sponsored nofollow noopener">Aller chez Decathlon ↗</a>
+<p><a href="/catalogue.html">Voir les références Decathlon du catalogue</a></p></article>
+<article class="bp-shop"><h3>Narwal</h3>
+<p>Boutique officielle des robots aspirateurs laveurs Narwal.</p>
+<a class="bp-go" href="https://www.awin1.com/cread.php?awinmid=114674&amp;awinaffid=3137386" target="_blank" rel="sponsored nofollow noopener">Voir les robots Narwal ↗</a></article>
+<article class="bp-shop"><h3>BESHAP</h3>
+<p>Lingerie et sous-vêtements gainants, sur la boutique officielle BESHAP.</p>
+<a class="bp-go" href="https://www.awin1.com/cread.php?awinmid=132460&amp;awinaffid=3137386" target="_blank" rel="sponsored nofollow noopener">Voir la boutique BESHAP ↗</a></article>
 <article class="bp-shop"><h3>Amazon</h3>
 <p>Parcourez les offres du jour Amazon via le lien partenaire Prix Bas Malin. Vérifiez le prix final et la disponibilité au moment de l’achat.</p>
 <a class="bp-go" href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21" target="_blank" rel="sponsored nofollow noopener">Voir les offres Amazon ↗</a></article>
