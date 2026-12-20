@@ -565,7 +565,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
 
 <script src="/js/performance-images.js" defer></script>
 <link rel="stylesheet" href="/css/pm-site-footer.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Prix Bas Malin", "url": "https://prixbasmalin.fr/", "logo": "https://prixbasmalin.fr/apple-touch-icon.png", "description": "Catalogue de produits, historiques et comparaisons de prix publiés uniquement lorsque les données sont vérifiées.", "sameAs": ["https://www.youtube.com/@prixbasmalin"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "Prix Bas Malin", "url": "https://prixbasmalin.fr/", "logo": "https://prixbasmalin.fr/apple-touch-icon.png", "description": "Catalogue de produits et comparaisons de prix publiés uniquement lorsque les données sont vérifiées.", "sameAs": ["https://www.youtube.com/@prixbasmalin"]}</script>
 <link rel="stylesheet" href="/css/partner-ads.css">
 <script src="/js/partner-ads.js" defer></script>
 <style id="pm-seasonal-theme-style">
@@ -903,7 +903,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
     <button type="button" role="tab" aria-selected="false" data-gift="all">Toutes les idées</button>
   </div>
   <div id="pm-gifts-rail" class="pm-hp-rail" aria-live="polite"><div class="pm-hp-card pm-hp-skel"></div><div class="pm-hp-card pm-hp-skel"></div><div class="pm-hp-card pm-hp-skel"></div><div class="pm-hp-card pm-hp-skel"></div></div>
-  <p class="pm-hp-note">Les prix affichés proviennent de flux marchands ou de relevés historiques datés. Certains liens sont affiliés : Prix Bas Malin peut percevoir une commission, sans surcoût pour vous. <a href="/credits-photos.html" style="color:#ffad66">Crédits photos</a>.</p>
+  <p class="pm-hp-note">Les prix affichés proviennent de flux marchands ou de relevés datés. Certains liens sont affiliés : Prix Bas Malin peut percevoir une commission, sans surcoût pour vous. <a href="/credits-photos.html" style="color:#ffad66">Crédits photos</a>.</p>
 </section>
 <section id="pm-visual-gallery" class="pm-visual-gallery" aria-labelledby="pm-visual-gallery-title">
   <div class="section-head">
@@ -936,7 +936,7 @@ section{padding:30px 0 5px}.section-head{display:flex;justify-content:space-betw
 <article class="pm-history-card pm-discovery-card"><img class="pm-discovery-image" src="https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-iPhone-18-Pro-Max-black-iPhone-18-Pro-black_inline.jpg.large.jpg" alt="Apple iPhone 18 Pro" loading="lazy" decoding="async"><span class="pm-discovery-brand">Apple</span><h3>Apple iPhone 18 Pro</h3><p class="pm-history-meta">Sélection produit · découvrez les offres en boutique.</p><a class="pm-discovery-link" href="https://www.amazon.fr/s?k=Apple+iPhone+18+Pro&amp;tag=prixbasmalin2-21" target="_blank" rel="sponsored nofollow noopener noreferrer">Découvrir chez le marchand ↗</a></article>
 <article class="pm-history-card pm-discovery-card"><img class="pm-discovery-image" src="https://www.apple.com/newsroom/images/2025/09/apple-debuts-apple-watch-series-11-featuring-groundbreaking-health-insights/article/Apple-Watch-Series-11-aluminum-space-gray-250909_inline.jpg.large.jpg" alt="Apple Watch Series 11" loading="lazy" decoding="async"><span class="pm-discovery-brand">Apple</span><h3>Apple Watch Series 11</h3><p class="pm-history-meta">Sélection produit · découvrez les offres en boutique.</p><a class="pm-discovery-link" href="https://www.amazon.fr/s?k=Apple+Watch+Series+11&amp;tag=prixbasmalin2-21" target="_blank" rel="sponsored nofollow noopener noreferrer">Découvrir chez le marchand ↗</a></article>
 <article class="pm-history-card pm-discovery-card"><img class="pm-discovery-image" src="https://www.samsungmobile.co.il/pub/media/catalog/product/cache/07c27feb0b57ff821c444b41a5827060/e/0/E000001194_0-17884961561746791.jpg" alt="Samsung Galaxy S26 FE" loading="lazy" decoding="async"><span class="pm-discovery-brand">Samsung</span><h3>Samsung Galaxy S26 FE</h3><p class="pm-history-meta">Sélection produit · découvrez les offres en boutique.</p><a class="pm-discovery-link" href="https://www.amazon.fr/s?k=Samsung+Galaxy+S26+FE+5G&amp;tag=prixbasmalin2-21" target="_blank" rel="sponsored nofollow noopener noreferrer">Découvrir chez le marchand ↗</a></article></div>
-  <p class="pm-history-source">Source : PrixTracker · Licence Ouverte 2.0 · relevés historiques.</p>
+  <p class="pm-history-source">Source : PrixTracker · Licence Ouverte 2.0 · relevés datés, pas des offres en direct.</p>
 </section>
 <section id="categories"><div class="section-head"><h2>🔥 Nos grandes catégories</h2><a class="all-categories-link" href="catalogue.html">Voir tout le catalogue →</a></div><div class="categories">
 <a class="cat" href="guide-cadeaux.html"><img src="https://images.unsplash.com/photo-1512909006721-3d6018887383?w=400&q=80" alt=""><div>Idées cadeaux</div></a>
@@ -2013,8 +2013,8 @@ body > section:not(.hero):not(.pm-benefits-banner),main > section:not(.hero):not
       age>=-5*60*1000&&age<=48*60*60*1000;
   };
   const topCard=p=>'<a class="pm-hp-card" href="/prix/'+encodeURIComponent(p.id)+'.html">'+visual(p.image,p.category,p.brand,p.name)
-    +'<span class="pm-hp-badge">'+p.offer_count+' marchands suivis</span><div class="pm-hp-body"><span class="pm-hp-cat">'+esc(p.category_label)+'</span><h3 class="pm-hp-name">'+esc(p.name)+'</h3>'
-    +'<span class="pm-hp-from">Plus bas relevé historique</span><span class="pm-hp-price">'+euro.format(p.min_price_eur)+'</span><span class="pm-hp-meta">Dernier relevé : '+day(p.last_date)+'</span></div></a>';
+    +'<span class="pm-hp-badge">'+p.offer_count+' marchands comparés</span><div class="pm-hp-body"><span class="pm-hp-cat">'+esc(p.category_label)+'</span><h3 class="pm-hp-name">'+esc(p.name)+'</h3>'
+    +'<span class="pm-hp-from">Plus bas prix relevé</span><span class="pm-hp-price">'+euro.format(p.min_price_eur)+'</span><span class="pm-hp-meta">Dernier relevé : '+day(p.last_date)+'</span></div></a>';
   const giftListedPrice=g=>{
     const at=Date.parse(String(g&&g.listed_price_date||"")),age=Date.now()-at;
     return Number.isFinite(Number(g&&g.listed_price_eur))&&Number(g.listed_price_eur)>0&&Number.isFinite(at)&&age>=-5*60*1000&&age<=7*24*60*60*1000;
@@ -2119,7 +2119,7 @@ body > section:not(.hero):not(.pm-benefits-banner),main > section:not(.hero):not
   });
 })();
 </script>
-<section class="pm-methodology-callout" aria-labelledby="pm-methodology-title"><h2 id="pm-methodology-title">Comment lire une comparaison de prix</h2><p>Un prix n’a de sens qu’avec sa source, sa date et le produit exact. Prix Bas Malin sépare les relevés historiques des offres marchandes récentes et des simples liens de recherche. Avant d’acheter, vérifiez toujours les frais de livraison, le vendeur et la disponibilité sur sa page.</p><p><a href="/methodologie-prix.html">Lire notre méthode de comparaison et ses limites →</a></p></section>
+<section class="pm-methodology-callout" aria-labelledby="pm-methodology-title"><h2 id="pm-methodology-title">Comment lire une comparaison de prix</h2><p>Un prix n’a de sens qu’avec sa source, sa date et le produit exact. Prix Bas Malin sépare les relevés datés des offres marchandes récentes et des simples liens de recherche. Avant d’acheter, vérifiez toujours les frais de livraison, le vendeur et la disponibilité sur sa page.</p><p><a href="/methodologie-prix.html">Lire notre méthode de comparaison et ses limites →</a></p></section>
 <nav class="pm-related-links" aria-label="Guides d’achat et comparateur"><h2>Guides d’achat et comparateur</h2><ul><li><a href="/guide-black-friday-2026.html">Black Friday 2026 : vrais bons plans</a></li><li><a href="/guide-ecouteurs-sans-fil-petit-prix.html">Écouteurs sans fil à petit prix</a></li><li><a href="/guide-choisir-aspirateur-robot.html">Choisir un aspirateur robot</a></li><li><a href="/guide-air-fryer-pas-cher.html">Bien choisir son air fryer</a></li><li><a href="/guide-payer-moins-cher-en-ligne.html">10 astuces pour payer moins cher</a></li><li><a href="/guide-choisir-smartphone.html">Choisir un smartphone</a></li><li><a href="/prix/">Comparateur de prix high-tech</a></li>
 <li><a href="/assistant.html">Assistant IA Prix Bas Malin</a></li><li><a href="/idees-cadeaux/">Idées cadeaux par budget</a></li><li><a href="/guides.html">Tous les guides d’achat</a></li></ul></nav>
 <footer class="pm-site-footer" id="pm-site-footer">
