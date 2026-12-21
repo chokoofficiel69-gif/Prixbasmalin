@@ -884,6 +884,567 @@
     }
    ],
    "redige_le": "2026-12-21"
+  },
+  "galaxy-s26-ultra": {
+   "resume": "Le Galaxy S26 Ultra est le grand modèle haut de gamme de Samsung : écran de 6,9 pouces, stylet intégré et zoom poussé. Sa vraie nouveauté est l’écran « Privacy Display », qui empêche vos voisins de lire par-dessus votre épaule. Pour le reste, il ressemble beaucoup au S25 Ultra.",
+   "pour": "Vous voulez un très grand écran, vous prenez des notes au stylet ou vous consultez souvent des données privées dans les transports.",
+   "contre": "Vous cherchez un téléphone facile à tenir d’une main, ou vous avez déjà un S25 Ultra.",
+   "forts": [
+    "Écran de 6,9 pouces très lumineux, avec filtre de confidentialité intégré.",
+    "Stylet S Pen fourni et rangé dans le téléphone.",
+    "Puce Snapdragon 8 Elite Gen 5, aussi en Europe.",
+    "Recharge plus rapide que sur la génération précédente."
+   ],
+   "limites": [
+    "Batterie de 5 000 mAh inchangée ; plusieurs concurrents tiennent plus longtemps.",
+    "Pas d’aimants intégrés pour la recharge sans fil : il faut une coque aimantée.",
+    "Le mode confidentialité réduit un peu la qualité d’affichage quand il est actif."
+   ],
+   "comparer": [
+    {
+     "id": "galaxy-s26",
+     "texte": "bien plus compact, sans stylet ni filtre de confidentialité"
+    },
+    {
+     "id": "galaxy-s26-plus",
+     "texte": "grand écran, sans le stylet"
+    },
+    {
+     "id": "iphone-17-pro-max",
+     "texte": "l’équivalent côté Apple"
+    }
+   ],
+   "verifier": [
+    "La capacité : 256 Go, 512 Go ou 1 To. Il n’y a pas de carte microSD pour en ajouter.",
+    "La taille en main : essayez-le en magasin si vous venez d’un téléphone plus petit.",
+    "La version européenne, pour la garantie et les fréquences."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il passer du S25 Ultra au S26 Ultra ?",
+     "a": "Rarement. Les appareils photo et la batterie changent peu : seuls l’écran de confidentialité et la recharge plus rapide font une vraie différence."
+    },
+    {
+     "q": "Le stylet est-il compris ?",
+     "a": "Oui, le S Pen est dans la boîte et se range dans le téléphone. Il n’a pas de fonctions Bluetooth à distance."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "galaxy-s26": {
+   "resume": "Le Galaxy S26 est l’un des rares téléphones Android haut de gamme encore compacts. Il gagne un écran un peu plus grand, une batterie plus généreuse et 256 Go de stockage dès la version de base, sans révolutionner le modèle précédent.",
+   "pour": "Vous voulez un Android puissant qui tient dans une poche et une main.",
+   "contre": "Vous avez un S25 : la différence au quotidien est faible.",
+   "forts": [
+    "Format compact avec un écran OLED de 6,3 pouces à 120 Hz.",
+    "256 Go de stockage de départ et 12 Go de mémoire.",
+    "Batterie portée à 4 300 mAh, contre 4 000 mAh sur le S25.",
+    "Sept grandes mises à jour d’Android annoncées par Samsung."
+   ],
+   "limites": [
+    "En Europe, il utilise la puce Exynos 2600 et non le Snapdragon vendu aux États-Unis.",
+    "Appareil photo proche de celui de la génération précédente.",
+    "Pas de carte microSD."
+   ],
+   "comparer": [
+    {
+     "id": "galaxy-s26-plus",
+     "texte": "même puce, écran de 6,7 pouces et plus grande batterie"
+    },
+    {
+     "id": "galaxy-s26-ultra",
+     "texte": "stylet, zoom et écran de confidentialité"
+    },
+    {
+     "id": "iphone-17",
+     "texte": "même taille d’écran, côté Apple"
+    },
+    {
+     "id": "google-pixel-11",
+     "texte": "l’alternative Android de Google"
+    }
+   ],
+   "verifier": [
+    "La capacité : 256 ou 512 Go, sans extension possible ensuite.",
+    "L’origine du téléphone : un modèle importé peut avoir une autre puce et une autre garantie.",
+    "L’écart avec un S25 neuf, qui reste un très bon téléphone."
+   ],
+   "faq": [
+    {
+     "q": "Exynos ou Snapdragon, est-ce important ?",
+     "a": "Pour les messages, les photos et les vidéos, non : les deux sont très rapides. La différence se remarque surtout en jeu prolongé."
+    },
+    {
+     "q": "L’écran est-il trop petit ?",
+     "a": "Avec 6,3 pouces, il est proche d’un iPhone 17. Si vous regardez beaucoup de vidéos, le S26+ sera plus confortable."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "dyson-v15-detect-absolute": {
+   "resume": "Le Dyson V15 Detect Absolute est un aspirateur balai puissant, connu pour sa brosse lumineuse qui fait apparaître la poussière fine sur les sols durs. Un écran indique ce qui est aspiré et l’autonomie restante. Il est efficace, mais il pèse environ 3 kg et se vide souvent.",
+   "pour": "Vous avez du parquet ou du carrelage, des animaux ou des allergies, et vous passez l’aspirateur souvent.",
+   "contre": "Vous avez du mal à porter un appareil lourd à bout de bras, ou vous voulez aussi laver le sol.",
+   "forts": [
+    "Brosse éclairée très utile sur sol dur.",
+    "Puissance qui s’adapte seule à la quantité de poussière.",
+    "Filtration des particules fines annoncée à 99,97 %.",
+    "Se transforme en aspirateur à main, avec de nombreux accessoires."
+   ],
+   "limites": [
+    "60 minutes d’autonomie au maximum, en mode Éco ; bien moins à pleine puissance.",
+    "Bac de 0,76 litre, petit pour une grande maison.",
+    "Environ 4 h 30 pour une charge complète.",
+    "Il aspire seulement : pas de fonction lavage."
+   ],
+   "comparer": [
+    {
+     "id": "dyson-v12s-detect-slim-submarine",
+     "texte": "plus léger, avec une brosse qui lave"
+    },
+    {
+     "id": "rowenta-x-force-flex-16-60",
+     "texte": "son tube se plie pour passer sous les meubles"
+    },
+    {
+     "id": "samsung-bespoke-ai-jet-lite",
+     "texte": "l’alternative de Samsung"
+    }
+   ],
+   "verifier": [
+    "Le nom complet : « Absolute » désigne la version avec le plus d’accessoires.",
+    "La liste des brosses fournies, qui change d’un marchand à l’autre.",
+    "Le prix et la disponibilité d’une batterie de rechange.",
+    "L’endroit où fixer la station murale, près d’une prise."
+   ],
+   "faq": [
+    {
+     "q": "Combien de temps tient la batterie ?",
+     "a": "Jusqu’à 60 minutes en mode Éco selon Dyson. Avec la brosse motorisée et le mode puissant, comptez nettement moins."
+    },
+    {
+     "q": "La lumière de la brosse sert-elle vraiment ?",
+     "a": "Oui sur parquet et carrelage, où elle révèle la poussière fine. Sur la moquette, elle n’apporte presque rien."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "sony-wh-1000xm6": {
+   "resume": "Le Sony WH-1000XM6 est un casque à réduction de bruit de premier plan, salué par la plupart des tests spécialisés pour son isolation, son confort et sa qualité d’appel. Il redevient pliable, ce qui manquait au modèle précédent.",
+   "pour": "Vous prenez l’avion ou le train, ou vous travaillez dans un espace bruyant.",
+   "contre": "Vous cherchez un casque de sport ou l’autonomie la plus longue possible.",
+   "forts": [
+    "Réduction de bruit parmi les meilleures, avec 12 microphones.",
+    "Léger (environ 254 g) et confortable.",
+    "Pliable, avec un étui de transport.",
+    "3 minutes de charge donnent jusqu’à 3 heures d’écoute avec un chargeur compatible."
+   ],
+   "limites": [
+    "30 heures d’autonomie avec réduction de bruit : correct, mais des concurrents font mieux.",
+    "Pas de lecture audio par le câble USB-C.",
+    "Aucune protection contre l’eau."
+   ],
+   "comparer": [
+    {
+     "id": "bose-quietcomfort-ultra-2",
+     "texte": "son grand rival, à essayer pour le confort"
+    },
+    {
+     "id": "airpods-max",
+     "texte": "pour ceux qui n’ont que des appareils Apple"
+    },
+    {
+     "id": "sony-wf-1000xm6",
+     "texte": "la version écouteurs, plus discrète"
+    }
+   ],
+   "verifier": [
+    "La référence : XM4, XM5 et XM6 se vendent encore côte à côte.",
+    "Le vendeur, car ce casque est souvent contrefait.",
+    "La durée du droit de retour, pour tester le confort avec vos lunettes."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il remplacer un WH-1000XM5 ?",
+     "a": "Seulement si le format pliable ou la meilleure isolation comptent pour vous. Le XM5 reste un excellent casque."
+    },
+    {
+     "q": "Fonctionne-t-il avec un iPhone ?",
+     "a": "Oui, en Bluetooth et avec l’application Sony. L’iPhone ne gère toutefois pas le format haute qualité LDAC."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "xbox-series-x": {
+   "resume": "La Xbox Series X est la console de salon la plus puissante de Microsoft. Elle vise l’image 4K et, dans sa version avec lecteur, elle accepte les jeux sur disque de plusieurs générations de Xbox. C’est le bon choix pour une grande télé et une ludothèque déjà fournie.",
+   "pour": "Vous avez une télé 4K, des disques Xbox à réutiliser ou un abonnement Game Pass.",
+   "contre": "Vous jouez sur un petit écran Full HD : la Series S suffit.",
+   "forts": [
+    "Image jusqu’en 4K et jusqu’à 120 images par seconde selon les jeux.",
+    "Lit de nombreux jeux Xbox One, Xbox 360 et Xbox d’origine.",
+    "SSD de 1 To sur la version la plus courante.",
+    "La version avec lecteur accepte aussi les Blu-ray 4K."
+   ],
+   "limites": [
+    "Il existe une version sans lecteur de disques, facile à confondre.",
+    "Les cartes d’extension sont d’un format propriétaire.",
+    "Moins de jeux exclusifs que chez Sony ou Nintendo."
+   ],
+   "comparer": [
+    {
+     "id": "xbox-series-s",
+     "texte": "plus petite, sans lecteur, pour écran Full HD ou 1440p"
+    },
+    {
+     "id": "ps5-slim",
+     "texte": "la concurrente directe, avec ses propres exclusivités"
+    },
+    {
+     "id": "ps5-pro",
+     "texte": "plus puissante, mais sans lecteur inclus"
+    }
+   ],
+   "verifier": [
+    "La présence du lecteur de disques sur la photo et dans la description.",
+    "La capacité : 1 To ou 2 To selon la version.",
+    "La place dans votre meuble : la console est haute et a besoin d’air."
+   ],
+   "faq": [
+    {
+     "q": "Tous mes anciens jeux Xbox marchent-ils ?",
+     "a": "Beaucoup, mais pas tous. Microsoft publie la liste des jeux rétrocompatibles ; les disques demandent la version avec lecteur."
+    },
+    {
+     "q": "Peut-on y jouer sans abonnement ?",
+     "a": "Oui, aux jeux achetés. Jouer en ligne à la plupart des jeux payants demande en revanche un abonnement."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "airpods-5": {
+   "resume": "Avec les AirPods 5, Apple met la réduction de bruit sur tous ses écouteurs d’entrée de gamme, sans embout en silicone. Il existe deux versions, qui se distinguent par le boîtier et l’autonomie : c’est le point à vérifier avant de commander.",
+   "pour": "Vous avez un iPhone, vous n’aimez pas les embouts et vous voulez atténuer le bruit de la rue ou du bureau.",
+   "contre": "Vous cherchez le silence le plus complet : les AirPods Pro isolent mieux.",
+   "forts": [
+    "Réduction de bruit sur les deux versions ; Apple l’annonce jusqu’à 50 % plus efficace que sur les AirPods 4 équivalents.",
+    "Protection contre l’eau et la poussière en hausse (IP57).",
+    "Forme ouverte et légère, sans embout."
+   ],
+   "limites": [
+    "Environ 4 heures d’autonomie avec réduction de bruit sur la version de base, 5 heures sur l’autre.",
+    "La recharge sans fil est réservée à la version la plus chère.",
+    "Fonctions réduites avec un téléphone Android."
+   ],
+   "comparer": [
+    {
+     "id": "airpods-4-anc",
+     "texte": "la génération précédente, intéressante si l’écart est net"
+    },
+    {
+     "id": "airpods-pro-3",
+     "texte": "embouts en silicone et meilleure isolation"
+    },
+    {
+     "id": "airpods-4",
+     "texte": "sans réduction de bruit"
+    }
+   ],
+   "verifier": [
+    "Le boîtier : « USB-C » ou « avec recharge sans fil ».",
+    "Le chiffre 5 dans le titre, car les AirPods 4 sont encore en vente.",
+    "L’authenticité et l’identité du vendeur."
+   ],
+   "faq": [
+    {
+     "q": "Quelle version choisir ?",
+     "a": "La version de base suffit si vous rechargez par câble. Prenez l’autre pour la recharge sans fil et une heure d’écoute en plus."
+    },
+    {
+     "q": "Faut-il remplacer des AirPods 4 ?",
+     "a": "Oui si les vôtres n’ont pas la réduction de bruit et qu’elle vous manque. Sinon, le gain est modeste."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "switch-2-mario-kart": {
+   "resume": "Ce pack réunit la Nintendo Switch 2 et Mario Kart World, le jeu phare de la console. Il n’a d’intérêt que si vous vouliez déjà ce jeu : la console est exactement la même que celle vendue seule.",
+   "pour": "Une famille ou un cadeau : il y a de quoi jouer dès l’ouverture, à plusieurs sur la même télé.",
+   "contre": "Vous n’aimez pas les jeux de course, ou vous avez déjà Mario Kart World.",
+   "forts": [
+    "Un jeu multijoueur accessible à tous les âges.",
+    "Console avec écran de 7,9 pouces à 120 Hz et 256 Go de stockage.",
+    "Les deux Joy-Con 2 permettent de jouer à deux sans rien acheter de plus."
+   ],
+   "limites": [
+    "Le jeu est en général fourni en code à télécharger : il ne se prête pas et ne se revend pas.",
+    "Une connexion Internet est nécessaire pour l’installer.",
+    "Il occupe une partie du stockage de la console."
+   ],
+   "comparer": [
+    {
+     "id": "switch-2",
+     "texte": "la console seule, si vous préférez un autre jeu"
+    },
+    {
+     "id": "mario-kart-world",
+     "texte": "le jeu seul, si vous avez déjà la console"
+    },
+    {
+     "id": "switch-2-pokemon-pokopia",
+     "texte": "un autre pack, pour les amateurs de Pokémon"
+    }
+   ],
+   "verifier": [
+    "Le total console seule + jeu séparé, à comparer avec celui du pack.",
+    "La forme du jeu : cartouche ou code.",
+    "Pour un cadeau, prévoyez d’installer la console et le jeu la veille."
+   ],
+   "faq": [
+    {
+     "q": "Peut-on revendre le jeu du pack ?",
+     "a": "Pas s’il s’agit d’un code : il est lié au compte Nintendo qui l’active."
+    },
+    {
+     "q": "Faut-il un abonnement ?",
+     "a": "Non pour jouer seul ou à plusieurs sur la même console. Le jeu en ligne demande l’abonnement Nintendo Switch Online."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "dreame-x50-ultra": {
+   "resume": "Le Dreame X50 Ultra est un robot qui aspire et lave, avec une particularité : de petites pattes l’aident à franchir les seuils hauts. Sa station vide le bac, lave les serpillières à l’eau chaude et les sèche. Il convient surtout aux logements où un robot ordinaire reste bloqué.",
+   "pour": "Vous avez des seuils de porte ou des rails hauts, des animaux et peu de temps pour le ménage.",
+   "contre": "Votre logement est petit et de plain-pied : un modèle plus simple fera aussi bien.",
+   "forts": [
+    "Franchit jusqu’à 6 cm en deux marches, 4,2 cm au maximum en une seule fois.",
+    "Hauteur de 8,9 cm quand son capteur est rentré, pour passer sous les meubles.",
+    "Puissance d’aspiration annoncée à 20 000 Pa.",
+    "Station très complète, qui limite l’entretien."
+   ],
+   "limites": [
+    "Des tests indépendants le trouvent moins bon sur la poussière très fine et le long des bords.",
+    "Les taches incrustées demandent plusieurs passages.",
+    "La station prend de la place et utilise des consommables."
+   ],
+   "comparer": [
+    {
+     "id": "roborock-saros-10r",
+     "texte": "son concurrent direct, très bien noté sur les obstacles"
+    },
+    {
+     "id": "dreame-l40s-pro-ultra",
+     "texte": "un autre modèle de la marque, sans les pattes"
+    },
+    {
+     "id": "ecovacs-deebot-t90-pro-omni",
+     "texte": "l’alternative Ecovacs"
+    }
+   ],
+   "verifier": [
+    "La hauteur exacte de vos seuils, à mesurer avant tout.",
+    "L’espace pour la station : environ 34 cm de large et 59 cm de haut, plus la rampe.",
+    "Le coût des sacs, filtres et serpillières de rechange.",
+    "Le contenu de la version « Complete », vendue avec plus d’accessoires."
+   ],
+   "faq": [
+    {
+     "q": "Peut-il monter un escalier ?",
+     "a": "Non. Il franchit des seuils et de petites marches doubles, pas des marches d’escalier."
+    },
+    {
+     "q": "Faut-il encore nettoyer soi-même ?",
+     "a": "Oui, un peu : vider l’eau sale, remplir l’eau propre et nettoyer la station de temps en temps."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "apple-watch-series-12": {
+   "resume": "L’Apple Watch Series 12 apporte ce qui manquait à la génération précédente : une nouvelle puce et un suivi du cœur plus régulier. L’autonomie annoncée, elle, ne bouge pas. Elle vise ceux qui s’intéressent de près à leur forme.",
+   "pour": "Vous achetez votre première Apple Watch, ou la vôtre a plusieurs années.",
+   "contre": "Vous avez une Series 10 ou 11 qui marche bien, ou un téléphone Android.",
+   "forts": [
+    "Puce S11 et deux fois plus de mémoire que la Series 11.",
+    "Fréquence cardiaque mesurée toutes les 5 secondes dans la journée.",
+    "Nouvelle application qui estime si votre corps est prêt pour l’effort.",
+    "15 minutes de charge donnent jusqu’à 12 heures d’utilisation."
+   ],
+   "limites": [
+    "Toujours 24 heures d’autonomie annoncées : recharge presque quotidienne.",
+    "Même format que la Series 11.",
+    "Certaines fonctions audio et de santé varient selon la langue et le pays."
+   ],
+   "comparer": [
+    {
+     "id": "apple-watch-series-11",
+     "texte": "très proche, à choisir si l’écart de prix est net"
+    },
+    {
+     "id": "apple-watch-se-3",
+     "texte": "l’essentiel, sans électrocardiogramme"
+    },
+    {
+     "id": "apple-watch-ultra-4",
+     "texte": "deux fois plus d’autonomie, mais bien plus grosse"
+    }
+   ],
+   "verifier": [
+    "La taille, 42 ou 46 mm, et le tour de votre poignet.",
+    "GPS ou GPS + Cellular : la seconde demande un forfait compatible.",
+    "La compatibilité de votre iPhone."
+   ],
+   "faq": [
+    {
+     "q": "Series 11 ou Series 12 ?",
+     "a": "La Series 12 pour le sport et le suivi du cœur. Pour l’heure, les messages et les pas, la Series 11 suffit."
+    },
+    {
+     "q": "Est-ce un appareil médical ?",
+     "a": "Elle peut signaler une anomalie, mais elle ne remplace jamais un médecin."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "apple-watch-ultra-4": {
+   "resume": "L’Apple Watch Ultra 4 est la montre d’Apple pour l’outdoor : boîtier en titane, grand écran très lumineux et liaison par satellite. Son principal progrès est l’autonomie, qui passe à 50 heures annoncées.",
+   "pour": "Vous faites de la randonnée, du trail, de la plongée loisir ou de longues sorties loin du réseau.",
+   "contre": "Vous avez un petit poignet ou vous cherchez une montre discrète pour la ville.",
+   "forts": [
+    "Jusqu’à 50 heures d’autonomie, et 84 en mode économie d’énergie.",
+    "Boîtier de 49 mm en titane et verre saphir.",
+    "Étanche à 100 mètres, plongée loisir jusqu’à 40 mètres.",
+    "Fonctions par satellite pour prévenir les secours sans réseau."
+   ],
+   "limites": [
+    "Environ 63 g et 12 mm d’épaisseur : elle se sent au poignet.",
+    "Une seule taille.",
+    "Une montre de sport spécialisée tient souvent bien plus longtemps."
+   ],
+   "comparer": [
+    {
+     "id": "apple-watch-ultra-3",
+     "texte": "même boîtier et même écran, avec 42 heures d’autonomie"
+    },
+    {
+     "id": "apple-watch-series-12",
+     "texte": "plus fine et plus légère, pour tous les jours"
+    },
+    {
+     "id": "garmin-fenix-8",
+     "texte": "pour ceux qui privilégient l’autonomie et la cartographie"
+    }
+   ],
+   "verifier": [
+    "Le confort : essayez-la en magasin.",
+    "L’écart avec l’Ultra 3, qui garde l’essentiel.",
+    "Les conditions du service satellite dans les pays où vous allez."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il passer de l’Ultra 3 à l’Ultra 4 ?",
+     "a": "Seulement si les 8 heures d’autonomie en plus vous servent. L’écran, le boîtier et le satellite sont les mêmes."
+    },
+    {
+     "q": "Fonctionne-t-elle avec Android ?",
+     "a": "Non, il faut un iPhone compatible."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "marshall-emberton-3": {
+   "resume": "La Marshall Emberton III séduit par son allure d’ampli de guitare, mais elle a aussi un vrai atout pratique : plus de 32 heures d’autonomie annoncées. C’est une petite enceinte à poser au salon comme à glisser dans un sac.",
+   "pour": "Vous voulez une enceinte jolie, endurante et assez petite pour voyager.",
+   "contre": "Vous cherchez des graves puissants pour une fête : visez plus gros.",
+   "forts": [
+    "Plus de 32 heures d’autonomie, et 6 heures pour 20 minutes de charge.",
+    "Son stéréo diffusé tout autour de l’enceinte.",
+    "Étanche et protégée contre la poussière (IP67).",
+    "Microphone intégré pour les appels."
+   ],
+   "limites": [
+    "Réglages du son limités dans l’application.",
+    "0,67 kg : dense pour sa taille.",
+    "Pas de fonction batterie externe pour le téléphone."
+   ],
+   "comparer": [
+    {
+     "id": "jbl-flip-7",
+     "texte": "plus légère et plus tonique, avec moins d’autonomie"
+    },
+    {
+     "id": "bose-soundlink-flex-2",
+     "texte": "un autre modèle compact et résistant"
+    },
+    {
+     "id": "jbl-charge-6",
+     "texte": "plus puissante, et elle recharge un téléphone"
+    }
+   ],
+   "verifier": [
+    "La génération : Emberton, Emberton II et III se ressemblent beaucoup.",
+    "Les commandes : tout passe par un bouton multidirectionnel.",
+    "La couleur, qui fait souvent varier le tarif."
+   ],
+   "faq": [
+    {
+     "q": "Quelle différence avec l’Emberton II ?",
+     "a": "Un peu plus d’autonomie, un microphone et une connexion Bluetooth plus récente. Le son reste proche."
+    },
+    {
+     "q": "Peut-on l’utiliser à la plage ?",
+     "a": "Oui, elle résiste au sable et à une immersion d’un mètre pendant 30 minutes. Rincez-la ensuite à l’eau douce."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "ipad-air-13-m4": {
+   "resume": "L’iPad Air 13 pouces M4 offre le grand écran des iPad Pro sans aller jusqu’à leur niveau d’équipement. Il est à l’aise pour dessiner, annoter des documents ou travailler avec deux applications côte à côte.",
+   "pour": "Vous êtes étudiant, dessinateur ou enseignant, et la surface d’écran compte plus que la légèreté.",
+   "contre": "Vous lisez au lit ou vous voulez une tablette pour la famille : un 11 pouces est plus pratique.",
+   "forts": [
+    "Grand écran avec traitement antireflet et verre laminé.",
+    "Puce M4 et 12 Go de mémoire, compatible avec Apple Intelligence.",
+    "Accepte l’Apple Pencil Pro.",
+    "Stockage de 128 Go à 1 To."
+   ],
+   "limites": [
+    "Écran 60 Hz : le 120 Hz reste réservé aux iPad Pro.",
+    "616 g, sans compter la coque ou le clavier.",
+    "Le clavier et le stylet s’achètent à part et pèsent vite sur la facture."
+   ],
+   "comparer": [
+    {
+     "id": "ipad-air-11-m4",
+     "texte": "même puce, plus léger et plus maniable"
+    },
+    {
+     "id": "ipad-pro-13-m5",
+     "texte": "meilleur écran, pour un usage professionnel"
+    },
+    {
+     "id": "ipad-air-13-m3",
+     "texte": "la génération précédente"
+    },
+    {
+     "id": "ipad-a16",
+     "texte": "largement suffisant pour les vidéos et Internet"
+    }
+   ],
+   "verifier": [
+    "Le total avec le clavier et le stylet, à comparer avec un ordinateur portable.",
+    "Le bon stylet : Apple Pencil Pro ou USB-C, les anciens ne conviennent pas.",
+    "Wi-Fi ou 5G : la version 5G utilise une eSIM, sans carte physique."
+   ],
+   "faq": [
+    {
+     "q": "Peut-il remplacer un ordinateur ?",
+     "a": "Pour les cours, les courriers et le dessin, oui avec un clavier. Pour des logiciels professionnels précis, vérifiez d’abord qu’ils existent sur iPad."
+    },
+    {
+     "q": "M3 ou M4 ?",
+     "a": "Les deux sont très rapides. Prenez le M4 pour garder la tablette longtemps, le M3 si l’écart de prix est important."
+    }
+   ],
+   "redige_le": "2026-12-21"
   }
  }
 }
