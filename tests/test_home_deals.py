@@ -264,7 +264,7 @@ class HomeDealsTests(unittest.TestCase):
         self.assertIn("authorized=joinedIds.has(mid)", page)
         self.assertIn("return authorized", page)
         self.assertIn('pm-hp-card-unlinked', page)
-        self.assertIn("Programme non rejoint · lien affilié désactivé", page)
+        self.assertNotIn("Programme non rejoint", page)
         self.assertIn("const giftPriceIsCurrent=g=>", page)
         self.assertIn("g.image_verified!==true", page)
         self.assertIn("Consultez le prix chez le marchand", page)

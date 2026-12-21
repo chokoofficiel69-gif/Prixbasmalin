@@ -406,7 +406,9 @@ def product_page(p, sheets, period, guide=None, now=None):
     crumbs = [("Accueil", "/"), ("Où acheter", "/prix/"), (p["category_label"], f"/prix/{cat_slug}.html"), (p["name"], f"/prix/{p['id']}.html")]
     extra = (f'<meta name="pm-product-id" content="{e(p["id"])}">\n<script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>\n'
              f'<script type="application/ld+json">{json.dumps(product_ld(p, now=now), ensure_ascii=False)}</script>\n')
-    return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra)
+    # Fiche sans conseils rédigés = simple liste de liens : hors index Google (refus AdSense « contenu à faible valeur »,
+    # accord du propriétaire le 21/12/2026). Elle redevient indexable dès que ses conseils existent dans data/ai-guides.json.
+    return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra, noindex=not guide)
 
 # Boutiques partenaires par catégorie (programmes Awin rejoints) : lien affilié vers la boutique officielle, sans prix.
 CATEGORY_PARTNERS = {
@@ -429,7 +431,7 @@ GENERIC_LABELS = {"cuisine": "Cuisine high-tech", "casque-vr": "Casques VR", "co
                   "accessoire-ps5-jeu": "Jeux PS5", "casque": "Casques audio"}
 
 
-MIN_INDEXABLE_CATEGORY_ITEMS = 3
+MIN_INDEXABLE_CATEGORY_ITEMS = 8
 
 
 def category_page(cat, label, items):
@@ -448,8 +450,8 @@ def category_page(cat, label, items):
 <p>{len(items)} produits, avec pour chacun les boutiques en ligne où le trouver. Le prix et la disponibilité sont affichés par chaque marchand.</p>
 <div class="grid pm-cards">{''.join(product_card(s) for s in items)}</div></section>
 {category_partners_html(cat)}<p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous.</p>{ART_SCRIPT}"""
-    # Catégorie d'une ou deux fiches : page trop mince pour l'index Google (refus AdSense « contenu à faible valeur »).
-    # Elle reste accessible et suivie (follow) ; les fiches produits restent indexables.
+    # Catégorie de moins de MIN_INDEXABLE_CATEGORY_ITEMS fiches : page trop mince pour l'index Google (refus AdSense « contenu à faible valeur »).
+    # Elle reste accessible et suivie (follow).
     thin = len(items) < MIN_INDEXABLE_CATEGORY_ITEMS
     return slug, layout(title, description, f"/prix/{slug}.html", body, [("Accueil", "/"), ("Où acheter", "/prix/"), (label, f"/prix/{slug}.html")], noindex=thin)
 

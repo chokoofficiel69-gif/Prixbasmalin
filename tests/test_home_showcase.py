@@ -92,7 +92,8 @@ class HomeShowcaseTests(unittest.TestCase):
             "url": url, "program_joined": False,
         }, "2026-11-26")
         self.assertIn("24,50", card)
-        self.assertIn("Programme non rejoint", card)
+        self.assertIn("À retrouver sur le site du marchand", card)
+        self.assertNotIn("Programme non rejoint", card)
         self.assertIn("Flux · à confirmer", card)
         self.assertNotIn("href=", card)
         self.assertNotIn(url, card)
@@ -164,7 +165,6 @@ class HomeShowcaseTests(unittest.TestCase):
             'age>72*60*60*1000',
             'giftRail.innerHTML=rotated.map(g=>giftCard(g,joinedIds)).join("")',
             "pm-hp-card-unlinked",
-            "Programme non rejoint · lien affilié désactivé",
         ):
             self.assertIn(marker, text)
         self.assertNotIn('giftRail.innerHTML=rotated.map(giftCard).join("")', text)
