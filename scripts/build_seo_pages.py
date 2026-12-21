@@ -32,6 +32,7 @@ AMAZON_TAG = "prixbasmalin2-21"
 SHEETS = ROOT / "data" / "fiches-produits.json"
 DEALS = ROOT / "data" / "home-deals.json"
 AI_GUIDES = ROOT / "data" / "ai-guides.json"
+EDITORIAL = ROOT / "data" / "fiches-redigees.json"
 
 
 def load_ai_guides():
@@ -39,6 +40,26 @@ def load_ai_guides():
     if not AI_GUIDES.exists():
         return {}
     return json.loads(AI_GUIDES.read_text(encoding="utf-8")).get("products", {})
+
+
+def load_editorial():
+    """Fiches rédigées produit par produit (sans prix). Elles seules rendent une fiche indexable."""
+    if not EDITORIAL.exists():
+        return {}
+    return json.loads(EDITORIAL.read_text(encoding="utf-8")).get("products", {})
+
+
+def editorial_html(p, g, sheets):
+    names = {s["id"]: s["name"] for s in sheets}
+    ul = lambda items: "<ul>" + "".join(f"<li>{i}</li>" for i in items) + "</ul>"  # noqa: E731
+    compare = [f'<a href="/prix/{e(c["id"])}.html">{e(names[c["id"]])}</a> : {e(c["texte"])}.' for c in g["comparer"] if c["id"] in names]
+    return (f'<section class="panel" id="notre-fiche"><h2>{e(p["name"])} : l’essentiel</h2><p>{e(g["resume"])}</p>'
+            f'<h3>Pour qui ?</h3><p>{e(g["pour"])}</p><h3>À éviter si…</h3><p>{e(g["contre"])}</p>'
+            f'<h3>Points forts</h3>{ul(map(e, g["forts"]))}<h3>Points faibles</h3>{ul(map(e, g["limites"]))}'
+            + (f'<h3>À comparer avec</h3>{ul(compare)}' if compare else "")
+            + f'<h3>À vérifier avant d’acheter</h3>{ul(map(e, g["verifier"]))}'
+            f'<p class="source" style="color:#6b7280">Fiche du {date_fr(g["redige_le"])}, rédigée avec l’aide d’une IA à partir des caractéristiques '
+            'publiées par les fabricants. Nous n’avons pas testé ce produit nous-mêmes.</p></section>')
 
 
 def ai_guide_html(g):
@@ -352,7 +373,7 @@ def similar_products(p, sheets, limit=8):
     return picks
 
 
-def product_page(p, sheets, period, guide=None, now=None):
+def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     """Fiche « où acheter » : aucun prix, aucun historique, aucune alerte (conformité Amazon Partenaires, 15/12/2026)."""
     q = query_for(p)
     seen, merchants = set(), []
@@ -379,7 +400,10 @@ def product_page(p, sheets, period, guide=None, now=None):
         ("Quel est le prix ?",
          "Le prix et la disponibilité sont ceux affichés par le marchand au moment de l’achat : ouvrez le lien de la boutique pour les voir."),
     ]
-    if guide:
+    if editorial:
+        faq = [(f["q"], f["a"]) for f in editorial["faq"]]
+        description = fit_description(f"{p['name']} : pour qui, points forts, points faibles, ce qu’il faut vérifier avant d’acheter et les boutiques où le trouver.")
+    elif guide:
         faq += [(f["q"], f["a"]) for f in guide["faq"]]
     faq_html = "".join(f"<dt>{e(qq)}</dt><dd>{e(a)}</dd>" for qq, a in faq)
     faq_ld = {"@context": "https://schema.org", "@type": "FAQPage",
@@ -394,11 +418,11 @@ def product_page(p, sheets, period, guide=None, now=None):
 {credit}<a class="cta pm-btn pm-btn-amazon pm-btn-block" href="{e(amz_url)}" target="_blank" rel="sponsored nofollow noopener">{amz_label}</a>
 <a class="cta pm-btn pm-btn-compare pm-btn-block" href="#boutiques">Voir les autres boutiques</a>
 </article>
-<section class="panel" id="boutiques"><h2>Boutiques en ligne pour {e(p['name'])}</h2>
+{editorial_html(p, editorial, sheets) if editorial else ""}<section class="panel" id="boutiques"><h2>Boutiques en ligne pour {e(p['name'])}</h2>
 <table><thead><tr><th>Marchand</th><th><span style="position:absolute;left:-9999px">Lien</span></th></tr></thead><tbody>{''.join(rows)}</tbody></table>
 <p class="source" style="color:#6b7280">Les liens ouvrent la recherche du produit chez le marchand ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison sur son site.</p>
 </section>
-{category_partners_html(p["category"])}{ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
+{category_partners_html(p["category"])}{"" if editorial else ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
 {f'<section class="panel"><h2>Autres {e(p["category_label"].lower())}</h2><div class="grid pm-cards">{"".join(product_card(s) for s in similar)}</div><p><a href="/prix/{cat_slug}.html">Tous les {e(p["category_label"].lower())} →</a></p></section>' if similar else f'<p class="source"><a href="/prix/{cat_slug}.html">{e(p["category_label"])} →</a> · <a href="/prix/#toutes-les-fiches">Toutes les fiches</a></p>'}
 <p class="source">À lire : <a href="/guide-payer-moins-cher-en-ligne.html">10 astuces pour payer moins cher</a> · <a href="/guides.html">tous nos guides</a></p>
 <p class="source">Prix Bas Malin peut percevoir une commission sur les liens affiliés, sans surcoût pour vous. En tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises.</p>
@@ -406,9 +430,10 @@ def product_page(p, sheets, period, guide=None, now=None):
     crumbs = [("Accueil", "/"), ("Où acheter", "/prix/"), (p["category_label"], f"/prix/{cat_slug}.html"), (p["name"], f"/prix/{p['id']}.html")]
     extra = (f'<meta name="pm-product-id" content="{e(p["id"])}">\n<script type="application/ld+json">{json.dumps(faq_ld, ensure_ascii=False)}</script>\n'
              f'<script type="application/ld+json">{json.dumps(product_ld(p, now=now), ensure_ascii=False)}</script>\n')
-    # Fiche sans conseils rédigés = simple liste de liens : hors index Google (refus AdSense « contenu à faible valeur »,
-    # accord du propriétaire le 21/12/2026). Elle redevient indexable dès que ses conseils existent dans data/ai-guides.json.
-    return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra, noindex=not guide)
+    # Fiche sans texte propre au produit = simple liste de liens : hors index Google (refus AdSense « contenu à faible valeur »,
+    # accord du propriétaire le 21/12/2026). Elle redevient indexable dès que sa fiche existe dans data/fiches-redigees.json
+    # (les conseils génériques de data/ai-guides.json ne suffisent pas).
+    return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra, noindex=not editorial)
 
 # Boutiques partenaires par catégorie (programmes Awin rejoints) : lien affilié vers la boutique officielle, sans prix.
 CATEGORY_PARTNERS = {
@@ -798,9 +823,10 @@ def build():
     deals = json.loads(DEALS.read_text(encoding="utf-8")) if DEALS.exists() else {"gifts": []}
     joined_ids = load_joined_ids()
     ai_guides = load_ai_guides()
+    editorial = load_editorial()
     files = {}
     for p in sheets:
-        files[f"prix/{p['id']}.html"] = product_page(p, sheets, period, ai_guides.get(p["id"]))
+        files[f"prix/{p['id']}.html"] = product_page(p, sheets, period, ai_guides.get(p["id"]), editorial=editorial.get(p["id"]))
     groups = []
     for cat in dict.fromkeys(s["category"] for s in sheets):
         items = [s for s in sheets if s["category"] == cat]
