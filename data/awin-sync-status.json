@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-20T10:25:37.438Z",
+  "fetched_at": "2026-12-21T11:16:16.318Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 31,
+  "joined_advertisers_checked": 32,
   "pending_advertisers_detected": 23,
   "joined_advertisers": [
     {
@@ -130,27 +130,31 @@
       "name": "Mibro FR"
     },
     {
+      "id": "132324",
+      "name": "Zenvy"
+    },
+    {
       "id": "132460",
       "name": "BESHAP (FR)"
     }
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 31,
+    "joined_advertisers_checked": 32,
     "pending_advertisers_detected": 23,
     "additional_authorized_offers_imported": 25000,
-    "products": 22625,
+    "products": 22632,
     "merchant_offers": 25000,
     "merchants": 21,
-    "brands": 442,
-    "products_with_gtin": 17022,
-    "products_with_mpn": 14338,
-    "products_with_brand_mpn": 14333,
+    "brands": 418,
+    "products_with_gtin": 17014,
+    "products_with_mpn": 13946,
+    "products_with_brand_mpn": 13941,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 15959,
-    "offers_with_availability": 17411,
+    "offers_with_shipping": 15969,
+    "offers_with_availability": 17420,
     "offers_with_tax_included": 0,
-    "products_other_category": 40,
+    "products_other_category": 39,
     "offers_fresh_last_48h": 0,
     "offers_missing_timestamp": 25000,
     "offers_stale": 0,
