@@ -250,6 +250,8 @@ CSS = """<style id="pm-showcase-style">
 .pmx-hero-mobile-copy{position:absolute!important;width:1px;height:1px;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
 .pmx-hero-banner .pmx-cta{position:absolute;z-index:3;left:50%;bottom:3.5%;transform:translateX(-50%);flex-wrap:nowrap;white-space:nowrap;line-height:1}
 .pmx-hero-banner .pmx-btn{min-height:42px;padding:0 16px;font-size:13px}
+/* L'image de la bannière contient déjà ces atouts : sur grand écran, le bloc se superposait au titre. */
+@media(min-width:561px){.pmx-hero-banner .pmx-trust{display:none}}
 @media(min-width:561px) and (max-width:860px){.pmx-hero-banner .pmx-cta{bottom:2.5%}.pmx-hero-banner .pmx-btn{min-height:38px;padding:0 13px;font-size:12px}}
 @media(max-width:560px){
  .pmx-hero-banner{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(108px,.92fr);grid-template-areas:"copy art" "cta cta" "trust trust";align-items:center;gap:0 9px;padding:14px;border:1px solid var(--line);border-radius:16px;background:radial-gradient(ellipse at 82% 28%,#4a210f 0,transparent 58%),linear-gradient(125deg,#0b1018,#111014)}
@@ -408,7 +410,7 @@ def partner_card(p, day):
         badge = "Partenaire"
     else:
         media = f'<div class="pmx-ph">{image}</div>'
-        action = '<small>Programme non rejoint · lien affilié désactivé</small>'
+        action = '<small>À retrouver sur le site du marchand</small>'
         badge = "Flux · à confirmer"
     return (f'<article class="pmx-card pmx-pick"><span class="pmx-badge">{badge}</span>{media}'
             f'<h3>{e(p["name"])}</h3><small>{e(merchant)}</small><strong>{seo.euro(p["price"])}</strong>'
@@ -453,7 +455,7 @@ def partner_section():
     if len(picks) < 3:
         return ""
     return (f'<section class="pmx-sec" aria-labelledby="pmx-picks-t"><div class="pmx-head"><h2 id="pmx-picks-t">⭐ Coups de cœur <span>marchands</span></h2>'
-            f'<a href="/boutiques-partenaires.html">Nos boutiques partenaires →</a><small>Photos et prix issus des flux marchands (mis à jour le {seo.date_fr(day)} ; prix à confirmer). Liens affiliés activés uniquement pour les programmes rejoints.</small></div>'
+            f'<a href="/boutiques-partenaires.html">Nos boutiques partenaires →</a><small>Photos et prix issus des flux marchands (mis à jour le {seo.date_fr(day)} ; prix à confirmer). Les boutons « Voir l’offre » sont des liens partenaires, sans surcoût pour vous.</small></div>'
             f'<div class="pmx-rail pmx-offers">{"".join(partner_card(p, day) for p in picks)}</div></section>')
 
 

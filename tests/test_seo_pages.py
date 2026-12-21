@@ -54,7 +54,11 @@ class SeoPagesTests(unittest.TestCase):
 
     def test_sitemap_and_robots_list_seo_pages(self):
         sitemap = (ROOT / "sitemap.xml").read_text(encoding="utf-8")
-        self.assertIn("<loc>https://prixbasmalin.fr/prix/airpods-4.html</loc><lastmod>", sitemap)
+        guides = json.loads((ROOT / "data" / "ai-guides.json").read_text(encoding="utf-8")).get("products", {})
+        for product in json.loads((ROOT / "data" / "fiches-produits.json").read_text(encoding="utf-8"))["products"]:
+            # Une fiche sans conseils rédigés est en noindex, donc hors sitemap (refus AdSense « faible valeur »).
+            page = (ROOT / "prix" / f"{product['id']}.html").read_text(encoding="utf-8")
+            self.assertEqual("noindex" in page, product["id"] not in guides, product["id"])
         self.assertIn("<loc>https://prixbasmalin.fr/idees-cadeaux/</loc>", sitemap)
         self.assertIn("https://prixbasmalin.fr/guide-black-friday-2026.html", (ROOT / "sitemap.txt").read_text(encoding="utf-8"))
         robots = (ROOT / "robots.txt").read_text(encoding="utf-8")

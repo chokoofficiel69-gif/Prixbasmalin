@@ -26,7 +26,7 @@ class IndexNowTest(unittest.TestCase):
         self.assertEqual(p["keyLocation"], f"https://prixbasmalin.fr/{ix.KEY}.txt")
 
     def test_real_sitemap_parses(self):
-        self.assertGreater(len(ix.urls_from_sitemap((ROOT / "sitemap.xml").read_text())), 50)
+        self.assertGreater(len(ix.urls_from_sitemap((ROOT / "sitemap.xml").read_text())), 30)
 
 
 if __name__ == "__main__":
