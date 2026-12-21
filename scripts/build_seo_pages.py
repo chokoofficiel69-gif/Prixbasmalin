@@ -42,6 +42,13 @@ def load_ai_guides():
     return json.loads(AI_GUIDES.read_text(encoding="utf-8")).get("products", {})
 
 
+# Fiches qui ont reçu des clics Google (Search Console, 22/11 au 19/12/2026) : toujours indexables.
+KEEP_INDEXED = {
+    "galaxy-s26-ultra", "galaxy-s26", "dyson-v15-detect-absolute", "sony-wh-1000xm6", "xbox-series-x", "airpods-5",
+    "switch-2-mario-kart", "dreame-x50-ultra", "apple-watch-series-12", "apple-watch-ultra-4", "marshall-emberton-3", "ipad-air-13-m4",
+}
+
+
 def load_editorial():
     """Fiches rédigées produit par produit (sans prix). Elles seules rendent une fiche indexable."""
     if not EDITORIAL.exists():
@@ -433,7 +440,7 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     # Fiche sans texte propre au produit = simple liste de liens : hors index Google (refus AdSense « contenu à faible valeur »,
     # accord du propriétaire le 21/12/2026). Elle redevient indexable dès que sa fiche existe dans data/fiches-redigees.json
     # (les conseils génériques de data/ai-guides.json ne suffisent pas).
-    return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra, noindex=not editorial)
+    return layout(title, description, f"/prix/{p['id']}.html", body, crumbs, extra, noindex=not editorial and p["id"] not in KEEP_INDEXED)
 
 # Boutiques partenaires par catégorie (programmes Awin rejoints) : lien affilié vers la boutique officielle, sans prix.
 CATEGORY_PARTNERS = {
