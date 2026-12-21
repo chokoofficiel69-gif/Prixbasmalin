@@ -43,11 +43,13 @@ class AmazonComplianceTests(unittest.TestCase):
             self.assertFalse((ROOT / name).exists(), name)
         index = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertNotIn('data-nav="alerts"', index)
-        self.assertIn("return; // alertes prix retirées", (ROOT / "js" / "prix-malin-auth.js").read_text(encoding="utf-8"))
+        self.assertNotIn("alert", (ROOT / "js" / "prix-malin-auth.js").read_text(encoding="utf-8").lower())
+        self.assertNotIn("historique", visible_text(ROOT / "index.html").lower())
         catalogue = (ROOT / "catalogue.html").read_text(encoding="utf-8")
         self.assertNotIn("card.append(alertButton", catalogue)
         self.assertNotIn("document.body.append(pmGlobalAlert)", catalogue)
         self.assertIn("const historyLink=null;", catalogue)
+        self.assertNotIn('data-pm-nav="alerts"', catalogue)
         for word in ("Mes alertes prix", "pmOpenAlert(", "Historique des prix", "alerte de prix"):
             self.assertNotIn(word, catalogue)
         for word in ("alertes de prix", "alertes pour suivre", "Historique des prix"):
