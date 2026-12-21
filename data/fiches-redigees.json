@@ -1,0 +1,889 @@
+{
+ "updated_at": "2026-12-21",
+ "products": {
+  "ps5-slim": {
+   "resume": "La PS5 Slim avec lecteur est la version la plus polyvalente de la gamme : elle lit les jeux PS5 et PS4 sur disque, les Blu-ray et les DVD, et télécharge aussi les jeux du PlayStation Store. Son vrai avantage se voit dans la durée, car un jeu sur disque peut s’acheter d’occasion, se prêter et se revendre.",
+   "pour": "Vous achetez des jeux d’occasion, vous avez déjà des jeux PS4 sur disque, ou la console servira aussi de lecteur Blu-ray 4K au salon.",
+   "contre": "Vous ne jouez qu’à des jeux téléchargés ou gratuits : le lecteur ne vous servira jamais.",
+   "forts": [
+    "SSD de 1 To et rétrocompatibilité avec la grande majorité des jeux PS4.",
+    "Lecteur de disques amovible, plus simple à remplacer que sur la première PS5.",
+    "Emplacement interne pour ajouter un SSD M.2 et agrandir le stockage."
+   ],
+   "limites": [
+    "Le socle pour la poser à la verticale est vendu séparément.",
+    "L’espace réellement disponible est inférieur à 1 To, car le système en occupe une partie : quelques gros jeux suffisent à le remplir."
+   ],
+   "comparer": [
+    {
+     "id": "ps5-slim-digital",
+     "texte": "même puissance, sans lecteur, pour ceux qui n’achètent qu’en téléchargement"
+    },
+    {
+     "id": "ps5-pro",
+     "texte": "plus puissante, utile surtout avec une bonne télé 4K"
+    }
+   ],
+   "verifier": [
+    "Le nom exact : « PS5 » ou « édition standard » avec lecteur, et non « édition numérique ».",
+    "Le contenu du pack : un jeu fourni en code de téléchargement ne se revend pas.",
+    "Pour une console reconditionnée, la présence de la manette, des câbles et la durée de garantie."
+   ],
+   "faq": [
+    {
+     "q": "La PS5 Slim est-elle moins puissante que la première PS5 ?",
+     "a": "Non. Elle est plus compacte et plus légère, mais les jeux tournent de la même façon."
+    },
+    {
+     "q": "Peut-on lire les jeux PS4 sur disque ?",
+     "a": "Oui, la quasi-totalité des jeux PS4 fonctionne. Les jeux PS3, PS2 et PS1 sur disque ne sont pas lus."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "ps5-slim-digital": {
+   "resume": "La PS5 Édition numérique fait tourner exactement les mêmes jeux que la version avec lecteur, mais tout passe par le téléchargement. Elle coûte souvent moins cher à l’achat ; en contrepartie, vous dépendez du PlayStation Store et vous ne pouvez ni revendre ni prêter vos jeux.",
+   "pour": "Vous jouez surtout à des jeux gratuits ou en abonnement, ou vous achetez déjà tout en téléchargement et votre connexion est rapide.",
+   "contre": "Vous avez une collection de jeux PS4 sur disque ou vous comptez sur l’occasion pour payer vos jeux moins cher.",
+   "forts": [
+    "Mêmes performances que la PS5 Slim avec lecteur.",
+    "Un lecteur de disques officiel peut être ajouté plus tard ; il est vendu séparément.",
+    "Stockage extensible avec un SSD M.2 interne."
+   ],
+   "limites": [
+    "Selon la version, le SSD fait 1 To ou 825 Go : les modèles récents (série CFI-2100) sont passés à 825 Go.",
+    "Une connexion Internet est nécessaire pour associer le lecteur de disques lors de son installation."
+   ],
+   "comparer": [
+    {
+     "id": "ps5-slim",
+     "texte": "le lecteur est déjà inclus : comparez avec le coût console + lecteur vendu à part"
+    },
+    {
+     "id": "ps5-pro",
+     "texte": "elle non plus n’a pas de lecteur, mais elle a plus de puissance et 2 To"
+    }
+   ],
+   "verifier": [
+    "La capacité indiquée : 1 To ou 825 Go, les deux circulent sous un nom presque identique.",
+    "Le total console + lecteur, si vous pensez ajouter le lecteur un jour.",
+    "Le débit de votre connexion : un gros jeu dépasse facilement 100 Go."
+   ],
+   "faq": [
+    {
+     "q": "Peut-on mettre un disque dans cette PS5 ?",
+     "a": "Pas d’origine. Il faut acheter le lecteur officiel compatible avec les modèles Slim et le fixer sur la console."
+    },
+    {
+     "q": "825 Go ou 1 To, est-ce gênant ?",
+     "a": "C’est à peu près la place d’un ou deux gros jeux. Si vous en gardez beaucoup installés, préférez 1 To ou prévoyez un SSD M.2."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "ps5-pro": {
+   "resume": "La PS5 Pro s’adresse aux joueurs exigeants déjà équipés d’une bonne télé 4K. Elle ne donne pas accès à des jeux différents : elle affiche mieux les mêmes jeux, avec une image plus nette et une fréquence plus stable sur les titres optimisés.",
+   "pour": "Vous jouez beaucoup, sur un téléviseur 4K compatible 120 Hz, et vous voyez la différence entre un mode « qualité » et un mode « performance ».",
+   "contre": "Vous jouez sur une télé Full HD ou de temps en temps : la PS5 Slim suffit largement.",
+   "forts": [
+    "Partie graphique nettement renforcée et technologie d’agrandissement d’image PSSR.",
+    "SSD de 2 To, le plus grand de la gamme.",
+    "Compatible avec les jeux PS5 et PS4 et avec les accessoires PS5."
+   ],
+   "limites": [
+    "Aucun lecteur de disques inclus : il s’achète à part.",
+    "Le socle vertical est aussi vendu séparément.",
+    "Le gain dépend de chaque jeu ; certains changent très peu."
+   ],
+   "comparer": [
+    {
+     "id": "ps5-slim",
+     "texte": "le choix raisonnable pour la plupart des joueurs, avec lecteur inclus"
+    },
+    {
+     "id": "ps5-slim-digital",
+     "texte": "la porte d’entrée si vous ne jouez qu’en téléchargement"
+    }
+   ],
+   "verifier": [
+    "Le coût du lecteur si vous avez des jeux sur disque.",
+    "La compatibilité de votre télé : 4K, HDMI 2.1 et 120 Hz pour en profiter pleinement.",
+    "La liste des jeux que vous possédez ayant reçu une mise à jour « PS5 Pro »."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il remplacer une PS5 par une PS5 Pro ?",
+     "a": "Seulement si vous avez une télé 4K récente et que vous jouez souvent à des titres optimisés. Sinon, la différence se remarque peu."
+    },
+    {
+     "q": "Y a-t-il des jeux réservés à la PS5 Pro ?",
+     "a": "Non, les jeux PS5 sont prévus pour toutes les PS5."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "switch-2": {
+   "resume": "La Switch 2 garde le principe de la Switch, portable et reliée à la télé, avec un écran plus grand, une image jusqu’à la 4K sur le téléviseur et beaucoup plus de puissance. C’est la console à choisir pour jouer aux nouveautés Nintendo, dont certaines ne sortent que sur elle.",
+   "pour": "Vous voulez les nouveaux jeux Nintendo, ou vous avez une ancienne Switch qui peine sur les jeux récents.",
+   "contre": "Vous cherchez une petite console légère pour un jeune enfant, ou vous jouez seulement à des jeux de la première Switch.",
+   "forts": [
+    "Écran LCD de 7,9 pouces en Full HD, jusqu’à 120 Hz.",
+    "256 Go de stockage, soit huit fois la Switch d’origine.",
+    "Lit la plupart des jeux de la première Switch, sur cartouche ou téléchargés.",
+    "Sortie 4K à 60 images par seconde maximum une fois dans son socle."
+   ],
+   "limites": [
+    "Seules les cartes microSD Express permettent d’ajouter de l’espace pour les jeux : vos anciennes microSD ne conviennent pas.",
+    "Autonomie annoncée d’environ 2 à 6,5 heures selon le jeu.",
+    "L’écran est un LCD, pas un OLED."
+   ],
+   "comparer": [
+    {
+     "id": "switch-2-mario-kart",
+     "texte": "le pack avec Mario Kart World, intéressant si vous vouliez déjà le jeu"
+    },
+    {
+     "id": "switch-oled",
+     "texte": "l’ancienne génération, avec un très bel écran OLED"
+    },
+    {
+     "id": "switch-lite",
+     "texte": "la plus petite, uniquement portable"
+    }
+   ],
+   "verifier": [
+    "Que l’annonce concerne bien la « Switch 2 » et pas une Switch OLED.",
+    "Dans un pack, si le jeu est une cartouche ou un code à télécharger.",
+    "La mention « microSD Express » sur toute carte mémoire ajoutée au panier."
+   ],
+   "faq": [
+    {
+     "q": "Mes jeux Switch marchent-ils sur la Switch 2 ?",
+     "a": "La plupart, oui. Quelques titres ont des limites : Nintendo publie la liste de compatibilité sur son site."
+    },
+    {
+     "q": "Peut-on réutiliser les anciens Joy-Con ?",
+     "a": "Oui, sans fil, pour de nombreux jeux. En revanche ils ne se fixent pas sur les côtés de la Switch 2."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "switch-oled": {
+   "resume": "La Switch OLED est la version la plus agréable de la première génération pour jouer en mode portable. La puissance ne change pas par rapport à la Switch classique : ce que vous payez en plus, c’est l’écran, le pied et la finition.",
+   "pour": "Vous jouez surtout dans les mains, et le catalogue de la première Switch vous suffit.",
+   "contre": "Vous jouez presque toujours sur la télé : l’image y est la même que sur une Switch classique.",
+   "forts": [
+    "Écran OLED de 7 pouces, contrasté et bien plus vif que le LCD de la Switch d’origine.",
+    "64 Go de stockage, extensible avec une carte microSD ordinaire.",
+    "Pied large et réglable, et prise réseau filaire sur le socle."
+   ],
+   "limites": [
+    "Elle ne lit pas les jeux exclusifs à la Switch 2.",
+    "Sortie télé limitée au Full HD.",
+    "Les performances sont identiques à celles de la Switch classique."
+   ],
+   "comparer": [
+    {
+     "id": "switch-2",
+     "texte": "plus puissante et tournée vers les nouveautés"
+    },
+    {
+     "id": "switch",
+     "texte": "mêmes jeux, écran plus petit"
+    },
+    {
+     "id": "switch-lite",
+     "texte": "plus compacte, mais sans la télé"
+    }
+   ],
+   "verifier": [
+    "Que le socle télé et les deux Joy-Con sont bien fournis, surtout d’occasion.",
+    "L’état de l’écran sur un modèle reconditionné.",
+    "La marque des jeux visés : un jeu « Nintendo Switch 2 » ne fonctionnera pas."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il encore acheter une Switch OLED ?",
+     "a": "Oui si vous visez les jeux déjà sortis sur Switch et trouvez une offre nettement sous la Switch 2. Pour les nouveautés à venir, la Switch 2 est plus sûre."
+    },
+    {
+     "q": "L’écran OLED peut-il marquer ?",
+     "a": "Le risque existe avec une image fixe laissée très longtemps. En usage normal, avec la mise en veille active, il reste faible."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "switch-lite": {
+   "resume": "La Switch Lite est une console uniquement portable. Plus petite et plus légère que les autres Switch, elle convient bien aux enfants et aux trajets, à condition d’accepter qu’elle ne se branche jamais sur une télé.",
+   "pour": "Un premier appareil pour un enfant, ou une deuxième console pour les transports.",
+   "contre": "Vous voulez jouer en famille sur la télé : aucun accessoire officiel ne le permet.",
+   "forts": [
+    "Écran de 5,5 pouces dans un format qui tient dans un petit sac.",
+    "Commandes intégrées au boîtier, avec une vraie croix directionnelle.",
+    "Lit les jeux Switch prévus pour le mode portable."
+   ],
+   "limites": [
+    "Pas de sortie télé.",
+    "Les manettes ne se détachent pas : certains jeux de mouvement demandent des Joy-Con en plus.",
+    "32 Go de stockage seulement : prévoyez une carte microSD."
+   ],
+   "comparer": [
+    {
+     "id": "switch",
+     "texte": "se branche sur la télé et se joue à deux avec ses Joy-Con"
+    },
+    {
+     "id": "switch-oled",
+     "texte": "plus grand écran, plus confortable à la maison"
+    },
+    {
+     "id": "switch-2",
+     "texte": "pour les nouveaux jeux"
+    }
+   ],
+   "verifier": [
+    "Sur la boîte du jeu, l’icône « mode portable » : c’est elle qui garantit la compatibilité.",
+    "L’état des joysticks sur un modèle d’occasion, car ils font partie du boîtier.",
+    "Le coût d’une carte microSD et d’une housse, presque indispensables."
+   ],
+   "faq": [
+    {
+     "q": "Peut-on brancher la Switch Lite à la télé ?",
+     "a": "Non. Elle n’envoie pas d’image vers un téléviseur, même avec le socle d’une autre Switch."
+    },
+    {
+     "q": "Peut-on jouer à plusieurs ?",
+     "a": "Oui, en réseau local avec plusieurs consoles, en ligne, ou en ajoutant des manettes sans fil sur le petit écran."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "iphone-17": {
+   "resume": "L’iPhone 17 a comblé le principal défaut des iPhone « classiques » : il reçoit enfin un écran fluide 120 Hz, jusque-là réservé aux modèles Pro. Avec 256 Go dès la version de base, c’est un iPhone équilibré à garder plusieurs années.",
+   "pour": "Vous venez d’un iPhone 13 ou plus ancien et vous voulez un téléphone complet sans payer un modèle Pro.",
+   "contre": "Vous photographiez souvent de loin : il n’a pas de véritable téléobjectif séparé.",
+   "forts": [
+    "Écran de 6,3 pouces à 120 Hz, avec affichage toujours actif.",
+    "256 Go de stockage de départ.",
+    "Deux capteurs arrière de 48 Mpx et une caméra avant qui recadre toute seule les selfies de groupe.",
+    "Puce A19, compatible avec Apple Intelligence."
+   ],
+   "limites": [
+    "Pas de zoom optique au-delà de 2x.",
+    "Le port USB-C reste limité en vitesse de transfert."
+   ],
+   "comparer": [
+    {
+     "id": "iphone-17-pro",
+     "texte": "pour le téléobjectif et la vidéo avancée"
+    },
+    {
+     "id": "iphone-16",
+     "texte": "même famille, écran 60 Hz, à prendre si l’écart de prix est net"
+    },
+    {
+     "id": "iphone-17e",
+     "texte": "la version simplifiée"
+    }
+   ],
+   "verifier": [
+    "La capacité et la couleur exactes de la référence.",
+    "L’origine : certains modèles importés n’ont pas de tiroir pour carte SIM physique.",
+    "La mention « neuf » ou « reconditionné », et qui assure la garantie."
+   ],
+   "faq": [
+    {
+     "q": "Quelle différence avec l’iPhone 16 ?",
+     "a": "Surtout l’écran : plus grand, plus lumineux et 120 Hz. L’iPhone 17 double aussi le stockage de départ et améliore l’ultra grand-angle."
+    },
+    {
+     "q": "Le chargeur est-il fourni ?",
+     "a": "Non, seulement le câble USB-C. Un chargeur USB-C que vous avez déjà peut convenir."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "iphone-16": {
+   "resume": "L’iPhone 16 reste un téléphone rapide et complet, compatible avec Apple Intelligence. Son point faible face à la génération suivante est son écran 60 Hz ; son intérêt dépend donc directement de l’écart de prix avec l’iPhone 17.",
+   "pour": "Vous voulez un iPhone récent pour les photos de tous les jours et vous le trouvez nettement moins cher que l’iPhone 17.",
+   "contre": "Vous avez déjà connu un écran 120 Hz : le retour à 60 Hz se remarque.",
+   "forts": [
+    "Puce A18 et 8 Go de mémoire, compatible avec Apple Intelligence.",
+    "Photo de 48 Mpx et ultra grand-angle capable de faire de la macro.",
+    "Bouton Action et commande de l’appareil photo sur la tranche."
+   ],
+   "limites": [
+    "Écran 60 Hz.",
+    "128 Go de stockage de départ, vite justes si vous filmez beaucoup.",
+    "Pas de téléobjectif."
+   ],
+   "comparer": [
+    {
+     "id": "iphone-17",
+     "texte": "écran 120 Hz et 256 Go de base"
+    },
+    {
+     "id": "iphone-16e",
+     "texte": "moins complet, un seul appareil photo"
+    },
+    {
+     "id": "iphone-15",
+     "texte": "plus ancien et sans Apple Intelligence"
+    }
+   ],
+   "verifier": [
+    "L’écart avec l’iPhone 17 à stockage égal : comparez 256 Go avec 256 Go.",
+    "L’état de la batterie, en pourcentage, sur un reconditionné.",
+    "Le modèle exact : iPhone 16, 16 Plus, 16e et 16 Pro sont quatre téléphones différents."
+   ],
+   "faq": [
+    {
+     "q": "128 Go suffisent-ils ?",
+     "a": "Oui avec iCloud ou peu de vidéos. Si vous gardez tout dans le téléphone plusieurs années, prenez 256 Go."
+    },
+    {
+     "q": "L’iPhone 16 est-il compatible MagSafe ?",
+     "a": "Oui, il accepte les chargeurs et accessoires aimantés MagSafe."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "iphone-16e": {
+   "resume": "L’iPhone 16e va à l’essentiel : la puce de la famille iPhone 16 et une bonne autonomie, mais un seul appareil photo arrière et pas d’aimants MagSafe. C’est un choix logique pour qui veut un iPhone simple et durable, pas pour les passionnés de photo.",
+   "pour": "Vous remplacez un vieil iPhone SE ou un iPhone 11, et vous voulez surtout qu’il soit rapide et tienne la journée.",
+   "contre": "Vous utilisez l’ultra grand-angle ou des accessoires MagSafe : ils manquent tous les deux.",
+   "forts": [
+    "Puce A18, compatible avec Apple Intelligence.",
+    "Très bonne autonomie pour un écran de 6,1 pouces.",
+    "Écran OLED, Face ID, USB-C et bouton Action."
+   ],
+   "limites": [
+    "Un seul capteur arrière de 48 Mpx, sans ultra grand-angle ni macro.",
+    "Pas d’aimants MagSafe ; la recharge sans fil est plus lente.",
+    "Encoche classique au lieu de la Dynamic Island, et écran 60 Hz."
+   ],
+   "comparer": [
+    {
+     "id": "iphone-17e",
+     "texte": "son successeur, à comparer en priorité"
+    },
+    {
+     "id": "iphone-16",
+     "texte": "ultra grand-angle, MagSafe et Dynamic Island en plus"
+    },
+    {
+     "id": "iphone-15",
+     "texte": "Dynamic Island et deux appareils photo, mais sans Apple Intelligence"
+    }
+   ],
+   "verifier": [
+    "Le prix d’un iPhone 16 le même jour : l’écart est parfois faible.",
+    "Que la coque choisie apporte les aimants, si vous voulez un support de voiture aimanté.",
+    "Le nom complet : « 16e », pas « 16 »."
+   ],
+   "faq": [
+    {
+     "q": "L’iPhone 16e se recharge-t-il sans fil ?",
+     "a": "Oui, sur un chargeur Qi. Mais il n’a pas les aimants MagSafe et se recharge moins vite."
+    },
+    {
+     "q": "Fait-il de bonnes photos ?",
+     "a": "Oui avec le capteur principal, de jour comme en portrait. Il est limité pour les paysages larges et les gros plans."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "iphone-15": {
+   "resume": "L’iPhone 15 est le premier iPhone classique avec l’USB-C et la Dynamic Island. Il reste agréable aujourd’hui, mais il n’est pas compatible avec Apple Intelligence : il se justifie surtout en reconditionné ou lors d’une vraie baisse de prix.",
+   "pour": "Vous cherchez un iPhone fiable à budget serré et l’intelligence artificielle d’Apple ne vous intéresse pas.",
+   "contre": "Vous voulez garder le téléphone le plus longtemps possible : un modèle plus récent sera suivi plus d’années.",
+   "forts": [
+    "Port USB-C : un seul câble pour le téléphone et vos autres appareils.",
+    "Capteur principal de 48 Mpx avec un bon zoom 2x.",
+    "Dynamic Island et compatibilité MagSafe."
+   ],
+   "limites": [
+    "Puce A16 : pas d’Apple Intelligence.",
+    "Écran 60 Hz.",
+    "Pas de bouton Action, réservé aux modèles Pro de cette génération."
+   ],
+   "comparer": [
+    {
+     "id": "iphone-16",
+     "texte": "plus récent, compatible Apple Intelligence"
+    },
+    {
+     "id": "iphone-16e",
+     "texte": "plus récent et endurant, mais un seul appareil photo"
+    },
+    {
+     "id": "iphone-15-pro",
+     "texte": "écran 120 Hz et téléobjectif"
+    }
+   ],
+   "verifier": [
+    "La santé de la batterie si le téléphone est reconditionné.",
+    "Que le téléphone est débloqué tout opérateur et retiré du compte iCloud de l’ancien propriétaire.",
+    "L’écart de prix avec un iPhone 16 : s’il est mince, prenez le plus récent."
+   ],
+   "faq": [
+    {
+     "q": "L’iPhone 15 reçoit-il encore les mises à jour ?",
+     "a": "Apple suit en général ses iPhone pendant plusieurs années. Vérifiez la liste des modèles compatibles avec la dernière version d’iOS sur son site."
+    },
+    {
+     "q": "Mes anciens câbles Lightning marchent-ils ?",
+     "a": "Non, il faut un câble USB-C. Il y en a un dans la boîte des modèles neufs."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "airpods-4": {
+   "resume": "Les AirPods 4 de base sont des écouteurs ouverts : ils se posent à l’entrée de l’oreille, sans embout en silicone. On les oublie vite, mais ils laissent passer les bruits extérieurs, et cette version n’a pas la réduction de bruit.",
+   "pour": "Vous avez un iPhone, vous n’aimez pas les embouts qui s’enfoncent et vous écoutez surtout à la maison ou au calme.",
+   "contre": "Vous prenez souvent le métro ou l’avion : sans isolation, il faut monter le volume.",
+   "forts": [
+    "Légers et confortables, sans embout.",
+    "Jumelage immédiat avec l’iPhone et passage automatique d’un appareil Apple à l’autre.",
+    "Résistants à la poussière, à la transpiration et aux éclaboussures (IP54)."
+   ],
+   "limites": [
+    "Pas de réduction de bruit ni de mode Transparence.",
+    "Le boîtier de cette version se recharge par câble USB-C, pas sans fil.",
+    "Fonctions réduites avec un téléphone Android."
+   ],
+   "comparer": [
+    {
+     "id": "airpods-4-anc",
+     "texte": "même forme, avec réduction de bruit et boîtier plus complet"
+    },
+    {
+     "id": "airpods-pro-3",
+     "texte": "embouts en silicone et isolation bien supérieure"
+    },
+    {
+     "id": "airpods-5",
+     "texte": "la génération suivante"
+    }
+   ],
+   "verifier": [
+    "La référence : les deux versions des AirPods 4 se ressemblent et sont souvent confondues dans les annonces.",
+    "Le vendeur : les AirPods sont très contrefaits, méfiez-vous d’un tarif anormalement bas.",
+    "Les conditions de retour, car le maintien dépend vraiment de la forme de l’oreille."
+   ],
+   "faq": [
+    {
+     "q": "Comment reconnaître la version sans réduction de bruit ?",
+     "a": "Le nom ne mentionne pas « réduction active du bruit » et le boîtier ne se recharge pas sans fil. En cas de doute, demandez la référence au vendeur."
+    },
+    {
+     "q": "Tiennent-ils pour le sport ?",
+     "a": "Pour la marche et la salle, souvent oui. Pour la course, cela dépend de votre oreille : gardez la possibilité de les renvoyer."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "airpods-4-anc": {
+   "resume": "Cette version des AirPods 4 ajoute la réduction de bruit à des écouteurs sans embout, ce qui est rare. Elle atténue bien les bruits graves comme un moteur ou une ventilation, sans atteindre l’isolation d’un modèle avec embouts en silicone.",
+   "pour": "Vous ne supportez pas les embouts, mais vous voulez un peu de calme au bureau ou dans le bus.",
+   "contre": "Le silence est votre priorité : les AirPods Pro isolent nettement mieux.",
+   "forts": [
+    "Réduction de bruit active, mode Transparence et Audio adaptatif.",
+    "Boîtier avec recharge sans fil et haut-parleur pour le retrouver.",
+    "Même confort ouvert que les AirPods 4 classiques."
+   ],
+   "limites": [
+    "Les voix et les bruits aigus passent encore.",
+    "L’autonomie baisse quand la réduction de bruit est active : environ 4 heures annoncées, contre 5 sans.",
+    "Pas de choix de taille : si la forme ne vous va pas, rien ne se règle."
+   ],
+   "comparer": [
+    {
+     "id": "airpods-4",
+     "texte": "moins complets, à prendre si vous écoutez au calme"
+    },
+    {
+     "id": "airpods-pro-3",
+     "texte": "la meilleure isolation des trois"
+    },
+    {
+     "id": "airpods-pro-2",
+     "texte": "l’ancienne génération Pro, à surveiller en baisse"
+    }
+   ],
+   "verifier": [
+    "La mention « réduction active du bruit » dans le titre et sur la photo de la boîte.",
+    "L’écart avec des AirPods Pro : il devient parfois faible.",
+    "L’authenticité et le nom du vendeur sur une place de marché."
+   ],
+   "faq": [
+    {
+     "q": "La réduction de bruit est-elle aussi bonne que sur les AirPods Pro ?",
+     "a": "Non. Sans embout, l’oreille n’est pas fermée et davantage de sons passent."
+    },
+    {
+     "q": "Fonctionnent-ils avec Android ?",
+     "a": "Oui en Bluetooth pour la musique et les appels, mais sans les réglages et automatismes réservés aux appareils Apple."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "airpods-pro-3": {
+   "resume": "Les AirPods Pro 3 sont les écouteurs les plus complets d’Apple pour s’isoler du bruit. Ils ajoutent un capteur de fréquence cardiaque pour le sport et une meilleure protection contre l’eau et la poussière que la génération précédente.",
+   "pour": "Vous avez un iPhone, vous voyagez ou travaillez dans le bruit, et vous portez vos écouteurs pendant le sport.",
+   "contre": "Vous utilisez un téléphone Android : une bonne partie de ce que vous payez ne servira pas.",
+   "forts": [
+    "Réduction de bruit active et mode Transparence très naturel.",
+    "Cinq tailles d’embouts fournies, de XXS à L.",
+    "Écouteurs et boîtier certifiés IP57.",
+    "Fréquence cardiaque mesurée pendant les entraînements."
+   ],
+   "limites": [
+    "Le câble USB-C n’est pas fourni.",
+    "L’autonomie baisse quand la fréquence cardiaque est mesurée : jusqu’à 6,5 heures annoncées.",
+    "Certaines fonctions, comme la traduction en direct, dépendent de la langue, du pays et du modèle d’iPhone."
+   ],
+   "comparer": [
+    {
+     "id": "airpods-pro-2",
+     "texte": "l’ancienne génération, encore très bonne si l’écart est net"
+    },
+    {
+     "id": "airpods-4-anc",
+     "texte": "sans embouts, plus légers mais moins isolants"
+    },
+    {
+     "id": "bose-quietcomfort-ultra-earbuds-2",
+     "texte": "une alternative à regarder si vous n’êtes pas chez Apple"
+    }
+   ],
+   "verifier": [
+    "Le chiffre « 3 » dans la référence : beaucoup d’annonces mélangent Pro 2 et Pro 3.",
+    "L’authenticité : achetez chez un vendeur identifié, avec facture.",
+    "La compatibilité de votre iPhone avec les fonctions qui vous intéressent."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il remplacer des AirPods Pro 2 ?",
+     "a": "Pas s’ils fonctionnent bien. Le changement se justifie surtout pour le sport, l’isolation ou une batterie fatiguée."
+    },
+    {
+     "q": "Peuvent-ils aller sous l’eau ?",
+     "a": "La norme IP57 couvre une immersion accidentelle. Ils ne sont pas faits pour nager, et le Bluetooth passe très mal sous l’eau."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "jbl-flip-7": {
+   "resume": "La JBL Flip 7 est une enceinte de taille bouteille, assez puissante pour une terrasse ou une grande pièce et assez petite pour un sac à dos. C’est le bon milieu de la gamme JBL entre la Go, très petite, et la Charge, plus endurante.",
+   "pour": "Vous voulez une seule enceinte pour la maison, le parc et la plage.",
+   "contre": "Vous avez déjà une Flip 6 ou une autre JBL PartyBoost à associer : elles ne se connectent pas ensemble.",
+   "forts": [
+    "Étanche et protégée contre la poussière (IP68).",
+    "Jusqu’à 14 heures d’autonomie annoncées.",
+    "Auracast pour jumeler plusieurs enceintes JBL récentes.",
+    "Lecture audio par le port USB-C."
+   ],
+   "limites": [
+    "Pas compatible avec l’ancien système PartyBoost.",
+    "Le câble de charge n’est pas fourni.",
+    "Des tests indépendants relèvent une autonomie plus courte à volume élevé, et le mode qui la prolonge réduit la qualité du son."
+   ],
+   "comparer": [
+    {
+     "id": "jbl-charge-6",
+     "texte": "plus d’autonomie, plus de graves et fonction batterie externe"
+    },
+    {
+     "id": "jbl-go-4",
+     "texte": "tient dans une poche, pour un usage d’appoint"
+    },
+    {
+     "id": "jbl-flip-6",
+     "texte": "l’ancien modèle, à choisir si vous avez déjà des JBL PartyBoost"
+    }
+   ],
+   "verifier": [
+    "Le chiffre de la génération, car les Flip 6 et 7 se ressemblent.",
+    "Le système de vos enceintes actuelles : Auracast ou PartyBoost.",
+    "Le vendeur, car les JBL sont souvent copiées."
+   ],
+   "faq": [
+    {
+     "q": "Peut-on associer une Flip 7 et une Flip 6 ?",
+     "a": "Non. La Flip 7 utilise Auracast et la Flip 6 PartyBoost, deux systèmes incompatibles."
+    },
+    {
+     "q": "Peut-elle tomber dans la piscine ?",
+     "a": "Oui, elle résiste à une immersion de 1,5 mètre pendant 30 minutes. Rincez-la à l’eau claire après le chlore ou le sel."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "jbl-charge-6": {
+   "resume": "La JBL Charge 6 mise sur l’endurance : jusqu’à 24 heures annoncées, et un port USB-C capable de recharger votre téléphone. Elle pèse près d’un kilo, ce qui en fait une enceinte de jardin ou de week-end plutôt qu’un objet à emporter tous les jours.",
+   "pour": "Vous écoutez de la musique toute la journée dehors, loin d’une prise.",
+   "contre": "Vous cherchez une enceinte légère : la Flip 7 pèse presque deux fois moins.",
+   "forts": [
+    "Grande autonomie : 10 minutes de charge donnent jusqu’à 150 minutes d’écoute selon JBL.",
+    "Sert de batterie externe pour un téléphone.",
+    "IP68 et sangle de transport.",
+    "Des graves solides pour sa taille."
+   ],
+   "limites": [
+    "Une enceinte seule ne restitue pas la stéréo.",
+    "Pas compatible avec les anciennes JBL PartyBoost, dont la Charge 5.",
+    "À fort volume, les tests indépendants mesurent plutôt 13 à 14 heures."
+   ],
+   "comparer": [
+    {
+     "id": "jbl-flip-7",
+     "texte": "plus légère, avec moins d’autonomie"
+    },
+    {
+     "id": "jbl-charge-5",
+     "texte": "l’ancienne version, encore solide"
+    },
+    {
+     "id": "jbl-xtreme-4",
+     "texte": "plus grosse et plus puissante"
+    }
+   ],
+   "verifier": [
+    "La génération exacte dans le titre de l’annonce.",
+    "Le poids, si vous comptez la porter longtemps.",
+    "La présence de la sangle sur un modèle reconditionné."
+   ],
+   "faq": [
+    {
+     "q": "La Charge 6 recharge-t-elle un ordinateur portable ?",
+     "a": "Non, JBL précise que la fonction batterie externe ne convient pas aux ordinateurs."
+    },
+    {
+     "q": "Charge 6 ou Flip 7 ?",
+     "a": "La Charge 6 pour l’autonomie et les graves, la Flip 7 pour le poids et le prix."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "jbl-go-4": {
+   "resume": "La JBL Go 4 est une mini-enceinte qui se glisse dans une poche. Elle remplace avantageusement le haut-parleur du téléphone dans une salle de bain ou au bureau, mais elle n’animera pas une fête en extérieur.",
+   "pour": "Un petit cadeau, une chambre d’enfant, la douche ou le vélo.",
+   "contre": "Vous voulez du volume ou des graves : passez au moins à une Clip ou une Flip.",
+   "forts": [
+    "Très compacte, avec une boucle pour l’accrocher.",
+    "Étanche et protégée contre la poussière (IP67).",
+    "Auracast pour jouer avec d’autres JBL récentes."
+   ],
+   "limites": [
+    "Environ 7 heures d’autonomie annoncées, moins si le volume est élevé.",
+    "Son mono et graves limités, à cause de la taille.",
+    "Pas compatible avec les anciennes JBL PartyBoost."
+   ],
+   "comparer": [
+    {
+     "id": "jbl-clip-5",
+     "texte": "même esprit, avec un mousqueton et plus d’autonomie"
+    },
+    {
+     "id": "jbl-flip-7",
+     "texte": "un vrai cran au-dessus en puissance"
+    },
+    {
+     "id": "jbl-go-5",
+     "texte": "la génération suivante"
+    }
+   ],
+   "verifier": [
+    "Go 4 ou Go 5 : comparez les deux, l’écart peut être faible.",
+    "La couleur : le tarif varie souvent d’un coloris à l’autre.",
+    "Les frais de livraison, qui pèsent lourd sur un petit produit."
+   ],
+   "faq": [
+    {
+     "q": "Peut-on en utiliser deux ensemble ?",
+     "a": "Oui, deux Go 4 peuvent être associées pour un effet stéréo."
+    },
+    {
+     "q": "Va-t-elle sous la douche ?",
+     "a": "Oui, sa protection IP67 le permet. Laissez sécher le port avant de la recharger."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "ipad-a16": {
+   "resume": "L’iPad avec puce A16 est la tablette Apple la plus simple à recommander pour la famille, les cours, les vidéos et la navigation. Elle fait l’impasse sur Apple Intelligence et sur l’écran haut de gamme des iPad Air, ce qui ne gêne pas la majorité des usages.",
+   "pour": "Vous voulez une tablette fiable pour la maison, un enfant ou des études, sans logiciel professionnel.",
+   "contre": "Vous dessinez sérieusement ou vous voulez remplacer un ordinateur : l’iPad Air est mieux armé.",
+   "forts": [
+    "128 Go de stockage de départ, confortable pour cet usage.",
+    "Écran de 11 pouces bien défini et port USB-C.",
+    "Caméra avant placée sur le grand côté, pratique en appel vidéo.",
+    "Lecteur d’empreintes Touch ID dans le bouton."
+   ],
+   "limites": [
+    "Pas d’Apple Intelligence.",
+    "Compatible avec l’Apple Pencil USB-C et celui de 1re génération, mais pas avec l’Apple Pencil Pro.",
+    "Écran sans traitement antireflet."
+   ],
+   "comparer": [
+    {
+     "id": "ipad-air-11-m3",
+     "texte": "plus rapide, avec Apple Intelligence et l’Apple Pencil Pro"
+    },
+    {
+     "id": "ipad-mini-a17-pro",
+     "texte": "plus petit, facile à tenir d’une main"
+    },
+    {
+     "id": "galaxy-tab-s11",
+     "texte": "la piste Android, dans une gamme supérieure"
+    }
+   ],
+   "verifier": [
+    "Wi-Fi seul ou Wi-Fi + Cellular : la version 5G utilise une eSIM, pas de carte physique.",
+    "Le bon stylet, si vous en achetez un avec.",
+    "La génération : beaucoup d’annonces affichent juste « iPad 11 pouces »."
+   ],
+   "faq": [
+    {
+     "q": "Convient-il à un élève ?",
+     "a": "Oui pour lire, prendre des notes et rendre des devoirs. Ajoutez un clavier si beaucoup de texte est à taper, et vérifiez ce que demande l’établissement."
+    },
+    {
+     "q": "Quel stylet choisir ?",
+     "a": "L’Apple Pencil USB-C suffit pour écrire et annoter. Celui de 1re génération gère la pression, mais il lui faut un adaptateur."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "meta-quest-3s": {
+   "resume": "Le Meta Quest 3S est une bonne porte d’entrée dans la réalité virtuelle : il fonctionne seul, sans ordinateur ni console. Il partage la puce du Quest 3 et lance les mêmes jeux ; l’économie se fait sur les lentilles et l’écran.",
+   "pour": "Vous découvrez la VR ou vous l’offrez à un adolescent qui veut jouer sans PC.",
+   "contre": "Vous regardez beaucoup de films ou lisez du texte en VR : le Quest 3 est plus net.",
+   "forts": [
+    "Autonome, avec possibilité de le relier à un PC compatible.",
+    "Même puce Snapdragon XR2 Gen 2 et même catalogue que le Quest 3.",
+    "Réalité mixte en couleur : vous voyez votre pièce autour du jeu."
+   ],
+   "limites": [
+    "Lentilles de Fresnel : l’image est nette surtout au centre.",
+    "Écartement des yeux réglable sur trois positions seulement.",
+    "Comptez environ deux heures et demie d’autonomie."
+   ],
+   "comparer": [
+    {
+     "id": "meta-quest-3-512",
+     "texte": "image plus nette, casque plus fin, plus de stockage"
+    },
+    {
+     "id": "playstation-vr2",
+     "texte": "pour ceux qui ont déjà une PS5"
+    }
+   ],
+   "verifier": [
+    "La capacité, 128 ou 256 Go : elle ne s’étend pas avec une carte mémoire.",
+    "L’espace libre chez vous : environ 2 mètres sur 2 pour bouger sans risque.",
+    "L’âge : Meta fixe un minimum de 10 ans, avec un compte géré par un parent avant 13 ans."
+   ],
+   "faq": [
+    {
+     "q": "Faut-il un ordinateur ?",
+     "a": "Non. Le casque fonctionne seul avec un compte Meta, du Wi-Fi et un téléphone pour l’installation."
+    },
+    {
+     "q": "Peut-on le porter avec des lunettes ?",
+     "a": "Souvent oui, grâce à une entretoise. Si vos montures sont larges, vérifiez les dimensions ou prévoyez des verres adaptés."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "xbox-series-s": {
+   "resume": "La Xbox Series S est la petite console de Microsoft, entièrement dématérialisée. Elle lance les mêmes jeux que la Series X avec une image moins fine, ce qui se voit peu sur une télé Full HD ou un écran de bureau.",
+   "pour": "Une chambre, une deuxième console, ou un joueur qui passe par le Game Pass.",
+   "contre": "Vous avez une grande télé 4K ou des jeux Xbox sur disque.",
+   "forts": [
+    "Très compacte et discrète.",
+    "Lance les jeux Xbox Series et de nombreux jeux Xbox One, 360 et Xbox en version numérique.",
+    "Vise une image jusqu’en 1440p, et jusqu’à 120 images par seconde sur certains jeux."
+   ],
+   "limites": [
+    "Aucun lecteur de disques, et impossible d’en ajouter un pour les jeux.",
+    "La version 512 Go se remplit vite.",
+    "Les cartes d’extension utilisent un format propriétaire."
+   ],
+   "comparer": [
+    {
+     "id": "xbox-series-x",
+     "texte": "la 4K, plus de puissance et un lecteur sur la version standard"
+    },
+    {
+     "id": "ps5-slim-digital",
+     "texte": "l’équivalent sans disque côté PlayStation"
+    }
+   ],
+   "verifier": [
+    "La capacité : 512 Go ou 1 To.",
+    "Les conditions actuelles du Game Pass, car les formules changent.",
+    "Que vos jeux préférés existent sur Xbox : certaines exclusivités restent ailleurs."
+   ],
+   "faq": [
+    {
+     "q": "Peut-on lire des jeux d’occasion sur disque ?",
+     "a": "Non, tout passe par le téléchargement. Pour l’occasion, il faut une Xbox Series X avec lecteur."
+    },
+    {
+     "q": "Un disque dur USB est-il utile ?",
+     "a": "Oui pour stocker les jeux et lancer les anciens titres. Les jeux optimisés Xbox Series doivent être sur le stockage interne ou la carte d’extension."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  },
+  "apple-watch-series-11": {
+   "resume": "L’Apple Watch Series 11 est la montre connectée polyvalente d’Apple, pensée pour la santé, le sport et les notifications. Elle progresse surtout sur l’autonomie, sans changer de puce : elle est intéressante pour un premier achat ou pour remplacer une montre de plusieurs années.",
+   "pour": "Vous avez un iPhone et vous voulez suivre votre activité, votre sommeil et votre rythme cardiaque.",
+   "contre": "Vous avez un téléphone Android : l’Apple Watch ne fonctionne qu’avec un iPhone.",
+   "forts": [
+    "Jusqu’à 24 heures d’utilisation annoncées, et 38 en mode économie.",
+    "15 minutes de charge donnent jusqu’à 8 heures d’utilisation selon Apple.",
+    "Électrocardiogramme, suivi du sommeil et notifications en cas de rythme irrégulier.",
+    "Étanche à 50 mètres, utilisable en piscine."
+   ],
+   "limites": [
+    "Une recharge presque quotidienne reste nécessaire.",
+    "Même puce S10 que la génération précédente.",
+    "Le verre saphir, plus résistant aux rayures, est réservé aux boîtiers en titane."
+   ],
+   "comparer": [
+    {
+     "id": "apple-watch-se-3",
+     "texte": "l’essentiel, sans électrocardiogramme"
+    },
+    {
+     "id": "apple-watch-ultra-3",
+     "texte": "plus robuste et endurante, pour le sport en extérieur"
+    },
+    {
+     "id": "apple-watch-series-12",
+     "texte": "la génération suivante"
+    }
+   ],
+   "verifier": [
+    "La taille : 42 mm pour les poignets de 130 à 200 mm, 46 mm de 140 à 245 mm.",
+    "GPS ou GPS + Cellular : la seconde demande un forfait compatible chez votre opérateur.",
+    "La compatibilité de votre iPhone avec la version de watchOS installée."
+   ],
+   "faq": [
+    {
+     "q": "Peut-elle remplacer un avis médical ?",
+     "a": "Non. Elle peut signaler une anomalie, mais seul un professionnel de santé peut poser un diagnostic."
+    },
+    {
+     "q": "Faut-il la version Cellular ?",
+     "a": "Seulement si vous sortez souvent sans votre iPhone et voulez être joignable. Sinon, le GPS seul suffit."
+    }
+   ],
+   "redige_le": "2026-12-21"
+  }
+ }
+}
