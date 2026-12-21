@@ -139,12 +139,24 @@
   "hash": "eaffb18ceb3ad8a7",
   "lastmod": "2026-12-21"
  },
+ "prix/airpods-5.html": {
+  "hash": "388b06612e1c785e",
+  "lastmod": "2026-12-21"
+ },
  "prix/airpods-pro-3.html": {
   "hash": "082b03d76e40cfb3",
   "lastmod": "2026-12-21"
  },
  "prix/apple-watch-series-11.html": {
   "hash": "15734349a7486ea5",
+  "lastmod": "2026-12-21"
+ },
+ "prix/apple-watch-series-12.html": {
+  "hash": "a05665ea576dc469",
+  "lastmod": "2026-12-21"
+ },
+ "prix/apple-watch-ultra-4.html": {
+  "hash": "d8fa66f5bec58b31",
   "lastmod": "2026-12-21"
  },
  "prix/aspirateurs.html": {
@@ -155,8 +167,24 @@
   "hash": "5a20dd33e80bf2d3",
   "lastmod": "2026-12-21"
  },
+ "prix/dreame-x50-ultra.html": {
+  "hash": "ebad1623587326ba",
+  "lastmod": "2026-12-21"
+ },
+ "prix/dyson-v15-detect-absolute.html": {
+  "hash": "705c797900d9dc53",
+  "lastmod": "2026-12-21"
+ },
  "prix/enceintes.html": {
   "hash": "7edfbed01f1675fd",
+  "lastmod": "2026-12-21"
+ },
+ "prix/galaxy-s26-ultra.html": {
+  "hash": "4f0e54f1b6e656c2",
+  "lastmod": "2026-12-21"
+ },
+ "prix/galaxy-s26.html": {
+  "hash": "a4e0d57009c52b46",
   "lastmod": "2026-12-21"
  },
  "prix/index.html": {
@@ -165,6 +193,10 @@
  },
  "prix/ipad-a16.html": {
   "hash": "54b1a20907506213",
+  "lastmod": "2026-12-21"
+ },
+ "prix/ipad-air-13-m4.html": {
+  "hash": "3f5641d45e4bc1f8",
   "lastmod": "2026-12-21"
  },
  "prix/iphone-15.html": {
@@ -195,6 +227,10 @@
   "hash": "701cdb3d3791946c",
   "lastmod": "2026-12-21"
  },
+ "prix/marshall-emberton-3.html": {
+  "hash": "b85542246b166e50",
+  "lastmod": "2026-12-21"
+ },
  "prix/meta-quest-3s.html": {
   "hash": "c0e93cea128efcaf",
   "lastmod": "2026-12-21"
@@ -219,6 +255,14 @@
   "hash": "66c97a7e1fb4ffa6",
   "lastmod": "2026-12-21"
  },
+ "prix/sony-wh-1000xm6.html": {
+  "hash": "3dbd6a3640d6aa03",
+  "lastmod": "2026-12-21"
+ },
+ "prix/switch-2-mario-kart.html": {
+  "hash": "1d1ec196bf396fad",
+  "lastmod": "2026-12-21"
+ },
  "prix/switch-2.html": {
   "hash": "13a67f87a854c242",
   "lastmod": "2026-12-21"
@@ -237,6 +281,10 @@
  },
  "prix/xbox-series-s.html": {
   "hash": "a933bc6c8d6eae51",
+  "lastmod": "2026-12-21"
+ },
+ "prix/xbox-series-x.html": {
+  "hash": "96e42479bf56446e",
   "lastmod": "2026-12-21"
  },
  "produits/beauty.html": {
