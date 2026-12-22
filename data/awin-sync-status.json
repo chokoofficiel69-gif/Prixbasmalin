@@ -1,17 +1,21 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-21T13:27:12.610Z",
+  "fetched_at": "2026-12-22T11:07:29.797Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 32,
-  "pending_advertisers_detected": 23,
+  "joined_advertisers_checked": 34,
+  "pending_advertisers_detected": 21,
   "joined_advertisers": [
     {
       "id": "22619",
       "name": "Lusini FR"
+    },
+    {
+      "id": "22812",
+      "name": "Topbiz FR"
     },
     {
       "id": "36144",
@@ -130,6 +134,10 @@
       "name": "Mibro FR"
     },
     {
+      "id": "132088",
+      "name": "Samduo FR"
+    },
+    {
       "id": "132324",
       "name": "Zenvy"
     },
@@ -140,21 +148,21 @@
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 32,
-    "pending_advertisers_detected": 23,
+    "joined_advertisers_checked": 34,
+    "pending_advertisers_detected": 21,
     "additional_authorized_offers_imported": 25000,
-    "products": 22631,
+    "products": 23298,
     "merchant_offers": 25000,
-    "merchants": 21,
-    "brands": 418,
-    "products_with_gtin": 17013,
-    "products_with_mpn": 13950,
-    "products_with_brand_mpn": 13945,
+    "merchants": 18,
+    "brands": 548,
+    "products_with_gtin": 17929,
+    "products_with_mpn": 15529,
+    "products_with_brand_mpn": 15524,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 15964,
-    "offers_with_availability": 17415,
+    "offers_with_shipping": 16674,
+    "offers_with_availability": 19423,
     "offers_with_tax_included": 0,
-    "products_other_category": 39,
+    "products_other_category": 2258,
     "offers_fresh_last_48h": 0,
     "offers_missing_timestamp": 25000,
     "offers_stale": 0,
