@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_from": "data/prixtracker-prices.json",
- "source_generated_at": "2026-12-21T13:28:42.852Z",
+ "source_generated_at": "2026-12-22T10:59:53.335Z",
  "dataset_period": {
   "from": "2026-10-09",
   "to": "2026-12-21"
@@ -22,17 +22,17 @@
    "offer_count": 30,
    "min_price_eur": 129.99,
    "max_price_eur": 237.6,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "culturacom",
      "price_eur": 129.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bosavernadefr",
      "price_eur": 131.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -42,7 +42,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 138.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -57,7 +57,7 @@
     {
      "merchant": "carrefourfr",
      "price_eur": 159.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -70,11 +70,6 @@
      "date": "2026-12-07"
     },
     {
-     "merchant": "topbizfr",
-     "price_eur": 162.69,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "bixotocomfr",
      "price_eur": 169.5,
      "date": "2026-12-07"
@@ -85,19 +80,24 @@
      "date": "2026-12-19"
     },
     {
+     "merchant": "topbizfr",
+     "price_eur": 171.09,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "easyshopcomfr",
      "price_eur": 171.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 171.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 172.63,
-     "date": "2026-12-20"
+     "price_eur": 172.64,
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
@@ -106,8 +106,8 @@
     },
     {
      "merchant": "helloedgefr",
-     "price_eur": 186.99,
-     "date": "2026-12-20"
+     "price_eur": 187.49,
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -117,7 +117,7 @@
     {
      "merchant": "sonvideocom",
      "price_eur": 189.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "reicheltcomfr",
@@ -127,7 +127,7 @@
     {
      "merchant": "cartouche24eu",
      "price_eur": 198.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
@@ -137,22 +137,22 @@
     {
      "merchant": "prindofr",
      "price_eur": 199.58,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "toner24fr",
      "price_eur": 199.58,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
      "price_eur": 206.4,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "photospecialistfr",
      "price_eur": 209.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sportisgoodfr",
@@ -167,7 +167,7 @@
     {
      "merchant": "ebay",
      "price_eur": 227.77,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "maxiburofr",
@@ -407,6 +407,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 129.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 129.99
     }
    ]
   },
@@ -419,15 +423,10 @@
    "image": "",
    "image_credit": null,
    "offer_count": 29,
-   "min_price_eur": 123.99,
+   "min_price_eur": 127.2,
    "max_price_eur": 206.71,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
-    {
-     "merchant": "eleclercfrmarketplac",
-     "price_eur": 123.99,
-     "date": "2026-12-18"
-    },
     {
      "merchant": "prindofr",
      "price_eur": 127.2,
@@ -454,9 +453,14 @@
      "date": "2026-11-18"
     },
     {
+     "merchant": "eleclercfrmarketplac",
+     "price_eur": 132.99,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "pccomponentesfr",
      "price_eur": 132.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -491,7 +495,7 @@
     {
      "merchant": "culturacom",
      "price_eur": 148.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -501,12 +505,12 @@
     {
      "merchant": "sonvideocom",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
      "price_eur": 150.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
@@ -514,19 +518,19 @@
      "date": "2026-12-15"
     },
     {
+     "merchant": "pixmaniafr",
+     "price_eur": 153.48,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "bixotocomfr",
      "price_eur": 153.79,
      "date": "2026-12-05"
     },
     {
-     "merchant": "pixmaniafr",
-     "price_eur": 153.84,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "photospecialistfr",
      "price_eur": 159.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -536,17 +540,17 @@
     {
      "merchant": "helloedgefr",
      "price_eur": 160.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 167.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 167.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fibresetcablescomfr",
@@ -566,7 +570,7 @@
     {
      "merchant": "kauflandfr",
      "price_eur": 206.71,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -805,6 +809,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 132.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 132.99
     }
    ]
   },
@@ -819,22 +827,22 @@
    "offer_count": 28,
    "min_price_eur": 194.99,
    "max_price_eur": 325.88,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "joybuyfr",
      "price_eur": 194.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 198.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 199.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -844,12 +852,12 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 199.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 209.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
@@ -859,37 +867,37 @@
     {
      "merchant": "darty",
      "price_eur": 214.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 214.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 219.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 221.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 221.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
-     "price_eur": 225.57,
-     "date": "2026-12-20"
+     "price_eur": 225.53,
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 229.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "reicheltcomfr",
@@ -899,27 +907,27 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 233.87,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boutiqueorangefr",
      "price_eur": 234.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 235.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
-     "price_eur": 243.39,
-     "date": "2026-12-20"
+     "price_eur": 243.19,
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
      "price_eur": 248.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sonvideocom",
@@ -1190,6 +1198,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 194.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 194.99
     }
    ]
   },
@@ -1204,7 +1216,7 @@
    "offer_count": 25,
    "min_price_eur": 599.0,
    "max_price_eur": 1049.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pccomponentesfr",
@@ -1232,14 +1244,9 @@
      "date": "2026-10-29"
     },
     {
-     "merchant": "galaxusfr",
-     "price_eur": 659.0,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 659.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "mondofficefr",
@@ -1249,7 +1256,7 @@
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 679.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fibresetcablescomfr",
@@ -1257,9 +1264,14 @@
      "date": "2026-10-30"
     },
     {
+     "merchant": "galaxusfr",
+     "price_eur": 749.0,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "pixmaniafr",
      "price_eur": 751.54,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "wellbotsfr",
@@ -1269,7 +1281,7 @@
     {
      "merchant": "kauflandfr",
      "price_eur": 771.53,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -1288,8 +1300,8 @@
     },
     {
      "merchant": "culturacom",
-     "price_eur": 817.89,
-     "date": "2026-12-20"
+     "price_eur": 820.22,
+     "date": "2026-12-21"
     },
     {
      "merchant": "ubaldimarketplace",
@@ -1552,6 +1564,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 659.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 659.99
     }
    ]
   },
@@ -1566,7 +1582,7 @@
    "offer_count": 24,
    "min_price_eur": 774.99,
    "max_price_eur": 1499.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
@@ -1586,7 +1602,7 @@
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 849.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "laboutiquedunetcom",
@@ -1610,8 +1626,8 @@
     },
     {
      "merchant": "galaxusfr",
-     "price_eur": 988.14,
-     "date": "2026-12-20"
+     "price_eur": 986.32,
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
@@ -1626,12 +1642,12 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 1066.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 1066.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -1649,14 +1665,19 @@
      "date": "2026-12-14"
     },
     {
+     "merchant": "culturacom",
+     "price_eur": 1127.85,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "wellbotsfr",
      "price_eur": 1139.0,
      "date": "2026-11-18"
     },
     {
      "merchant": "ubaldimarketplace",
-     "price_eur": 1149.78,
-     "date": "2026-12-20"
+     "price_eur": 1147.96,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -1664,29 +1685,24 @@
      "date": "2026-12-17"
     },
     {
-     "merchant": "culturacom",
-     "price_eur": 1191.37,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 1214.9,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "informaticabaratacom",
      "price_eur": 1321.1,
      "date": "2026-12-03"
     },
     {
+     "merchant": "pixmaniafr",
+     "price_eur": 1323.67,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "boulanger",
      "price_eur": 1499.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 1499.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -1912,6 +1928,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 849.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 849.99
     }
    ]
@@ -2285,39 +2305,39 @@
    "image": "",
    "image_credit": null,
    "offer_count": 22,
-   "min_price_eur": 450.0,
+   "min_price_eur": 521.99,
    "max_price_eur": 722.66,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
-    {
-     "merchant": "ubaldicom",
-     "price_eur": 450.0,
-     "date": "2026-12-20"
-    },
     {
      "merchant": "joybuyfr",
      "price_eur": 521.99,
      "date": "2026-11-04"
     },
     {
+     "merchant": "ubaldicom",
+     "price_eur": 564.0,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "eleclercfrmarketplac",
-     "price_eur": 559.99,
-     "date": "2026-12-20"
+     "price_eur": 579.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 602.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 607.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 607.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "wellbotsfr",
@@ -2332,12 +2352,12 @@
     {
      "merchant": "cdiscount",
      "price_eur": 639.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 639.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
@@ -2367,7 +2387,7 @@
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 669.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -2624,6 +2644,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 450.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 564.0
     }
    ]
   },
@@ -2986,12 +3010,12 @@
    "offer_count": 21,
    "min_price_eur": 130.99,
    "max_price_eur": 161.79,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pccomponentesfr",
      "price_eur": 130.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
@@ -2999,19 +3023,14 @@
      "date": "2026-12-15"
     },
     {
-     "merchant": "galaxusfr",
-     "price_eur": 137.13,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "alternatefr",
      "price_eur": 144.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
      "price_eur": 146.08,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -3021,27 +3040,32 @@
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 148.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 149.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -3051,7 +3075,7 @@
     {
      "merchant": "sonvideocom",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
@@ -3061,12 +3085,12 @@
     {
      "merchant": "darty",
      "price_eur": 149.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 149.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
@@ -3318,6 +3342,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 130.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 130.99
     }
    ]
   },
@@ -3337,7 +3365,7 @@
    "offer_count": 21,
    "min_price_eur": 79.0,
    "max_price_eur": 109.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "joybuyfr",
@@ -3352,7 +3380,7 @@
     {
      "merchant": "alternatefr",
      "price_eur": 87.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
@@ -3377,7 +3405,7 @@
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 96.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -3387,27 +3415,27 @@
     {
      "merchant": "aliexpress",
      "price_eur": 98.41,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 98.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 99.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 99.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "visunextfr",
      "price_eur": 99.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -3664,6 +3692,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 87.9
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 87.9
     }
    ]
@@ -4017,22 +4049,22 @@
    "offer_count": 20,
    "min_price_eur": 460.99,
    "max_price_eur": 579.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "easyshopcomfr",
      "price_eur": 460.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 460.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 470.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -4062,12 +4094,12 @@
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 489.99,
-     "date": "2026-12-15"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ubaldimarketplace",
      "price_eur": 517.4,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -4077,7 +4109,7 @@
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 519.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
@@ -4348,6 +4380,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 460.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 460.99
     }
    ]
   },
@@ -4362,22 +4398,22 @@
    "offer_count": 20,
    "min_price_eur": 3115.0,
    "max_price_eur": 3646.33,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "alternatefr",
      "price_eur": 3115.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 3186.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 3186.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
@@ -4387,17 +4423,17 @@
     {
      "merchant": "darty",
      "price_eur": 3199.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "hellorsefr",
      "price_eur": 3227.88,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 3249.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "laboutiquedunetcom",
@@ -4407,7 +4443,7 @@
     {
      "merchant": "helloedgefr",
      "price_eur": 3373.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "wellbotsfr",
@@ -4417,7 +4453,7 @@
     {
      "merchant": "boulanger",
      "price_eur": 3399.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
@@ -4427,22 +4463,22 @@
     {
      "merchant": "inmacwstorecom",
      "price_eur": 3399.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 3399.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 3428.12,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 3443.98,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 3478.94,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
@@ -4456,8 +4492,8 @@
     },
     {
      "merchant": "culturacom",
-     "price_eur": 3529.83,
-     "date": "2026-12-09"
+     "price_eur": 3509.84,
+     "date": "2026-12-21"
     },
     {
      "merchant": "fibresetcablescomfr",
@@ -4692,6 +4728,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 3115.0
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 3115.0
     }
    ]
@@ -5065,8 +5105,8 @@
    },
    "offer_count": 20,
    "min_price_eur": 60.66,
-   "max_price_eur": 108.89,
-   "last_date": "2026-12-20",
+   "max_price_eur": 105.99,
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "aliexpress",
@@ -5076,22 +5116,22 @@
     {
      "merchant": "cdiscount",
      "price_eur": 72.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 72.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 74.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 77.46,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cstechstorefr",
@@ -5101,22 +5141,22 @@
     {
      "merchant": "rueducommercefrmarke",
      "price_eur": 79.97,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 80.69,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 80.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 81.4,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "1fodiscountcom",
@@ -5126,7 +5166,7 @@
     {
      "merchant": "sonvideocom",
      "price_eur": 86.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -5136,22 +5176,22 @@
     {
      "merchant": "boulanger",
      "price_eur": 89.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
      "price_eur": 89.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 89.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 89.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
@@ -5161,12 +5201,12 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 98.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
-     "price_eur": 108.89,
-     "date": "2026-12-20"
+     "price_eur": 105.99,
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -5388,6 +5428,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 72.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 72.99
     }
    ]
@@ -6094,7 +6138,7 @@
    "offer_count": 20,
    "min_price_eur": 439.59,
    "max_price_eur": 501.7,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "informaticabaratacom",
@@ -6103,8 +6147,8 @@
     },
     {
      "merchant": "eleclercfrmarketplac",
-     "price_eur": 443.99,
-     "date": "2026-12-20"
+     "price_eur": 443.97,
+     "date": "2026-12-21"
     },
     {
      "merchant": "blitzhandel24fr",
@@ -6114,17 +6158,22 @@
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 449.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 459.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 459.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "eleclerchightechfr",
+     "price_eur": 460.24,
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -6134,32 +6183,32 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 465.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 465.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
      "price_eur": 469.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 469.0,
-     "date": "2026-12-19"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 470.55,
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 479.0,
      "date": "2026-11-29"
-    },
-    {
-     "merchant": "eleclerchightechfr",
-     "price_eur": 479.98,
-     "date": "2026-12-20"
     },
     {
      "merchant": "darty",
@@ -6170,11 +6219,6 @@
      "merchant": "fnac",
      "price_eur": 479.99,
      "date": "2026-11-28"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 484.0,
-     "date": "2026-12-20"
     },
     {
      "merchant": "asgoodasnewfr",
@@ -6429,6 +6473,363 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 443.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 443.97
+    }
+   ]
+  },
+  {
+   "id": "ipad-pro-11-m5",
+   "name": "iPad Pro 11\" M5",
+   "brand": "Apple",
+   "category": "tablette",
+   "category_label": "Tablettes",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 20,
+   "min_price_eur": 1089.0,
+   "max_price_eur": 1445.49,
+   "last_date": "2026-12-21",
+   "offers": [
+    {
+     "merchant": "asgoodasnewfr",
+     "price_eur": 1089.0,
+     "date": "2026-12-19"
+    },
+    {
+     "merchant": "eleclercfrmarketplac",
+     "price_eur": 1169.99,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "cdiscount",
+     "price_eur": 1193.87,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "easyshopcomfr",
+     "price_eur": 1208.99,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "onbuycomfr",
+     "price_eur": 1208.99,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 1222.0,
+     "date": "2026-12-17"
+    },
+    {
+     "merchant": "getgoodscomfr",
+     "price_eur": 1229.0,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "alternatefr",
+     "price_eur": 1250.0,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 1293.87,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "boulanger",
+     "price_eur": 1318.91,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "wellbotsfr",
+     "price_eur": 1318.99,
+     "date": "2026-11-26"
+    },
+    {
+     "merchant": "eleclerchightechfr",
+     "price_eur": 1319.0,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 1319.99,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 1319.99,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "inmacwstorecom",
+     "price_eur": 1334.12,
+     "date": "2026-10-29"
+    },
+    {
+     "merchant": "informaticabaratacom",
+     "price_eur": 1368.63,
+     "date": "2026-12-04"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 1382.47,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "boutiqueorangefr",
+     "price_eur": 1385.0,
+     "date": "2026-12-20"
+    },
+    {
+     "merchant": "culturacom",
+     "price_eur": 1388.63,
+     "date": "2026-12-09"
+    },
+    {
+     "merchant": "helloedgefr",
+     "price_eur": 1445.49,
+     "date": "2026-12-03"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-10-09",
+     "min_price_eur": 1084.99
+    },
+    {
+     "date": "2026-10-10",
+     "min_price_eur": 1084.99
+    },
+    {
+     "date": "2026-10-12",
+     "min_price_eur": 1084.99
+    },
+    {
+     "date": "2026-10-13",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-15",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-16",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-17",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-19",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-20",
+     "min_price_eur": 1079.99
+    },
+    {
+     "date": "2026-10-22",
+     "min_price_eur": 1094.99
+    },
+    {
+     "date": "2026-10-23",
+     "min_price_eur": 1094.99
+    },
+    {
+     "date": "2026-10-25",
+     "min_price_eur": 1094.99
+    },
+    {
+     "date": "2026-10-26",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-29",
+     "min_price_eur": 1069.98
+    },
+    {
+     "date": "2026-10-30",
+     "min_price_eur": 1059.99
+    },
+    {
+     "date": "2026-11-01",
+     "min_price_eur": 1059.99
+    },
+    {
+     "date": "2026-11-02",
+     "min_price_eur": 1059.99
+    },
+    {
+     "date": "2026-11-04",
+     "min_price_eur": 1059.99
+    },
+    {
+     "date": "2026-11-05",
+     "min_price_eur": 1109.0
+    },
+    {
+     "date": "2026-11-07",
+     "min_price_eur": 1109.0
+    },
+    {
+     "date": "2026-11-08",
+     "min_price_eur": 1127.99
+    },
+    {
+     "date": "2026-11-10",
+     "min_price_eur": 1127.99
+    },
+    {
+     "date": "2026-11-11",
+     "min_price_eur": 1127.99
+    },
+    {
+     "date": "2026-11-12",
+     "min_price_eur": 1127.99
+    },
+    {
+     "date": "2026-11-13",
+     "min_price_eur": 1109.0
+    },
+    {
+     "date": "2026-11-15",
+     "min_price_eur": 1139.99
+    },
+    {
+     "date": "2026-11-16",
+     "min_price_eur": 1139.99
+    },
+    {
+     "date": "2026-11-17",
+     "min_price_eur": 1059.99
+    },
+    {
+     "date": "2026-11-18",
+     "min_price_eur": 1059.99
+    },
+    {
+     "date": "2026-11-19",
+     "min_price_eur": 1079.99
+    },
+    {
+     "date": "2026-11-20",
+     "min_price_eur": 1079.99
+    },
+    {
+     "date": "2026-11-21",
+     "min_price_eur": 1079.99
+    },
+    {
+     "date": "2026-11-23",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-11-24",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-11-25",
+     "min_price_eur": 1089.0
+    },
+    {
+     "date": "2026-11-26",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-11-27",
+     "min_price_eur": 1129.99
+    },
+    {
+     "date": "2026-11-28",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-11-29",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-01",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-02",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-12-03",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-12-04",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-12-05",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-12-06",
+     "min_price_eur": 1099.99
+    },
+    {
+     "date": "2026-12-08",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-09",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-10",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-11",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-12",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-13",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-14",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-15",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-16",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-17",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-18",
+     "min_price_eur": 1089.0
+    },
+    {
+     "date": "2026-12-19",
+     "min_price_eur": 1089.0
+    },
+    {
+     "date": "2026-12-20",
+     "min_price_eur": 1169.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 1169.99
     }
    ]
   },
@@ -6968,7 +7369,7 @@
    "offer_count": 19,
    "min_price_eur": 304.49,
    "max_price_eur": 439.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "topbizfr",
@@ -6983,7 +7384,7 @@
     {
      "merchant": "joybuyfr",
      "price_eur": 349.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -6993,12 +7394,12 @@
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 399.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 399.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -7008,7 +7409,7 @@
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 399.99,
-     "date": "2026-12-11"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
@@ -7018,7 +7419,7 @@
     {
      "merchant": "blitzhandel24fr",
      "price_eur": 402.3,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
@@ -7028,12 +7429,12 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 406.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 406.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -7052,18 +7453,18 @@
     },
     {
      "merchant": "kauflandfr",
-     "price_eur": 437.9,
-     "date": "2026-12-17"
+     "price_eur": 435.56,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 439.82,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 439.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -7298,6 +7699,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 349.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 349.0
     }
    ]
   },
@@ -7480,7 +7885,7 @@
    "offer_count": 19,
    "min_price_eur": 381.0,
    "max_price_eur": 462.22,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pixmaniafr",
@@ -7490,12 +7895,7 @@
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 389.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "joybuyfr",
-     "price_eur": 400.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -7508,11 +7908,6 @@
      "date": "2026-12-19"
     },
     {
-     "merchant": "darty",
-     "price_eur": 401.0,
-     "date": "2026-12-12"
-    },
-    {
      "merchant": "ebay",
      "price_eur": 401.0,
      "date": "2026-12-17"
@@ -7520,47 +7915,52 @@
     {
      "merchant": "galaxusfr",
      "price_eur": 401.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "aliexpress",
      "price_eur": 408.17,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 410.77,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "joybuyfr",
+     "price_eur": 410.77,
+     "date": "2026-12-21"
     },
     {
      "merchant": "digistorefr",
      "price_eur": 420.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 426.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "mnphotovideocom",
      "price_eur": 429.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "digitphotocom",
      "price_eur": 436.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "digixocom",
      "price_eur": 436.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "photospecialistfr",
      "price_eur": 436.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "reicheltcomfr",
@@ -7570,12 +7970,17 @@
     {
      "merchant": "fnac",
      "price_eur": 439.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 439.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 462.22,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -7633,6 +8038,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 389.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 389.99
     }
    ]
@@ -7825,32 +8234,32 @@
    "offer_count": 19,
    "min_price_eur": 69.99,
    "max_price_eur": 133.79,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "joybuyfr",
      "price_eur": 69.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 73.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 74.13,
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
      "price_eur": 74.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 77.82,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 78.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cstechstorefr",
@@ -7860,27 +8269,27 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 84.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 87.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 87.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sonvideocom",
      "price_eur": 89.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 89.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "rueducommercefrmarke",
@@ -7888,14 +8297,14 @@
      "date": "2026-12-20"
     },
     {
-     "merchant": "darty",
-     "price_eur": 96.66,
-     "date": "2026-12-20"
+     "merchant": "pixmaniafr",
+     "price_eur": 96.51,
+     "date": "2026-12-21"
     },
     {
-     "merchant": "pixmaniafr",
-     "price_eur": 97.05,
-     "date": "2026-12-20"
+     "merchant": "darty",
+     "price_eur": 96.66,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -7909,18 +8318,18 @@
     },
     {
      "merchant": "helloedgefr",
-     "price_eur": 117.49,
-     "date": "2026-12-20"
+     "price_eur": 116.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 133.79,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 133.79,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -8138,6 +8547,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 69.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 69.99
     }
    ]
@@ -8829,350 +9242,6 @@
    ]
   },
   {
-   "id": "ipad-pro-11-m5",
-   "name": "iPad Pro 11\" M5",
-   "brand": "Apple",
-   "category": "tablette",
-   "category_label": "Tablettes",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 19,
-   "min_price_eur": 1089.0,
-   "max_price_eur": 1445.49,
-   "last_date": "2026-12-20",
-   "offers": [
-    {
-     "merchant": "asgoodasnewfr",
-     "price_eur": 1089.0,
-     "date": "2026-12-19"
-    },
-    {
-     "merchant": "eleclercfrmarketplac",
-     "price_eur": 1169.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 1193.87,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "easyshopcomfr",
-     "price_eur": 1208.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "onbuycomfr",
-     "price_eur": 1208.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 1222.0,
-     "date": "2026-12-17"
-    },
-    {
-     "merchant": "getgoodscomfr",
-     "price_eur": 1229.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "alternatefr",
-     "price_eur": 1250.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 1293.87,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "boulanger",
-     "price_eur": 1318.91,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "wellbotsfr",
-     "price_eur": 1318.99,
-     "date": "2026-11-26"
-    },
-    {
-     "merchant": "eleclerchightechfr",
-     "price_eur": 1319.0,
-     "date": "2026-12-02"
-    },
-    {
-     "merchant": "darty",
-     "price_eur": 1319.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 1319.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "inmacwstorecom",
-     "price_eur": 1334.12,
-     "date": "2026-10-29"
-    },
-    {
-     "merchant": "informaticabaratacom",
-     "price_eur": 1368.63,
-     "date": "2026-12-04"
-    },
-    {
-     "merchant": "boutiqueorangefr",
-     "price_eur": 1385.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "culturacom",
-     "price_eur": 1388.63,
-     "date": "2026-12-09"
-    },
-    {
-     "merchant": "helloedgefr",
-     "price_eur": 1445.49,
-     "date": "2026-12-03"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-10-09",
-     "min_price_eur": 1084.99
-    },
-    {
-     "date": "2026-10-10",
-     "min_price_eur": 1084.99
-    },
-    {
-     "date": "2026-10-12",
-     "min_price_eur": 1084.99
-    },
-    {
-     "date": "2026-10-13",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-15",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-16",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-17",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-19",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-20",
-     "min_price_eur": 1079.99
-    },
-    {
-     "date": "2026-10-22",
-     "min_price_eur": 1094.99
-    },
-    {
-     "date": "2026-10-23",
-     "min_price_eur": 1094.99
-    },
-    {
-     "date": "2026-10-25",
-     "min_price_eur": 1094.99
-    },
-    {
-     "date": "2026-10-26",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-29",
-     "min_price_eur": 1069.98
-    },
-    {
-     "date": "2026-10-30",
-     "min_price_eur": 1059.99
-    },
-    {
-     "date": "2026-11-01",
-     "min_price_eur": 1059.99
-    },
-    {
-     "date": "2026-11-02",
-     "min_price_eur": 1059.99
-    },
-    {
-     "date": "2026-11-04",
-     "min_price_eur": 1059.99
-    },
-    {
-     "date": "2026-11-05",
-     "min_price_eur": 1109.0
-    },
-    {
-     "date": "2026-11-07",
-     "min_price_eur": 1109.0
-    },
-    {
-     "date": "2026-11-08",
-     "min_price_eur": 1127.99
-    },
-    {
-     "date": "2026-11-10",
-     "min_price_eur": 1127.99
-    },
-    {
-     "date": "2026-11-11",
-     "min_price_eur": 1127.99
-    },
-    {
-     "date": "2026-11-12",
-     "min_price_eur": 1127.99
-    },
-    {
-     "date": "2026-11-13",
-     "min_price_eur": 1109.0
-    },
-    {
-     "date": "2026-11-15",
-     "min_price_eur": 1139.99
-    },
-    {
-     "date": "2026-11-16",
-     "min_price_eur": 1139.99
-    },
-    {
-     "date": "2026-11-17",
-     "min_price_eur": 1059.99
-    },
-    {
-     "date": "2026-11-18",
-     "min_price_eur": 1059.99
-    },
-    {
-     "date": "2026-11-19",
-     "min_price_eur": 1079.99
-    },
-    {
-     "date": "2026-11-20",
-     "min_price_eur": 1079.99
-    },
-    {
-     "date": "2026-11-21",
-     "min_price_eur": 1079.99
-    },
-    {
-     "date": "2026-11-23",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-11-24",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-11-25",
-     "min_price_eur": 1089.0
-    },
-    {
-     "date": "2026-11-26",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-11-27",
-     "min_price_eur": 1129.99
-    },
-    {
-     "date": "2026-11-28",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-11-29",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-01",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-02",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-12-03",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-12-04",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-12-05",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-12-06",
-     "min_price_eur": 1099.99
-    },
-    {
-     "date": "2026-12-08",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-09",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-10",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-11",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-12",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-13",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-14",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-15",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-16",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-17",
-     "min_price_eur": 1169.99
-    },
-    {
-     "date": "2026-12-18",
-     "min_price_eur": 1089.0
-    },
-    {
-     "date": "2026-12-19",
-     "min_price_eur": 1089.0
-    },
-    {
-     "date": "2026-12-20",
-     "min_price_eur": 1169.99
-    }
-   ]
-  },
-  {
    "id": "ipad-mini-a20-pro",
    "name": "iPad mini (A20 Pro)",
    "brand": "Apple",
@@ -9182,23 +9251,23 @@
    "image_credit": null,
    "offer_count": 19,
    "min_price_eur": 694.99,
-   "max_price_eur": 855.6,
-   "last_date": "2026-12-20",
+   "max_price_eur": 856.28,
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pixmaniafr",
      "price_eur": 694.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
      "price_eur": 729.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 738.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -9208,7 +9277,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 749.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -9218,12 +9287,12 @@
     {
      "merchant": "joybuyfr",
      "price_eur": 759.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 759.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
@@ -9233,32 +9302,27 @@
     {
      "merchant": "inmacwstorecom",
      "price_eur": 768.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "topbizfr",
-     "price_eur": 771.09,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 773.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "topbizfr",
+     "price_eur": 789.29,
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 819.66,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "kauflandfr",
-     "price_eur": 834.97,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
      "price_eur": 836.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "mondoffice",
@@ -9273,12 +9337,17 @@
     {
      "merchant": "fibresetcablescomfr",
      "price_eur": 853.15,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 855.6,
      "date": "2026-12-08"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 856.28,
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -9436,6 +9505,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 694.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 694.99
     }
    ]
@@ -10135,27 +10208,22 @@
    "offer_count": 18,
    "min_price_eur": 285.16,
    "max_price_eur": 479.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "aliexpress",
      "price_eur": 285.16,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 306.53,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 308.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 344.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "digixocom",
@@ -10165,12 +10233,12 @@
     {
      "merchant": "darty",
      "price_eur": 348.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 348.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "digitphotocom",
@@ -10183,39 +10251,44 @@
      "date": "2026-12-20"
     },
     {
-     "merchant": "pixmaniafr",
-     "price_eur": 394.69,
-     "date": "2026-12-20"
+     "merchant": "cdiscount",
+     "price_eur": 375.74,
+     "date": "2026-12-21"
     },
     {
      "merchant": "boutiqueorangefr",
      "price_eur": 399.51,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 404.76,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
-     "price_eur": 403.35,
-     "date": "2026-12-20"
+     "price_eur": 405.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 414.18,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 421.99,
-     "date": "2026-12-17"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 421.99,
-     "date": "2026-12-17"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 433.0,
-     "date": "2026-12-13"
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
@@ -10284,6 +10357,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 285.16
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 285.16
     }
    ]
   },
@@ -10298,22 +10375,22 @@
    "offer_count": 18,
    "min_price_eur": 1223.0,
    "max_price_eur": 1399.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "joybuyfr",
      "price_eur": 1223.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 1249.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 1249.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
@@ -10328,17 +10405,17 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 1294.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 1294.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 1298.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -10619,6 +10696,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 1223.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 1223.0
     }
    ]
   },
@@ -10633,7 +10714,7 @@
    "offer_count": 18,
    "min_price_eur": 2278.81,
    "max_price_eur": 3118.43,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "galaxusfr",
@@ -10643,32 +10724,32 @@
     {
      "merchant": "cdiscount",
      "price_eur": 2449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 2599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 2599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 2599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 2657.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "hellorsefr",
      "price_eur": 2753.88,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "laboutiquedunetcom",
@@ -10677,18 +10758,18 @@
     },
     {
      "merchant": "carrefourfrmarketpla",
-     "price_eur": 2853.02,
-     "date": "2026-12-20"
+     "price_eur": 2851.65,
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
      "price_eur": 2880.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
      "price_eur": 2896.68,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -10954,6 +11035,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 2449.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 2449.0
     }
    ]
   },
@@ -10973,12 +11058,12 @@
    "offer_count": 18,
    "min_price_eur": 54.99,
    "max_price_eur": 98.28,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "joybuyfr",
      "price_eur": 54.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cstechstorefr",
@@ -10996,11 +11081,6 @@
      "date": "2026-12-12"
     },
     {
-     "merchant": "pixmaniafr",
-     "price_eur": 65.99,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "reicheltcomfr",
      "price_eur": 66.48,
      "date": "2026-12-09"
@@ -11008,47 +11088,52 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 69.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 69.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 74.38,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 74.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 74.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "rueducommercefrmarke",
      "price_eur": 75.43,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 77.39,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "topbizfr",
+     "price_eur": 78.1,
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 78.74,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "topbizfr",
-     "price_eur": 79.59,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
      "price_eur": 79.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -11057,8 +11142,8 @@
     },
     {
      "merchant": "darty",
-     "price_eur": 81.75,
-     "date": "2026-12-20"
+     "price_eur": 81.51,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -11293,6 +11378,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 54.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 54.99
     }
    ]
@@ -11652,22 +11741,22 @@
    "offer_count": 18,
    "min_price_eur": 1299.99,
    "max_price_eur": 1688.59,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 1299.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 1363.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 1363.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -11692,27 +11781,27 @@
     {
      "merchant": "cdiscount",
      "price_eur": 1499.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 1524.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
      "price_eur": 1545.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 1549.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 1559.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -11722,17 +11811,17 @@
     {
      "merchant": "kauflandfr",
      "price_eur": 1599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 1669.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 1669.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
@@ -11980,6 +12069,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 1299.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 1299.99
     }
    ]
@@ -12339,7 +12432,7 @@
    "offer_count": 17,
    "min_price_eur": 235.0,
    "max_price_eur": 298.8,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "darty",
@@ -12354,7 +12447,7 @@
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 239.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -12364,32 +12457,32 @@
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 250.18,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 257.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 257.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 257.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 259.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 259.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -12399,7 +12492,7 @@
     {
      "merchant": "getgoodscomfr",
      "price_eur": 266.04,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -12659,6 +12752,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 239.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 239.99
     }
    ]
   },
@@ -12673,7 +12770,7 @@
    "offer_count": 17,
    "min_price_eur": 592.21,
    "max_price_eur": 782.37,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "inmacwstorecom",
@@ -12691,14 +12788,14 @@
      "date": "2026-12-01"
     },
     {
+     "merchant": "joybuyfr",
+     "price_eur": 649.0,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "ebay",
      "price_eur": 662.77,
      "date": "2026-12-05"
-    },
-    {
-     "merchant": "joybuyfr",
-     "price_eur": 664.05,
-     "date": "2026-12-20"
     },
     {
      "merchant": "asgoodasnewfr",
@@ -12708,37 +12805,37 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 689.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "eleclercfrmarketplac",
-     "price_eur": 689.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 689.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 691.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 693.14,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 699.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "eleclercfrmarketplac",
+     "price_eur": 699.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 721.5,
-     "date": "2026-12-20"
+     "price_eur": 729.14,
+     "date": "2026-12-21"
     },
     {
      "merchant": "ubaldimarketplace",
@@ -12985,6 +13082,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 664.05
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 649.0
     }
    ]
   },
@@ -13161,17 +13262,22 @@
    "offer_count": 17,
    "min_price_eur": 739.0,
    "max_price_eur": 999.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pixmaniafr",
      "price_eur": 739.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 757.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 779.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "frmobileshopeu",
@@ -13181,22 +13287,22 @@
     {
      "merchant": "grouponfr",
      "price_eur": 789.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 789.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 845.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 845.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -13206,27 +13312,22 @@
     {
      "merchant": "kauflandfr",
      "price_eur": 934.83,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 935.2,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
-     "price_eur": 939.49,
-     "date": "2026-12-20"
+     "price_eur": 936.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 949.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 978.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -13236,12 +13337,12 @@
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 999.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "dysonfr",
      "price_eur": 999.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kastneroehlerfr",
@@ -13469,6 +13570,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 739.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 739.0
     }
    ]
   },
@@ -13483,27 +13588,27 @@
    "offer_count": 17,
    "min_price_eur": 364.99,
    "max_price_eur": 439.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
      "price_eur": 364.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "aliexpress",
      "price_eur": 370.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 405.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 407.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -13512,13 +13617,13 @@
     },
     {
      "merchant": "kamodyfr",
-     "price_eur": 416.38,
-     "date": "2026-12-20"
+     "price_eur": 416.48,
+     "date": "2026-12-21"
     },
     {
      "merchant": "digixocom",
      "price_eur": 429.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boutiqueorangefr",
@@ -13528,12 +13633,12 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 431.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 431.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "louismotofr",
@@ -13543,7 +13648,7 @@
     {
      "merchant": "boulanger",
      "price_eur": 438.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
@@ -13553,22 +13658,22 @@
     {
      "merchant": "ebay",
      "price_eur": 438.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "digistorefr",
      "price_eur": 439.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "digitphotocom",
      "price_eur": 439.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 439.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -13626,6 +13731,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 364.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 364.99
     }
    ]
@@ -14706,13 +14815,13 @@
    "image_credit": null,
    "offer_count": 16,
    "min_price_eur": 178.99,
-   "max_price_eur": 332.28,
-   "last_date": "2026-12-20",
+   "max_price_eur": 391.99,
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "bosavernadefr",
      "price_eur": 178.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -14725,16 +14834,6 @@
      "date": "2026-11-02"
     },
     {
-     "merchant": "easyshopcomfr",
-     "price_eur": 203.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "onbuycomfr",
-     "price_eur": 203.99,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "getgoodscomfr",
      "price_eur": 229.0,
      "date": "2026-11-21"
@@ -14742,7 +14841,7 @@
     {
      "merchant": "buyylocomfr",
      "price_eur": 240.52,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "reicheltcomfr",
@@ -14752,7 +14851,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 241.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fibresetcablescomfr",
@@ -14762,17 +14861,17 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 259.04,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 271.73,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
-     "price_eur": 275.72,
-     "date": "2026-12-20"
+     "price_eur": 275.39,
+     "date": "2026-12-21"
     },
     {
      "merchant": "coquedetelephonefr",
@@ -14782,12 +14881,22 @@
     {
      "merchant": "culturacom",
      "price_eur": 286.05,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 332.28,
-     "date": "2026-12-10"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "onbuycomfr",
+     "price_eur": 387.99,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "easyshopcomfr",
+     "price_eur": 391.99,
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -15018,6 +15127,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 178.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 178.99
     }
    ]
   },
@@ -15189,7 +15302,7 @@
    "offer_count": 16,
    "min_price_eur": 2689.0,
    "max_price_eur": 3227.32,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
@@ -15199,22 +15312,22 @@
     {
      "merchant": "boulanger",
      "price_eur": 2699.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 2699.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 2699.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 2699.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -15224,22 +15337,22 @@
     {
      "merchant": "getgoodscomfr",
      "price_eur": 2811.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "hellorsefr",
      "price_eur": 2848.68,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
      "price_eur": 3002.4,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 3013.23,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -15249,22 +15362,22 @@
     {
      "merchant": "helloedgefr",
      "price_eur": 3045.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 3071.86,
-     "date": "2026-12-20"
+     "price_eur": 3049.64,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 3124.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fibresetcablescomfr",
      "price_eur": 3221.48,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "mondoffice",
@@ -15328,6 +15441,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 2699.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 2699.0
     }
    ]
   },
@@ -15347,7 +15464,7 @@
    "offer_count": 16,
    "min_price_eur": 599.0,
    "max_price_eur": 1183.9,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "boulanger",
@@ -15357,7 +15474,7 @@
     {
      "merchant": "cdiscount",
      "price_eur": 599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyloungecom",
@@ -15365,19 +15482,19 @@
      "date": "2026-12-16"
     },
     {
+     "merchant": "galaxusfr",
+     "price_eur": 645.82,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "reicheltcomfr",
      "price_eur": 646.36,
      "date": "2026-12-19"
     },
     {
-     "merchant": "galaxusfr",
-     "price_eur": 647.8,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "kauflandfr",
      "price_eur": 690.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -15386,38 +15503,38 @@
     },
     {
      "merchant": "fnac",
-     "price_eur": 789.55,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 808.19,
-     "date": "2026-12-20"
+     "price_eur": 775.73,
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
-     "price_eur": 813.99,
-     "date": "2026-12-20"
+     "price_eur": 808.93,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 819.83,
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
      "price_eur": 826.79,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
-     "price_eur": 862.57,
-     "date": "2026-10-12"
+     "price_eur": 831.81,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 879.18,
-     "date": "2026-12-20"
+     "price_eur": 861.9,
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
-     "price_eur": 923.62,
-     "date": "2026-12-20"
+     "price_eur": 895.61,
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
@@ -15427,7 +15544,7 @@
     {
      "merchant": "aosomfr",
      "price_eur": 1183.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -15666,6 +15783,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 599.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 599.0
     }
    ]
   },
@@ -15685,12 +15806,12 @@
    "offer_count": 16,
    "min_price_eur": 449.0,
    "max_price_eur": 719.9,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "boulanger",
      "price_eur": 449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -15700,42 +15821,37 @@
     {
      "merchant": "cdiscount",
      "price_eur": 449.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 459.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 459.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 459.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 459.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pccomponentesfr",
-     "price_eur": 521.33,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 525.96,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
-     "merchant": "kauflandfr",
-     "price_eur": 541.14,
-     "date": "2026-12-20"
+     "merchant": "pccomponentesfr",
+     "price_eur": 534.55,
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -15745,12 +15861,17 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 545.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 549.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 559.81,
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
@@ -15999,6 +16120,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 449.0
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 449.0
     }
    ]
@@ -16256,7 +16381,7 @@
    "offer_count": 16,
    "min_price_eur": 239.99,
    "max_price_eur": 527.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
@@ -16266,7 +16391,7 @@
     {
      "merchant": "boulanger",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -16276,32 +16401,32 @@
     {
      "merchant": "fnac",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 299.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 314.56,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
-     "price_eur": 323.09,
-     "date": "2026-12-20"
+     "price_eur": 323.19,
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 328.81,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 328.81,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -16310,8 +16435,8 @@
     },
     {
      "merchant": "manomanofr",
-     "price_eur": 356.69,
-     "date": "2026-12-20"
+     "price_eur": 380.65,
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
@@ -16321,17 +16446,17 @@
     {
      "merchant": "ebay",
      "price_eur": 456.68,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 459.37,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 459.37,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sportisgoodfr",
@@ -16562,6 +16687,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 249.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 249.99
     }
    ]
@@ -17309,12 +17438,12 @@
    "offer_count": 16,
    "min_price_eur": 689.99,
    "max_price_eur": 777.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 689.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "informaticabaratacom",
@@ -17329,7 +17458,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 715.44,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -17339,7 +17468,7 @@
     {
      "merchant": "boulanger",
      "price_eur": 719.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
@@ -17349,22 +17478,22 @@
     {
      "merchant": "ebay",
      "price_eur": 719.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 723.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 723.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
-     "price_eur": 724.28,
-     "date": "2026-12-13"
+     "price_eur": 724.55,
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -17623,6 +17752,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 689.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 689.99
     }
    ]
@@ -17963,7 +18096,7 @@
    "offer_count": 15,
    "min_price_eur": 89.99,
    "max_price_eur": 178.33,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "darty",
@@ -17988,7 +18121,7 @@
     {
      "merchant": "easyloungecom",
      "price_eur": 99.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -17998,7 +18131,7 @@
     {
      "merchant": "sonvideocom",
      "price_eur": 99.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -18261,6 +18394,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 99.95
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 99.95
     }
    ]
   },
@@ -18516,27 +18653,27 @@
    "offer_count": 15,
    "min_price_eur": 44.99,
    "max_price_eur": 59.36,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "boulanger",
      "price_eur": 44.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 45.32,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 48.08,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 48.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
@@ -18546,17 +18683,17 @@
     {
      "merchant": "easyloungecom",
      "price_eur": 49.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sonvideocom",
      "price_eur": 49.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "visunextfr",
      "price_eur": 49.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
@@ -18566,7 +18703,7 @@
     {
      "merchant": "manomanofr",
      "price_eur": 49.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "xtremeinnfr",
@@ -18826,6 +18963,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 44.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 44.99
     }
    ]
   },
@@ -18844,18 +18985,18 @@
    },
    "offer_count": 15,
    "min_price_eur": 106.99,
-   "max_price_eur": 157.22,
-   "last_date": "2026-12-20",
+   "max_price_eur": 155.35,
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pccomponentesfr",
      "price_eur": 106.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "xtremeinnfr",
      "price_eur": 107.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cartouche24eu",
@@ -18865,7 +19006,7 @@
     {
      "merchant": "ebay",
      "price_eur": 108.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
@@ -18874,23 +19015,23 @@
     },
     {
      "merchant": "helloedgefr",
-     "price_eur": 121.49,
-     "date": "2026-12-20"
+     "price_eur": 119.49,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 121.83,
-     "date": "2026-12-20"
+     "price_eur": 119.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "salontotalfr",
      "price_eur": 124.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 129.06,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
@@ -18913,14 +19054,14 @@
      "date": "2026-11-25"
     },
     {
+     "merchant": "culturacom",
+     "price_eur": 146.31,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "kauflandfr",
      "price_eur": 155.35,
      "date": "2026-12-16"
-    },
-    {
-     "merchant": "culturacom",
-     "price_eur": 157.22,
-     "date": "2026-12-20"
     }
    ],
    "history": [
@@ -19151,6 +19292,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 106.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 106.99
     }
    ]
   },
@@ -19170,17 +19315,17 @@
    "offer_count": 15,
    "min_price_eur": 34.99,
    "max_price_eur": 85.12,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "carrefourfr",
      "price_eur": 34.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 38.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -19195,12 +19340,12 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 45.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "xtremeinnfr",
      "price_eur": 47.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "maxiburofr",
@@ -19215,12 +19360,7 @@
     {
      "merchant": "manomanofr",
      "price_eur": 54.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "culturacom",
-     "price_eur": 57.24,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "mondoffice",
@@ -19231,6 +19371,11 @@
      "merchant": "mondofficefr",
      "price_eur": 60.96,
      "date": "2026-10-26"
+    },
+    {
+     "merchant": "culturacom",
+     "price_eur": 61.53,
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
@@ -19245,7 +19390,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 85.12,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -19480,6 +19625,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 34.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 34.99
     }
    ]
   },
@@ -19494,22 +19643,22 @@
    "offer_count": 15,
    "min_price_eur": 1463.0,
    "max_price_eur": 1697.88,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
      "price_eur": 1463.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 1473.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 1499.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
@@ -19519,12 +19668,7 @@
     {
      "merchant": "alternatefr",
      "price_eur": 1543.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pccomponentesfr",
-     "price_eur": 1549.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "hellorsefr",
@@ -19532,14 +19676,19 @@
      "date": "2026-12-19"
     },
     {
+     "merchant": "pccomponentesfr",
+     "price_eur": 1579.0,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "easyshopcomfr",
      "price_eur": 1582.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 1582.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -19795,6 +19944,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 1463.0
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 1463.0
     }
    ]
@@ -20452,22 +20605,22 @@
    "offer_count": 15,
    "min_price_eur": 499.99,
    "max_price_eur": 999.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
      "price_eur": 499.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 499.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "roborockfr",
      "price_eur": 499.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pearlfr",
@@ -20475,19 +20628,24 @@
      "date": "2026-12-12"
     },
     {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 688.91,
-     "date": "2026-12-20"
+     "merchant": "kauflandfr",
+     "price_eur": 665.99,
+     "date": "2026-12-21"
     },
     {
-     "merchant": "kauflandfr",
-     "price_eur": 704.62,
-     "date": "2026-12-20"
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 688.91,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 700.41,
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
-     "price_eur": 705.59,
-     "date": "2026-12-20"
+     "price_eur": 703.19,
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
@@ -20497,12 +20655,7 @@
     {
      "merchant": "galaxusfr",
      "price_eur": 749.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 759.2,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -20517,17 +20670,17 @@
     {
      "merchant": "fnac",
      "price_eur": 995.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 999.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 999.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -20754,6 +20907,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 499.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 499.99
     }
    ]
   },
@@ -20773,7 +20930,7 @@
    "offer_count": 15,
    "min_price_eur": 189.0,
    "max_price_eur": 249.9,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "eleclerchightechfr",
@@ -20798,12 +20955,12 @@
     {
      "merchant": "cdiscount",
      "price_eur": 205.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 209.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "laboutiquedunetcom",
@@ -20813,17 +20970,17 @@
     {
      "merchant": "darty",
      "price_eur": 211.45,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 211.66,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 211.66,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -20833,7 +20990,7 @@
     {
      "merchant": "manomanofr",
      "price_eur": 228.68,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "abribatfr",
@@ -20843,12 +21000,12 @@
     {
      "merchant": "kauflandfr",
      "price_eur": 239.14,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "electroamompfr",
      "price_eur": 249.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -21079,6 +21236,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 205.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 205.99
     }
    ]
   },
@@ -21093,7 +21254,7 @@
    "offer_count": 15,
    "min_price_eur": 189.0,
    "max_price_eur": 234.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "diturfr",
@@ -21103,22 +21264,22 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 211.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 211.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 215.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 215.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
@@ -21128,7 +21289,7 @@
     {
      "merchant": "alternatefr",
      "price_eur": 217.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -21138,12 +21299,12 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 219.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 225.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
@@ -21168,7 +21329,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 234.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -21227,6 +21388,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 211.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 211.99
     }
    ]
   },
@@ -21241,12 +21406,12 @@
    "offer_count": 15,
    "min_price_eur": 849.99,
    "max_price_eur": 966.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 849.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "informaticabaratacom",
@@ -21256,12 +21421,12 @@
     {
      "merchant": "ebay",
      "price_eur": 879.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 896.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
@@ -21271,22 +21436,22 @@
     {
      "merchant": "galaxusfr",
      "price_eur": 897.7,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 905.96,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 909.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 913.79,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -21546,6 +21711,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 849.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 849.99
     }
    ]
@@ -21881,47 +22050,47 @@
    "offer_count": 14,
    "min_price_eur": 2049.0,
    "max_price_eur": 2474.68,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "joybuyfr",
      "price_eur": 2049.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 2089.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 2098.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 2099.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 2099.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
-     "price_eur": 2139.0,
-     "date": "2026-12-20"
+     "price_eur": 2099.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
      "price_eur": 2177.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "hellorsefr",
      "price_eur": 2183.88,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -21931,7 +22100,7 @@
     {
      "merchant": "helloedgefr",
      "price_eur": 2290.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "inmacwstorecom",
@@ -22114,6 +22283,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 2049.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 2049.0
     }
    ]
   },
@@ -22128,7 +22301,7 @@
    "offer_count": 14,
    "min_price_eur": 119.0,
    "max_price_eur": 221.08,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
@@ -22138,12 +22311,22 @@
     {
      "merchant": "sonvideocom",
      "price_eur": 119.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "boulanger",
+     "price_eur": 119.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 119.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "eleclercfrmarketplac",
+     "price_eur": 124.79,
+     "date": "2026-12-21"
     },
     {
      "merchant": "xtremeinnfr",
@@ -22151,29 +22334,19 @@
      "date": "2026-12-18"
     },
     {
-     "merchant": "boulanger",
-     "price_eur": 129.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "eleclercfrmarketplac",
-     "price_eur": 133.34,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "darty",
      "price_eur": 134.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 141.85,
-     "date": "2026-12-20"
+     "price_eur": 138.93,
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 147.38,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
@@ -22420,6 +22593,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 119.0
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 119.0
     }
    ]
@@ -23552,7 +23729,7 @@
    "offer_count": 13,
    "min_price_eur": 399.0,
    "max_price_eur": 432.97,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "boulanger",
@@ -23567,7 +23744,7 @@
     {
      "merchant": "grouponfr",
      "price_eur": 399.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -23577,17 +23754,17 @@
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 399.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 415.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 415.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -23597,7 +23774,7 @@
     {
      "merchant": "galaxusfr",
      "price_eur": 424.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "getgoodscomfr",
@@ -23848,6 +24025,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 399.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 399.0
     }
    ]
   },
@@ -23862,47 +24043,47 @@
    "offer_count": 13,
    "min_price_eur": 439.0,
    "max_price_eur": 719.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
      "price_eur": 439.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 449.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
-     "price_eur": 485.82,
-     "date": "2026-12-20"
+     "price_eur": 478.55,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
-     "price_eur": 497.22,
-     "date": "2026-12-20"
+     "price_eur": 525.57,
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -23912,22 +24093,22 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 567.78,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
      "price_eur": 569.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 602.82,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "dysonfr",
      "price_eur": 719.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -24150,6 +24331,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 439.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 439.0
     }
    ]
   },
@@ -24164,57 +24349,57 @@
    "offer_count": 13,
    "min_price_eur": 599.0,
    "max_price_eur": 696.6,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "lunatimefrfr",
      "price_eur": 599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 617.47,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 622.35,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 637.07,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 637.08,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 639.38,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 646.39,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 656.74,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
-     "price_eur": 658.39,
-     "date": "2026-12-20"
+     "price_eur": 660.19,
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 662.28,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "quatorzerunningcom",
@@ -24224,7 +24409,7 @@
     {
      "merchant": "alltricksfr",
      "price_eur": 679.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -24288,6 +24473,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 599.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 599.0
     }
    ]
   },
@@ -24300,54 +24489,59 @@
    "image": "",
    "image_credit": null,
    "offer_count": 13,
-   "min_price_eur": 239.99,
-   "max_price_eur": 465.66,
-   "last_date": "2026-12-20",
+   "min_price_eur": 233.0,
+   "max_price_eur": 362.99,
+   "last_date": "2026-12-21",
    "offers": [
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 233.0,
+     "date": "2026-12-21"
+    },
     {
      "merchant": "cdiscount",
      "price_eur": 239.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyloungecom",
      "price_eur": 249.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sonvideocom",
      "price_eur": 249.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
-     "price_eur": 283.58,
-     "date": "2026-12-20"
+     "price_eur": 283.39,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 285.34,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ubaldimarketplace",
@@ -24363,11 +24557,6 @@
      "merchant": "xtremeinnfr",
      "price_eur": 362.99,
      "date": "2026-12-16"
-    },
-    {
-     "merchant": "kauflandfr",
-     "price_eur": 465.66,
-     "date": "2026-12-20"
     }
    ],
    "history": [
@@ -24598,6 +24787,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 239.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 233.0
     }
    ]
   },
@@ -24617,12 +24810,12 @@
    "offer_count": 13,
    "min_price_eur": 99.99,
    "max_price_eur": 199.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "boulanger",
      "price_eur": 99.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "topbizfr",
@@ -24642,12 +24835,17 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 154.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "helloedgefr",
      "price_eur": 157.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "culturacom",
+     "price_eur": 157.89,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
@@ -24655,19 +24853,14 @@
      "date": "2026-12-16"
     },
     {
+     "merchant": "manomanofr",
+     "price_eur": 162.2,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "ebay",
      "price_eur": 166.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "manomanofr",
-     "price_eur": 167.73,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "culturacom",
-     "price_eur": 182.73,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -24677,12 +24870,12 @@
     {
      "merchant": "fnac",
      "price_eur": 199.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 199.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -24901,6 +25094,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 99.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 99.99
     }
    ]
   },
@@ -24915,12 +25112,12 @@
    "offer_count": 13,
    "min_price_eur": 37.47,
    "max_price_eur": 77.41,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "fnac",
      "price_eur": 37.47,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
@@ -24930,32 +25127,32 @@
     {
      "merchant": "cdiscount",
      "price_eur": 44.78,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 49.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 49.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 52.33,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
      "price_eur": 54.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 54.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cstechstorefr",
@@ -24964,13 +25161,13 @@
     },
     {
      "merchant": "rueducommercefrmarke",
-     "price_eur": 64.12,
-     "date": "2026-12-20"
+     "price_eur": 63.28,
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 64.18,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -24980,7 +25177,7 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 77.41,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -25034,6 +25231,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 37.47
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 37.47
     }
    ]
@@ -25373,7 +25574,7 @@
    "offer_count": 13,
    "min_price_eur": 449.0,
    "max_price_eur": 646.92,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "ebay",
@@ -25383,27 +25584,27 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 458.76,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
-     "price_eur": 483.37,
-     "date": "2026-12-20"
+     "price_eur": 482.23,
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
-     "price_eur": 484.16,
-     "date": "2026-12-20"
+     "price_eur": 484.24,
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
-     "price_eur": 486.27,
-     "date": "2026-12-20"
+     "price_eur": 486.74,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 496.04,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -25423,7 +25624,7 @@
     {
      "merchant": "manomanofr",
      "price_eur": 536.3,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "vieffetradeeuventefr",
@@ -25433,12 +25634,12 @@
     {
      "merchant": "boulanger",
      "price_eur": 599.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 646.92,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -25657,6 +25858,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 458.76
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 458.76
     }
    ]
   },
@@ -25671,42 +25876,42 @@
    "offer_count": 13,
    "min_price_eur": 769.9,
    "max_price_eur": 953.49,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 769.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "cdiscount",
+     "price_eur": 782.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 782.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 789.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 812.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 813.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 830.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 868.53,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
@@ -25716,7 +25921,7 @@
     {
      "merchant": "ebay",
      "price_eur": 908.48,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
@@ -25736,7 +25941,7 @@
     {
      "merchant": "helloedgefr",
      "price_eur": 953.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -25794,6 +25999,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 769.9
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 769.9
     }
    ]
@@ -26479,67 +26688,67 @@
    "offer_count": 12,
    "min_price_eur": 19.9,
    "max_price_eur": 49.14,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 19.9,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 28.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 28.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "rueducommercefrmarke",
-     "price_eur": 30.13,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "boutiqueorangefr",
-     "price_eur": 33.12,
-     "date": "2026-12-20"
+     "price_eur": 30.24,
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
-     "price_eur": 33.22,
-     "date": "2026-12-20"
+     "price_eur": 32.1,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "boutiqueorangefr",
+     "price_eur": 33.24,
+     "date": "2026-12-21"
     },
     {
      "merchant": "vertbaudetfr",
-     "price_eur": 33.25,
-     "date": "2026-12-20"
+     "price_eur": 33.62,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 33.84,
-     "date": "2026-12-20"
+     "price_eur": 33.97,
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 34.05,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 34.09,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "difmarkfr",
      "price_eur": 43.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "cdiscount",
+     "price_eur": 44.48,
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 49.14,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -26593,6 +26802,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 19.9
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 19.9
     }
    ]
@@ -26750,7 +26963,7 @@
    "offer_count": 12,
    "min_price_eur": 189.99,
    "max_price_eur": 388.82,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
@@ -26760,22 +26973,32 @@
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 199.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 199.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 220.15,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 232.14,
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 260.18,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 260.18,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "xtremeinnfr",
@@ -26788,29 +27011,19 @@
      "date": "2026-11-15"
     },
     {
-     "merchant": "kauflandfr",
-     "price_eur": 276.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 276.38,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "ebay",
      "price_eur": 296.48,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
-     "price_eur": 297.9,
-     "date": "2026-12-20"
+     "price_eur": 301.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
      "price_eur": 388.82,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -27044,6 +27257,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 199.0
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 199.0
     }
    ]
@@ -27363,24 +27580,24 @@
    "image": "",
    "image_credit": null,
    "offer_count": 12,
-   "min_price_eur": 739.98,
+   "min_price_eur": 730.0,
    "max_price_eur": 1099.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
+    {
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 730.0,
+     "date": "2026-12-21"
+    },
     {
      "merchant": "cdiscount",
      "price_eur": 739.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 768.23,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 887.76,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "xiaomifr",
@@ -27389,13 +27606,18 @@
     },
     {
      "merchant": "darty",
-     "price_eur": 912.59,
-     "date": "2026-12-20"
+     "price_eur": 910.0,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 912.3,
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 983.88,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclercfrmarketplac",
@@ -27403,29 +27625,24 @@
      "date": "2026-12-07"
     },
     {
-     "merchant": "kauflandfr",
-     "price_eur": 987.3,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "fnac",
      "price_eur": 1046.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 1099.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
      "price_eur": 1099.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 1099.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -27484,6 +27701,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 739.98
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 730.0
     }
    ]
   },
@@ -27498,7 +27719,7 @@
    "offer_count": 11,
    "min_price_eur": 120.99,
    "max_price_eur": 234.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pccomponentesfr",
@@ -27517,28 +27738,28 @@
     },
     {
      "merchant": "eleclercfrmarketplac",
-     "price_eur": 156.42,
-     "date": "2026-12-20"
+     "price_eur": 156.07,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 160.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 165.27,
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
      "price_eur": 169.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
-     "price_eur": 171.08,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "kauflandfr",
-     "price_eur": 171.75,
-     "date": "2026-12-20"
+     "price_eur": 171.79,
+     "date": "2026-12-21"
     },
     {
      "merchant": "sportisgoodfr",
@@ -27548,12 +27769,12 @@
     {
      "merchant": "easyshopcomfr",
      "price_eur": 234.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 234.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -27776,6 +27997,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 156.42
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 156.07
     }
    ]
   },
@@ -27789,18 +28014,18 @@
    "image_credit": null,
    "offer_count": 11,
    "min_price_eur": 59.99,
-   "max_price_eur": 96.7,
-   "last_date": "2026-12-20",
+   "max_price_eur": 99.33,
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "fnac",
      "price_eur": 59.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 63.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cstechstorefr",
@@ -27810,12 +28035,12 @@
     {
      "merchant": "startselectfr",
      "price_eur": 69.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 74.38,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "enebacomfr",
@@ -27825,12 +28050,12 @@
     {
      "merchant": "galaxusfr",
      "price_eur": 74.91,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
-     "price_eur": 79.45,
-     "date": "2026-12-19"
+     "price_eur": 83.88,
+     "date": "2026-12-21"
     },
     {
      "merchant": "bixotocomfr",
@@ -27840,12 +28065,12 @@
     {
      "merchant": "pixmaniafr",
      "price_eur": 94.98,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
-     "price_eur": 96.7,
-     "date": "2026-12-20"
+     "price_eur": 99.33,
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -27904,6 +28129,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 59.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 59.99
     }
    ]
   },
@@ -27918,12 +28147,12 @@
    "offer_count": 11,
    "min_price_eur": 640.3,
    "max_price_eur": 815.49,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "pixmaniafr",
      "price_eur": 640.3,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -27933,17 +28162,17 @@
     {
      "merchant": "kauflandfr",
      "price_eur": 694.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 701.23,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 712.91,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -27952,8 +28181,8 @@
     },
     {
      "merchant": "manomanofr",
-     "price_eur": 748.9,
-     "date": "2026-12-20"
+     "price_eur": 724.27,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kastneroehlerfr",
@@ -27973,7 +28202,7 @@
     {
      "merchant": "helloedgefr",
      "price_eur": 815.49,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -28204,6 +28433,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 640.3
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 640.3
     }
    ]
   },
@@ -28350,47 +28583,47 @@
    "offer_count": 11,
    "min_price_eur": 139.99,
    "max_price_eur": 277.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
      "price_eur": 139.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyloungecom",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sonvideocom",
      "price_eur": 149.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 149.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 149.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
-     "price_eur": 230.1,
-     "date": "2026-12-20"
+     "price_eur": 236.27,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 249.13,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -28399,8 +28632,8 @@
     },
     {
      "merchant": "culturacom",
-     "price_eur": 260.61,
-     "date": "2026-12-20"
+     "price_eur": 253.63,
+     "date": "2026-12-21"
     },
     {
      "merchant": "xtremeinnfr",
@@ -28636,6 +28869,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 139.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 139.99
     }
    ]
   },
@@ -28653,24 +28890,19 @@
     "match": "gtin_icecat"
    },
    "offer_count": 11,
-   "min_price_eur": 97.99,
+   "min_price_eur": 108.99,
    "max_price_eur": 148.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
-     "merchant": "boulanger",
-     "price_eur": 97.99,
-     "date": "2026-12-20"
-    },
-    {
      "merchant": "cdiscount",
-     "price_eur": 118.99,
-     "date": "2026-12-20"
+     "price_eur": 108.99,
+     "date": "2026-12-21"
     },
     {
-     "merchant": "eleclerchightechfr",
-     "price_eur": 118.99,
-     "date": "2026-12-20"
+     "merchant": "boulanger",
+     "price_eur": 119.99,
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -28688,9 +28920,14 @@
      "date": "2026-12-18"
     },
     {
+     "merchant": "eleclerchightechfr",
+     "price_eur": 123.6,
+     "date": "2026-12-21"
+    },
+    {
      "merchant": "easyloungecom",
      "price_eur": 123.91,
-     "date": "2026-12-19"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -28945,6 +29182,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 97.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 108.99
     }
    ]
   },
@@ -28962,19 +29203,19 @@
     "match": "gtin_icecat"
    },
    "offer_count": 11,
-   "min_price_eur": 36.99,
+   "min_price_eur": 36.89,
    "max_price_eur": 49.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
+    {
+     "merchant": "cdiscount",
+     "price_eur": 36.89,
+     "date": "2026-12-21"
+    },
     {
      "merchant": "boulanger",
      "price_eur": 36.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 37.5,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyloungecom",
@@ -28984,7 +29225,7 @@
     {
      "merchant": "fnac",
      "price_eur": 39.79,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfr",
@@ -28994,7 +29235,7 @@
     {
      "merchant": "darty",
      "price_eur": 39.99,
-     "date": "2026-12-19"
+     "date": "2026-12-21"
     },
     {
      "merchant": "eleclerchightechfr",
@@ -29178,6 +29419,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 36.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 36.89
     }
    ]
   },
@@ -29197,32 +29442,32 @@
    "offer_count": 11,
    "min_price_eur": 239.99,
    "max_price_eur": 349.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "cdiscount",
      "price_eur": 239.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 249.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "culturacom",
@@ -29410,6 +29655,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 239.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 239.99
     }
    ]
@@ -31096,47 +31345,47 @@
    "offer_count": 9,
    "min_price_eur": 699.99,
    "max_price_eur": 1559.95,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "darty",
      "price_eur": 699.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 773.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 773.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 809.39,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 889.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 1289.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 1423.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 1487.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -31200,6 +31449,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 699.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 699.99
     }
    ]
   },
@@ -31219,22 +31472,22 @@
    "offer_count": 9,
    "min_price_eur": 449.99,
    "max_price_eur": 962.85,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "boulanger",
      "price_eur": 449.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 449.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 449.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "ebay",
@@ -31490,6 +31743,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 449.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 449.99
     }
    ]
@@ -31802,24 +32059,24 @@
    "image": "",
    "image_credit": null,
    "offer_count": 8,
-   "min_price_eur": 779.99,
+   "min_price_eur": 775.99,
    "max_price_eur": 869.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 775.99,
+     "date": "2026-12-21"
+    },
     {
      "merchant": "eleclercfrmarketplac",
      "price_eur": 779.99,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 779.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 806.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "alternatefr",
@@ -31829,7 +32086,7 @@
     {
      "merchant": "cdiscount",
      "price_eur": 849.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
@@ -31844,7 +32101,7 @@
     {
      "merchant": "pccomponentesfr",
      "price_eur": 869.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -32079,6 +32336,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 779.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 775.99
     }
    ]
   },
@@ -32092,8 +32353,8 @@
    "image_credit": null,
    "offer_count": 8,
    "min_price_eur": 699.0,
-   "max_price_eur": 1006.28,
-   "last_date": "2026-12-20",
+   "max_price_eur": 983.45,
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "fnac",
@@ -32102,13 +32363,18 @@
     },
     {
      "merchant": "carrefourfrmarketpla",
-     "price_eur": 706.49,
-     "date": "2026-12-20"
+     "price_eur": 708.3,
+     "date": "2026-12-21"
     },
     {
-     "merchant": "pixmaniafr",
-     "price_eur": 772.72,
-     "date": "2026-12-20"
+     "merchant": "galaxusfr",
+     "price_eur": 768.31,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "manomanofr",
+     "price_eur": 788.34,
+     "date": "2026-12-21"
     },
     {
      "merchant": "cdiscount",
@@ -32117,23 +32383,18 @@
     },
     {
      "merchant": "darty",
-     "price_eur": 795.53,
-     "date": "2026-12-20"
+     "price_eur": 795.55,
+     "date": "2026-12-21"
     },
     {
-     "merchant": "manomanofr",
-     "price_eur": 852.97,
-     "date": "2026-12-20"
+     "merchant": "pixmaniafr",
+     "price_eur": 827.88,
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
-     "price_eur": 993.1,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 1006.28,
-     "date": "2026-12-20"
+     "price_eur": 983.45,
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -32356,6 +32617,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 706.49
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 708.3
     }
    ]
   },
@@ -32485,49 +32750,49 @@
    "image": "",
    "image_credit": null,
    "offer_count": 8,
-   "min_price_eur": 902.49,
+   "min_price_eur": 893.47,
    "max_price_eur": 999.99,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "ebay",
-     "price_eur": 902.49,
-     "date": "2026-12-20"
+     "price_eur": 893.47,
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 973.57,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyshopcomfr",
      "price_eur": 978.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 978.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 999.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
      "price_eur": 999.96,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 999.97,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 999.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -32586,6 +32851,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 902.49
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 893.47
     }
    ]
   },
@@ -32600,27 +32869,27 @@
    "offer_count": 8,
    "min_price_eur": 515.91,
    "max_price_eur": 759.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "kauflandfr",
      "price_eur": 515.91,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 535.46,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 549.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 593.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
@@ -32629,18 +32898,18 @@
     },
     {
      "merchant": "cdiscount",
-     "price_eur": 618.45,
-     "date": "2026-12-20"
+     "price_eur": 617.7,
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 623.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 759.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -32859,6 +33128,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 515.91
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 515.91
     }
    ]
   },
@@ -32873,42 +33146,42 @@
    "offer_count": 7,
    "min_price_eur": 206.99,
    "max_price_eur": 219.95,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "easyshopcomfr",
      "price_eur": 206.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 206.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "boulanger",
      "price_eur": 219.82,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "bosefr",
      "price_eur": 219.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "easyloungecom",
      "price_eur": 219.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "joybuyfr",
      "price_eur": 219.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "sonvideocom",
      "price_eur": 219.95,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     }
    ],
    "history": [
@@ -32967,6 +33240,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 206.99
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 206.99
     }
    ]
   },
@@ -32981,7 +33258,7 @@
    "offer_count": 7,
    "min_price_eur": 845.32,
    "max_price_eur": 2040.98,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "kauflandfr",
@@ -32989,29 +33266,29 @@
      "date": "2026-12-20"
     },
     {
-     "merchant": "galaxusfr",
-     "price_eur": 1009.0,
-     "date": "2026-12-20"
+     "merchant": "pixmaniafr",
+     "price_eur": 1025.39,
+     "date": "2026-12-21"
     },
     {
      "merchant": "darty",
-     "price_eur": 1299.0,
-     "date": "2026-12-20"
+     "price_eur": 1075.41,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 1139.0,
+     "date": "2026-12-21"
     },
     {
      "merchant": "fnac",
      "price_eur": 1299.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 1299.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 1299.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "carrefourfrmarketpla",
@@ -33247,6 +33524,10 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 845.32
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 1025.39
     }
    ]
   },
@@ -33540,438 +33821,6 @@
    ]
   },
   {
-   "id": "macbook-pro-14-m4",
-   "name": "MacBook Pro 14\" M4",
-   "brand": "Apple",
-   "category": "laptop",
-   "category_label": "Ordinateurs portables",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 5,
-   "min_price_eur": 1839.0,
-   "max_price_eur": 3355.5,
-   "last_date": "2026-12-20",
-   "offers": [
-    {
-     "merchant": "fnac",
-     "price_eur": 1839.0,
-     "date": "2026-10-20"
-    },
-    {
-     "merchant": "asgoodasnewfr",
-     "price_eur": 2155.0,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "culturacom",
-     "price_eur": 2269.0,
-     "date": "2026-11-23"
-    },
-    {
-     "merchant": "kauflandfr",
-     "price_eur": 2329.23,
-     "date": "2026-12-20"
-    },
-    {
-     "merchant": "bixotocomfr",
-     "price_eur": 3355.5,
-     "date": "2026-12-06"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-10-10",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-12",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-13",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-14",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-16",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-17",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-19",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-20",
-     "min_price_eur": 1839.0
-    },
-    {
-     "date": "2026-10-22",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-25",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-26",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-27",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-29",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-10-30",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-01",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-04",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-05",
-     "min_price_eur": 2135.0
-    },
-    {
-     "date": "2026-11-06",
-     "min_price_eur": 2135.0
-    },
-    {
-     "date": "2026-11-08",
-     "min_price_eur": 2135.0
-    },
-    {
-     "date": "2026-11-09",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-11",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-12",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-13",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-15",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-16",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-17",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-18",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-19",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-20",
-     "min_price_eur": 2269.0
-    },
-    {
-     "date": "2026-11-21",
-     "min_price_eur": 2269.0
-    },
-    {
-     "date": "2026-11-23",
-     "min_price_eur": 2269.0
-    },
-    {
-     "date": "2026-11-24",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-25",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-26",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-27",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-28",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-29",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-11-30",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-12-02",
-     "min_price_eur": 3355.5
-    },
-    {
-     "date": "2026-12-03",
-     "min_price_eur": 3355.5
-    },
-    {
-     "date": "2026-12-04",
-     "min_price_eur": 3355.5
-    },
-    {
-     "date": "2026-12-05",
-     "min_price_eur": 3355.5
-    },
-    {
-     "date": "2026-12-06",
-     "min_price_eur": 3355.5
-    },
-    {
-     "date": "2026-12-07",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-12-08",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-12-09",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-12-10",
-     "min_price_eur": 5653.78
-    },
-    {
-     "date": "2026-12-17",
-     "min_price_eur": 2155.0
-    },
-    {
-     "date": "2026-12-18",
-     "min_price_eur": 2155.0
-    },
-    {
-     "date": "2026-12-19",
-     "min_price_eur": 2155.0
-    },
-    {
-     "date": "2026-12-20",
-     "min_price_eur": 2155.0
-    }
-   ]
-  },
-  {
-   "id": "macbook-pro-16-m4",
-   "name": "MacBook Pro 16\" M4",
-   "brand": "Apple",
-   "category": "laptop",
-   "category_label": "Ordinateurs portables",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 5,
-   "min_price_eur": 2649.0,
-   "max_price_eur": 4429.0,
-   "last_date": "2026-11-27",
-   "offers": [
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 2649.0,
-     "date": "2026-10-20"
-    },
-    {
-     "merchant": "darty",
-     "price_eur": 2779.0,
-     "date": "2026-10-25"
-    },
-    {
-     "merchant": "ubaldimarketplace",
-     "price_eur": 2918.45,
-     "date": "2026-10-23"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 3243.0,
-     "date": "2026-10-23"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 4429.0,
-     "date": "2026-11-27"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-10-10",
-     "min_price_eur": 2749.0
-    },
-    {
-     "date": "2026-10-12",
-     "min_price_eur": 2749.0
-    },
-    {
-     "date": "2026-10-13",
-     "min_price_eur": 2749.0
-    },
-    {
-     "date": "2026-10-15",
-     "min_price_eur": 2749.0
-    },
-    {
-     "date": "2026-10-16",
-     "min_price_eur": 2649.0
-    },
-    {
-     "date": "2026-10-17",
-     "min_price_eur": 2649.0
-    },
-    {
-     "date": "2026-10-19",
-     "min_price_eur": 2649.0
-    },
-    {
-     "date": "2026-10-20",
-     "min_price_eur": 2649.0
-    },
-    {
-     "date": "2026-10-22",
-     "min_price_eur": 2779.0
-    },
-    {
-     "date": "2026-10-23",
-     "min_price_eur": 2779.0
-    },
-    {
-     "date": "2026-10-25",
-     "min_price_eur": 2779.0
-    },
-    {
-     "date": "2026-10-26",
-     "min_price_eur": 2779.0
-    },
-    {
-     "date": "2026-10-27",
-     "min_price_eur": 2779.0
-    },
-    {
-     "date": "2026-10-29",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-10-30",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-01",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-04",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-05",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-07",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-08",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-10",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-11",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-12",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-13",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-15",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-16",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-17",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-18",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-19",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-20",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-21",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-23",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-24",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-25",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-26",
-     "min_price_eur": 4429.0
-    },
-    {
-     "date": "2026-11-27",
-     "min_price_eur": 4429.0
-    }
-   ]
-  },
-  {
    "id": "macbook-air-13-m4",
    "name": "MacBook Air 13\" M4",
    "brand": "Apple",
@@ -33979,15 +33828,20 @@
    "category_label": "Ordinateurs portables",
    "image": "",
    "image_credit": null,
-   "offer_count": 4,
-   "min_price_eur": 1214.0,
+   "offer_count": 5,
+   "min_price_eur": 1105.0,
    "max_price_eur": 2599.0,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
+    {
+     "merchant": "asgoodasnewfr",
+     "price_eur": 1105.0,
+     "date": "2026-12-21"
+    },
     {
      "merchant": "culturacom",
      "price_eur": 1214.0,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "pixmaniafr",
@@ -34233,6 +34087,446 @@
     {
      "date": "2026-12-20",
      "min_price_eur": 1214.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 1105.0
+    }
+   ]
+  },
+  {
+   "id": "macbook-pro-14-m4",
+   "name": "MacBook Pro 14\" M4",
+   "brand": "Apple",
+   "category": "laptop",
+   "category_label": "Ordinateurs portables",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 5,
+   "min_price_eur": 1839.0,
+   "max_price_eur": 3355.5,
+   "last_date": "2026-12-21",
+   "offers": [
+    {
+     "merchant": "fnac",
+     "price_eur": 1839.0,
+     "date": "2026-10-20"
+    },
+    {
+     "merchant": "asgoodasnewfr",
+     "price_eur": 2155.0,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "culturacom",
+     "price_eur": 2269.0,
+     "date": "2026-11-23"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 2329.13,
+     "date": "2026-12-21"
+    },
+    {
+     "merchant": "bixotocomfr",
+     "price_eur": 3355.5,
+     "date": "2026-12-06"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-10-10",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-12",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-13",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-14",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-16",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-17",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-19",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-20",
+     "min_price_eur": 1839.0
+    },
+    {
+     "date": "2026-10-22",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-25",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-26",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-27",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-29",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-10-30",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-01",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-04",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-05",
+     "min_price_eur": 2135.0
+    },
+    {
+     "date": "2026-11-06",
+     "min_price_eur": 2135.0
+    },
+    {
+     "date": "2026-11-08",
+     "min_price_eur": 2135.0
+    },
+    {
+     "date": "2026-11-09",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-11",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-12",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-13",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-15",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-16",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-17",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-18",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-19",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-20",
+     "min_price_eur": 2269.0
+    },
+    {
+     "date": "2026-11-21",
+     "min_price_eur": 2269.0
+    },
+    {
+     "date": "2026-11-23",
+     "min_price_eur": 2269.0
+    },
+    {
+     "date": "2026-11-24",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-25",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-26",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-27",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-28",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-29",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-11-30",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-12-02",
+     "min_price_eur": 3355.5
+    },
+    {
+     "date": "2026-12-03",
+     "min_price_eur": 3355.5
+    },
+    {
+     "date": "2026-12-04",
+     "min_price_eur": 3355.5
+    },
+    {
+     "date": "2026-12-05",
+     "min_price_eur": 3355.5
+    },
+    {
+     "date": "2026-12-06",
+     "min_price_eur": 3355.5
+    },
+    {
+     "date": "2026-12-07",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-12-08",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-12-09",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-12-10",
+     "min_price_eur": 5653.78
+    },
+    {
+     "date": "2026-12-17",
+     "min_price_eur": 2155.0
+    },
+    {
+     "date": "2026-12-18",
+     "min_price_eur": 2155.0
+    },
+    {
+     "date": "2026-12-19",
+     "min_price_eur": 2155.0
+    },
+    {
+     "date": "2026-12-20",
+     "min_price_eur": 2155.0
+    },
+    {
+     "date": "2026-12-21",
+     "min_price_eur": 2155.0
+    }
+   ]
+  },
+  {
+   "id": "macbook-pro-16-m4",
+   "name": "MacBook Pro 16\" M4",
+   "brand": "Apple",
+   "category": "laptop",
+   "category_label": "Ordinateurs portables",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 5,
+   "min_price_eur": 2649.0,
+   "max_price_eur": 4429.0,
+   "last_date": "2026-11-27",
+   "offers": [
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 2649.0,
+     "date": "2026-10-20"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 2779.0,
+     "date": "2026-10-25"
+    },
+    {
+     "merchant": "ubaldimarketplace",
+     "price_eur": 2918.45,
+     "date": "2026-10-23"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 3243.0,
+     "date": "2026-10-23"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 4429.0,
+     "date": "2026-11-27"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-10-10",
+     "min_price_eur": 2749.0
+    },
+    {
+     "date": "2026-10-12",
+     "min_price_eur": 2749.0
+    },
+    {
+     "date": "2026-10-13",
+     "min_price_eur": 2749.0
+    },
+    {
+     "date": "2026-10-15",
+     "min_price_eur": 2749.0
+    },
+    {
+     "date": "2026-10-16",
+     "min_price_eur": 2649.0
+    },
+    {
+     "date": "2026-10-17",
+     "min_price_eur": 2649.0
+    },
+    {
+     "date": "2026-10-19",
+     "min_price_eur": 2649.0
+    },
+    {
+     "date": "2026-10-20",
+     "min_price_eur": 2649.0
+    },
+    {
+     "date": "2026-10-22",
+     "min_price_eur": 2779.0
+    },
+    {
+     "date": "2026-10-23",
+     "min_price_eur": 2779.0
+    },
+    {
+     "date": "2026-10-25",
+     "min_price_eur": 2779.0
+    },
+    {
+     "date": "2026-10-26",
+     "min_price_eur": 2779.0
+    },
+    {
+     "date": "2026-10-27",
+     "min_price_eur": 2779.0
+    },
+    {
+     "date": "2026-10-29",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-10-30",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-01",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-04",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-05",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-07",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-08",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-10",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-11",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-12",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-13",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-15",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-16",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-17",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-18",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-19",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-20",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-21",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-23",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-24",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-25",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-26",
+     "min_price_eur": 4429.0
+    },
+    {
+     "date": "2026-11-27",
+     "min_price_eur": 4429.0
     }
    ]
   },
@@ -34247,17 +34541,17 @@
    "offer_count": 4,
    "min_price_eur": 1586.99,
    "max_price_eur": 2492.83,
-   "last_date": "2026-12-20",
+   "last_date": "2026-12-21",
    "offers": [
     {
      "merchant": "easyshopcomfr",
      "price_eur": 1586.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "onbuycomfr",
      "price_eur": 1586.99,
-     "date": "2026-12-20"
+     "date": "2026-12-21"
     },
     {
      "merchant": "kauflandfr",
@@ -34493,6 +34787,10 @@
     },
     {
      "date": "2026-12-20",
+     "min_price_eur": 1586.99
+    },
+    {
+     "date": "2026-12-21",
      "min_price_eur": 1586.99
     }
    ]
