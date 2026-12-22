@@ -459,6 +459,37 @@ def partner_section():
             f'<div class="pmx-rail pmx-offers">{"".join(partner_card(p, day) for p in picks)}</div></section>')
 
 
+
+AMAZON_TAG = "prixbasmalin3-21"
+# Sélection Amazon mise en avant en tête d'accueil, du produit le plus cher au moins cher.
+# Aucun prix Amazon n'est stocké ni affiché (règles du Programme Partenaires d'Amazon).
+AMAZON_PICKS = [
+    ("Apple iPhone 18 Pro", "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-iPhone-18-Pro-Max-black-iPhone-18-Pro-black_inline.jpg.large.jpg", "s?k=Apple+iPhone+18+Pro"),
+    ("Apple MacBook Air M5", "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_skyblue__eepkvlvjzcia_large.jpg", "s?k=Apple+MacBook+Air+M5"),
+    ("PS5 Pro", "/assets/produits/ps5-pro.jpg", "s?k=PS5+Pro+console"),
+    ("Casque Sony 1000X The ColleXion", "https://cdn.uc.assets.prezly.com/f5442a12-58b4-4188-a97d-64b1caa2eb85/1000X_THE_COLLEXION_In-situation_Color_Variation-Large.jpg", "s?k=Sony+1000X+The+ColleXion"),
+    ("PS5 Slim (édition disque)", "/assets/produits/ps5-slim.jpg", "s?k=PS5+Slim+standard"),
+    ("Nintendo Switch 2 + Mario Kart World", "/assets/produits/switch-2-mario-kart.jpg", "s?k=Nintendo+Switch+2+Mario+Kart+World"),
+    ("Apple Watch Series 12", "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-Watch-Series-12-black-aluminum-with-burgundy-plaid-Sport-Loop_inline.jpg.large.jpg", "s?k=Apple+Watch+Series+12"),
+    ("JBL Boombox 3", "/assets/produits/jbl-boombox-3.jpg", "s?k=JBL+Boombox+3"),
+    ("PlayStation Portal", "/assets/produits/playstation-portal.jpg", "dp/B0DSPWD3RP"),
+]
+
+
+def amazon_section():
+    def url(path):
+        return f"https://www.amazon.fr/{path}{'&' if '?' in path else '?'}tag={AMAZON_TAG}"
+    cards = "".join(
+        f'<article class="pmx-card pmx-amazon-card"><span class="pmx-badge">Amazon</span>'
+        f'<a class="pmx-ph" href="{e(url(path))}" target="_blank" rel="sponsored nofollow noopener noreferrer"><img src="{e(img)}" alt="{e(name)}" loading="lazy" decoding="async"></a>'
+        f'<h3>{e(name)}</h3><small>Prix et disponibilité affichés sur Amazon</small>'
+        f'<a class="pmx-go" href="{e(url(path))}" target="_blank" rel="sponsored nofollow noopener noreferrer">Voir sur Amazon ↗</a></article>'
+        for name, img, path in AMAZON_PICKS)
+    return (f'<section class="pmx-sec" id="pm-amazon-picks" aria-labelledby="pmx-amazon-t"><div class="pmx-head"><h2 id="pmx-amazon-t">🟠 Les incontournables <span>sur Amazon</span></h2>'
+            f'<a href="{e(url("gp/goldbox"))}" target="_blank" rel="sponsored nofollow noopener noreferrer">Offres du jour Amazon →</a>'
+            f'<small>Liens affiliés : en tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous.</small></div>'
+            f'<div class="pmx-rail pmx-offers">{cards}</div></section>')
+
 def popular_section(products):
     eligible = {}
     for product in products:
@@ -519,6 +550,7 @@ def build_block():
 {CSS}
 <div class="pmx">
 {hero}
+{amazon_section()}
 {promo_codes_section()}
 {gta_feature_section()}
 {popular_section(all_sheets)}
