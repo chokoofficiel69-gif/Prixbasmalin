@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-22T12:03:43.245Z",
+  "fetched_at": "2026-12-22T13:06:43.423Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
@@ -159,7 +159,7 @@
     "products_with_mpn": 15529,
     "products_with_brand_mpn": 15524,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 16674,
+    "offers_with_shipping": 16698,
     "offers_with_availability": 19423,
     "offers_with_tax_included": 0,
     "products_other_category": 2258,
