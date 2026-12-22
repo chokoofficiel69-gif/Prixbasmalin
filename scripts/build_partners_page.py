@@ -152,7 +152,7 @@ def build(today=None):
 <a class="bp-go" href="/catalogue.html">Voir les références Decathlon ↗</a></article>
 <article class="bp-shop"><h3>Amazon</h3>
 <p>Parcourez les offres du jour Amazon via le lien partenaire Prix Bas Malin. Vérifiez le prix final et la disponibilité au moment de l’achat.</p>
-<a class="bp-go" href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21" target="_blank" rel="sponsored nofollow noopener">Voir les offres Amazon ↗</a></article>
+<a class="bp-go" href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin3-21" target="_blank" rel="sponsored nofollow noopener">Voir les offres Amazon ↗</a></article>
 </div></section>"""
     body = f"""<section class="bp-hero"><h1>Boutiques partenaires &amp; codes promo</h1>
 <p>Retrouvez les codes promo transmis par les marchands et les offres de nos réseaux partenaires. Chaque code indique sa période ; les prix des flux restent datés et marqués « à confirmer ».</p></section>

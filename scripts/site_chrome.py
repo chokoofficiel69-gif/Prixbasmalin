@@ -20,7 +20,7 @@ CSS_LINK = '<link rel="stylesheet" href="/css/pm-design.css">'
 # Gestionnaire de consentement : la mesure d'audience et le suivi des clics ne se chargent qu'après accord.
 CONSENT_SCRIPT = '<script src="/js/cookie-consent.js" defer></script>'
 START, END = "<!-- pm-site-header -->", "<!-- /pm-site-header -->"
-AMAZON_DEALS = "https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21"
+AMAZON_DEALS = "https://www.amazon.fr/gp/goldbox?tag=prixbasmalin3-21"
 
 ICONS = {
     "home": '<path d="M3 11 12 4l9 7v9h-6v-6H9v6H3z"/>',

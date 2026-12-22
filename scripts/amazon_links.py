@@ -20,7 +20,7 @@ from urllib.parse import urlencode, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 ASINS = ROOT / "data" / "amazon-asins.json"
-AMAZON_TAG = "prixbasmalin2-21"
+AMAZON_TAG = "prixbasmalin3-21"
 ASIN_RE = re.compile(r"^[A-Z0-9]{10}$")
 _PATH_ASIN = re.compile(r"/(?:dp|gp/product|gp/aw/d|exec/obidos/asin|o/ASIN)/([A-Z0-9]{10})(?:[/?#]|$)", re.I)
 

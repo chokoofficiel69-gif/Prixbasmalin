@@ -156,7 +156,7 @@ class SeoPagesTests(unittest.TestCase):
         self.assertIn('href="/black-friday.html"', page)
         self.assertIn('href="/cyber-monday.html"', (ROOT / "black-friday.html").read_text(encoding="utf-8"))
         self.assertIn("https://prixbasmalin.fr/cyber-monday.html", (ROOT / "sitemap.xml").read_text(encoding="utf-8"))
-        self.assertIn("tag=prixbasmalin2-21", page)
+        self.assertIn("tag=prixbasmalin3-21", page)
 
 
 if __name__ == "__main__":

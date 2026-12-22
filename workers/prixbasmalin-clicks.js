@@ -13,7 +13,7 @@
 // Aucune adresse IP, aucun User-Agent complet et aucun jeton n'est enregistré ni journalisé.
 
 const ALLOWED_ORIGINS = new Set(["https://prixbasmalin.fr", "https://www.prixbasmalin.fr"]);
-const EXPECTED_AMAZON_TAG = "prixbasmalin2-21";
+const EXPECTED_AMAZON_TAG = "prixbasmalin3-21";
 const SCHEMA_VERSION = 2;
 
 const KNOWN_BOT_UA = /bot\b|bot\/|crawl|spider|slurp|archiver|facebookexternalhit|facebookcatalog|embedly|quora link|whatsapp|telegrambot|discordbot|slackbot|linkedinbot|twitterbot|pinterestbot|headlesschrome|phantomjs|puppeteer|playwright|selenium|webdriver|python-requests|python-urllib|aiohttp|httpx|scrapy|curl\/|wget\/|libwww|httpclient|okhttp|go-http-client|java\/|node-fetch|undici|axios|postmanruntime|insomnia|lighthouse|chrome-lighthouse|pagespeed|gtmetrix|pingdom|uptimerobot|statuscake|site24x7|semrush|ahrefs|mj12|dotbot|petalbot|bytespider|gptbot|chatgpt-user|oai-searchbot|claudebot|claude-web|anthropic-ai|perplexity|ccbot|applebot|yandex|baidu|seznam|sogou|exabot|ia_archiver|feedfetcher|mediapartners|adsbot|google-inspectiontool|bingpreview|cloudflare-diagnostics/i;

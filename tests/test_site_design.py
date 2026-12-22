@@ -35,7 +35,7 @@ class SiteDesignTests(unittest.TestCase):
 
     def test_header_keeps_affiliate_and_search(self):
         html = chrome.header_html("compare")
-        self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21" target="_blank" rel="sponsored nofollow noopener"', html)
+        self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin3-21" target="_blank" rel="sponsored nofollow noopener"', html)
         self.assertIn('action="/catalogue.html"', html)
         self.assertIn('<a href="/prix/" aria-current="page">', html)
         compact = chrome.header_html("catalogue", variant="compact")

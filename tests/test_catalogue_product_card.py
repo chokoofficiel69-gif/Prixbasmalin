@@ -16,7 +16,7 @@ class CatalogueProductCardTests(unittest.TestCase):
     def test_amazon_search_is_separate_from_real_merchant_offers(self):
         self.assertNotIn('rows.push({merchant:"Amazon",price:null,', self.source)
         self.assertIn('amazonSearchButton.textContent="Découvrir aussi sur Amazon ↗";', self.source)
-        self.assertIn('tag:"prixbasmalin2-21"', self.source)
+        self.assertIn('tag:"prixbasmalin3-21"', self.source)
         self.assertIn('const rawFeedOffers=Array.isArray(p.offers)', self.source)
         self.assertIn('taxStatus==="included"', self.source)
         self.assertIn('const taxStatus=offer.priceTaxStatus||offer.price_tax_status;', self.source)

@@ -28,7 +28,7 @@ AMAZON_ASINS = amazon_links.load()
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://prixbasmalin.fr"
-AMAZON_TAG = "prixbasmalin2-21"
+AMAZON_TAG = "prixbasmalin3-21"
 SHEETS = ROOT / "data" / "fiches-produits.json"
 DEALS = ROOT / "data" / "home-deals.json"
 AI_GUIDES = ROOT / "data" / "ai-guides.json"

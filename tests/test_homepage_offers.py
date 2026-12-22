@@ -18,7 +18,7 @@ class HomepageOffersTests(unittest.TestCase):
     def test_each_price_comparison_has_an_affiliate_link(self):
         self.assertIn('buy.textContent="Voir sur Amazon ↗";', self.source)
         self.assertIn('more.textContent="Comparer les "+sheet.offer_count+" prix →";', self.source)
-        self.assertIn('"&tag=prixbasmalin2-21"', self.source)
+        self.assertIn('"&tag=prixbasmalin3-21"', self.source)
         self.assertIn('buy.rel="sponsored nofollow noopener noreferrer";', self.source)
 
     def test_merchant_ids_are_shown_with_readable_names(self):

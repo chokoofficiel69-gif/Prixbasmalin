@@ -40,7 +40,7 @@ class AsinParsingTests(unittest.TestCase):
         url = links.product_url(TEST_ASIN)
         self.assertEqual(urlsplit(url).netloc, "www.amazon.fr")
         self.assertEqual(urlsplit(url).path, f"/dp/{TEST_ASIN}")
-        self.assertEqual(parse_qs(urlsplit(url).query), {"tag": ["prixbasmalin2-21"]})
+        self.assertEqual(parse_qs(urlsplit(url).query), {"tag": ["prixbasmalin3-21"]})
 
     def test_committed_asins_are_well_formed(self):
         data = json.loads((ROOT / "data" / "amazon-asins.json").read_text(encoding="utf-8"))
@@ -65,7 +65,7 @@ class GeneratedPagesTests(unittest.TestCase):
         self.assertNotIn("/dp/", without)
         seo.AMAZON_ASINS["airpods-4"] = TEST_ASIN
         page = seo.product_page(p, SHEETS, None)
-        self.assertIn(f"https://www.amazon.fr/dp/{TEST_ASIN}?tag=prixbasmalin2-21", page)
+        self.assertIn(f"https://www.amazon.fr/dp/{TEST_ASIN}?tag=prixbasmalin3-21", page)
         self.assertIn("Voir sur Amazon", page)
 
     def test_catalogue_known_asins_use_direct_product_urls(self):
@@ -84,7 +84,7 @@ class GeneratedPagesTests(unittest.TestCase):
             parsed = urlsplit(product["sourceUrl"])
             self.assertEqual(parsed.netloc, "www.amazon.fr", product_id)
             self.assertEqual(parsed.path, f"/dp/{asin}", product_id)
-            self.assertEqual(parse_qs(parsed.query).get("tag"), ["prixbasmalin2-21"], product_id)
+            self.assertEqual(parse_qs(parsed.query).get("tag"), ["prixbasmalin3-21"], product_id)
 
     def test_black_friday_page_is_honest_and_tagged(self):
         page = (ROOT / "black-friday.html").read_text(encoding="utf-8").replace("&amp;", "&")
@@ -94,7 +94,7 @@ class GeneratedPagesTests(unittest.TestCase):
         amazon = re.findall(r'href="(https://www\.amazon\.fr/[^"]+)"', page)
         self.assertGreater(len(amazon), 10)
         for url in amazon:
-            self.assertEqual(parse_qs(urlsplit(url).query).get("tag"), ["prixbasmalin2-21"], url)
+            self.assertEqual(parse_qs(urlsplit(url).query).get("tag"), ["prixbasmalin3-21"], url)
         for pid in re.findall(r'href="/prix/([a-z0-9-]+)\.html"', page):
             self.assertTrue((ROOT / "prix" / f"{pid}.html").exists(), pid)
         self.assertIn("/js/cookie-consent.js", page)
@@ -122,7 +122,7 @@ class GeneratedPagesTests(unittest.TestCase):
             self.assertTrue((ROOT / "prix" / f"{product_id}.html").exists(), product_id)
             direct = links.product_url(entry["asin"])
             self.assertEqual(urlsplit(direct).path, f"/dp/{entry['asin']}")
-            self.assertEqual(parse_qs(urlsplit(direct).query), {"tag": ["prixbasmalin2-21"]})
+            self.assertEqual(parse_qs(urlsplit(direct).query), {"tag": ["prixbasmalin3-21"]})
 
 
 if __name__ == "__main__":

@@ -68,15 +68,15 @@ test("session : la même pendant 30 min d'activité, nouvelle après 30 min d'in
 
 test("clic Amazon : le tag est lu dans l'URL réellement ouverte ; double clic compté une fois", () => {
   const page = loadPage();
-  page.clickLink("https://www.amazon.fr/s?k=AirPods+4&tag=prixbasmalin2-21");
-  page.clickLink("https://www.amazon.fr/s?k=AirPods+4&tag=prixbasmalin2-21");
+  page.clickLink("https://www.amazon.fr/s?k=AirPods+4&tag=prixbasmalin3-21");
+  page.clickLink("https://www.amazon.fr/s?k=AirPods+4&tag=prixbasmalin3-21");
   page.sandbox.__now += 2000;
   page.clickLink("https://www.amazon.fr/s?k=AirPods+4");
   page.clickLink("https://www.fnac.com/SearchResult/ResultList.aspx?Search=AirPods");
   page.clickLink("https://prixbasmalin.fr/prix/");
   const t = page.tracks().map(x => x.body);
   assert.equal(t.length, 3, "doublon et lien interne ignorés");
-  assert.equal(t[0].affiliate_tag, "prixbasmalin2-21");
+  assert.equal(t[0].affiliate_tag, "prixbasmalin3-21");
   assert.equal(t[0].link_kind, "search");
   assert.equal(t[1].affiliate_tag, "");
   assert.equal(t[2].merchant_host, "www.fnac.com");
@@ -87,7 +87,7 @@ test("clic Amazon : le tag est lu dans l'URL réellement ouverte ; double clic c
 
 test("lien « offres du jour » Amazon classé deals", () => {
   const page = loadPage();
-  page.clickLink("https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21");
+  page.clickLink("https://www.amazon.fr/gp/goldbox?tag=prixbasmalin3-21");
   assert.equal(page.tracks()[0].body.link_kind, "deals");
 });
 

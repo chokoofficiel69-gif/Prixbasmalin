@@ -7,7 +7,7 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-TAG = "prixbasmalin2-21"
+TAG = "prixbasmalin3-21"
 
 
 def load(name):
@@ -38,7 +38,7 @@ class AmazonAffiliationTests(unittest.TestCase):
                     continue
                 if parse_qs(urlsplit(url).query).get("tag") != [TAG]:
                     bad.append(f"{path.relative_to(ROOT)}: {url[:100]}")
-        self.assertEqual(bad, [], "liens Amazon sans le tag prixbasmalin2-21")
+        self.assertEqual(bad, [], "liens Amazon sans le tag prixbasmalin3-21")
 
     def test_code_built_amazon_urls_append_the_tag(self):
         bad = []
@@ -46,7 +46,7 @@ class AmazonAffiliationTests(unittest.TestCase):
             text = path.read_text(encoding="utf-8", errors="ignore")
             for m in re.finditer(r"amazon\.fr/(?:s\?|dp/|gp/goldbox\?|gp/bestsellers\?)", text):
                 window = text[m.start():m.start() + 320]
-                if not re.search(r"tag\W{0,8}(prixbasmalin2-21|[A-Z_]*TAG\b|amazonTag)", window):
+                if not re.search(r"tag\W{0,8}(prixbasmalin3-21|[A-Z_]*TAG\b|amazonTag)", window):
                     bad.append(f"{path.relative_to(ROOT)}: {window[:90]!r}")
         self.assertEqual(bad, [])
 
@@ -92,7 +92,7 @@ class MeasurementLoadingTests(unittest.TestCase):
 
 class AmazonReportImportTests(unittest.TestCase):
     FRENCH = "Rapport tendances quotidiennes\n\nDate;Clics;Articles commandés;Articles expédiés;Revenus;Gains\n01/11/2026;12;1;1;49,90 €;1,50 €\n02/11/2026;9;0;0;0,00 €;0,00 €\nTotal;21;1;1;49,90;1,50\n"
-    ENGLISH = "Date,Tracking ID,Clicks,Ordered Items,Shipped Items,Revenue,Earnings\n2026-11-03,prixbasmalin2-21,7,2,1,\"1,234.50\",30.10\n"
+    ENGLISH = "Date,Tracking ID,Clicks,Ordered Items,Shipped Items,Revenue,Earnings\n2026-11-03,prixbasmalin3-21,7,2,1,\"1,234.50\",30.10\n"
 
     def test_french_report(self):
         rows = report.parse_report(self.FRENCH)

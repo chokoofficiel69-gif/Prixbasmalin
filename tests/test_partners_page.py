@@ -52,7 +52,7 @@ class PartnersPageTests(unittest.TestCase):
         page = bp.build(today="2026-11-23")
         self.assertIn("Decathlon via Rakuten", page)
         self.assertIn('href="/catalogue.html"', page)
-        self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin2-21"', page)
+        self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin3-21"', page)
         self.assertIn("Offres de nos réseaux partenaires", page)
 
     def test_jowissa_campaign_code_is_removed_after_expiry(self):

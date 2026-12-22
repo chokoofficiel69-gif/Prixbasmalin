@@ -18,7 +18,7 @@ from site_chrome import CONSENT_SCRIPT, CSS_LINK, header_html  # noqa: E402  (en
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://prixbasmalin.fr"
-TAG = "prixbasmalin2-21"
+TAG = "prixbasmalin3-21"
 
 
 def amazon(q):

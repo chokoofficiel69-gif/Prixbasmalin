@@ -16,7 +16,7 @@ chaque étape ci-dessous est faite à la main par le propriétaire.
 | Fuseau horaire fixe `+2 hours` | Journées décalées d’une heure en hiver | Décalage Europe/Paris calculé à chaque requête |
 | Aucune distinction robot / humain | Robots mélangés aux visiteurs | Classement prudent : humain probable, robot identifié, trafic suspect, indéterminé |
 
-**Tag Amazon** : tous les liens Amazon du site portent `tag=prixbasmalin2-21` (vérifié par
+**Tag Amazon** : tous les liens Amazon du site portent `tag=prixbasmalin3-21` (vérifié par
 `tests/test_tracking_and_affiliation.py` et par un audit navigateur). Le Worker enregistre le
 tag **lu dans l’URL réellement ouverte** ; le tableau de bord sépare les clics Amazon avec ce
 tag, sans ce tag, et les autres marchands.

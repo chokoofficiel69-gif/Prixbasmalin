@@ -1,4 +1,4 @@
-"""Conformité Amazon Partenaires (mail du 14/12/2026, compte prixbasmalin2-21) :
+"""Conformité Amazon Partenaires (mail du 14/12/2026, compte prixbasmalin3-21) :
 aucun prix Amazon stocké au-delà de 24 h, aucune fonction de suivi ou d'alerte de prix."""
 import json
 import re

@@ -47,7 +47,7 @@ function request(method, path, { body, origin = ORIGIN, ua = SAFARI, lang = "fr-
 
 const uuid = n => `00000000-0000-4000-8000-${String(n).padStart(12, "0")}`;
 const view = (n, extra = {}) => ({ schema_version: 2, event_id: uuid(n), page_path: "/prix/airpods-4.html", visitor_id: "visitor-aaaaaaaaaaaa", session_id: "session-aaaaaaaaaaaa", product_id: "airpods-4", source: "google.com", medium: "organic", campaign: "none", ...extra });
-const click = (n, extra = {}) => ({ schema_version: 2, event_id: uuid(1000 + n), page_path: "/prix/airpods-4.html", merchant_host: "www.amazon.fr", click_type: "outbound", affiliate_tag: "prixbasmalin2-21", link_kind: "search", product_id: "airpods-4", visitor_id: "visitor-aaaaaaaaaaaa", session_id: "session-aaaaaaaaaaaa", ...extra });
+const click = (n, extra = {}) => ({ schema_version: 2, event_id: uuid(1000 + n), page_path: "/prix/airpods-4.html", merchant_host: "www.amazon.fr", click_type: "outbound", affiliate_tag: "prixbasmalin3-21", link_kind: "search", product_id: "airpods-4", visitor_id: "visitor-aaaaaaaaaaaa", session_id: "session-aaaaaaaaaaaa", ...extra });
 const stats = async env => (await worker.fetch(request("GET", "/stats?days=7", { auth: "Bearer " + TOKEN }), env)).json();
 
 test("une page vue est enregistrée une seule fois par événement (double envoi maîtrisé)", async () => {
@@ -81,7 +81,7 @@ test("clics : Amazon avec tag, Amazon sans tag, autre tag, autres marchands", as
   await worker.fetch(request("POST", "/track", { body: click(4, { merchant_host: "www.fnac.com", affiliate_tag: "" }) }), env);
   const rows = db.prepare("SELECT merchant_host, affiliate_tag, has_affiliate_tag FROM outbound_clicks ORDER BY id").all();
   assert.deepEqual(rows.map(r => r.has_affiliate_tag), [1, 0, 0, null]);
-  assert.equal(rows[0].affiliate_tag, "prixbasmalin2-21");
+  assert.equal(rows[0].affiliate_tag, "prixbasmalin3-21");
   const c = (await stats(env)).commercial.clicks;
   assert.deepEqual({ total: c.total, amazon_tagged: c.amazon_tagged, amazon_untagged: c.amazon_untagged, other_merchants: c.other_merchants },
     { total: 4, amazon_tagged: 1, amazon_untagged: 2, other_merchants: 1 });
@@ -148,7 +148,7 @@ test("avant la migration : ancien comportement intact ; après : anciennes donn�
   // Ancien frontend (v1) puis nouveau frontend (v2) avant migration : rien n'échoue.
   assert.equal((await worker.fetch(request("POST", "/view", { body: { page_path: "/", visitor_id: "legacy-tab-session-1" } }), env)).status, 204);
   assert.equal((await worker.fetch(request("POST", "/view", { body: view(1) }), env)).status, 204);
-  assert.equal((await worker.fetch(request("POST", "/track", { body: { page_path: "/", merchant_host: "www.amazon.fr", click_type: "outbound", affiliate_tag: "prixbasmalin2-21" } }), env)).status, 204);
+  assert.equal((await worker.fetch(request("POST", "/track", { body: { page_path: "/", merchant_host: "www.amazon.fr", click_type: "outbound", affiliate_tag: "prixbasmalin3-21" } }), env)).status, 204);
   const before = await stats(env);
   assert.equal(before.migration_applied, false);
   assert.equal(before.commercial.clicks.amazon_tagged, 1);
@@ -169,7 +169,7 @@ test("les commandes ne viennent que d'un rapport Amazon importé", async () => {
   const db = database(); const env = { CLICKS: d1(db), ADMIN_TOKEN: TOKEN };
   for (let i = 0; i < 5; i++) await worker.fetch(request("POST", "/track", { body: click(i) }), env);
   assert.equal((await stats(env)).commercial.amazon_official, null, "des clics ne créent aucune commande");
-  db.exec("INSERT INTO amazon_reports (report_date, tracking_id, clicks, ordered_items, shipped_items, revenue_eur, earnings_eur, source_file) VALUES (date('now'), 'prixbasmalin2-21', 12, 1, 1, 49.9, 1.5, 'test.csv')");
+  db.exec("INSERT INTO amazon_reports (report_date, tracking_id, clicks, ordered_items, shipped_items, revenue_eur, earnings_eur, source_file) VALUES (date('now'), 'prixbasmalin3-21', 12, 1, 1, 49.9, 1.5, 'test.csv')");
   const official = (await stats(env)).commercial.amazon_official;
   assert.equal(official.ordered_items, 1);
   assert.equal(official.earnings_eur, 1.5);

@@ -21,7 +21,7 @@ import unicodedata
 from datetime import datetime
 from pathlib import Path
 
-DEFAULT_TAG = "prixbasmalin2-21"
+DEFAULT_TAG = "prixbasmalin3-21"
 # En-têtes reconnus (français et anglais), comparés sans accents ni casse.
 ALIASES = {
     "report_date": ["date", "jour", "day"],

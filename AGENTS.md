@@ -28,7 +28,7 @@ Ne supprime pas l'affichage tout seul.
 
 Le site n'a encore rapporté aucun euro. Toute session de travail doit d'abord servir cet objectif :
 1. **Faire venir des visiteurs.** Travailler le référencement Google (pages indexables, contenu utile, liens internes, sitemap), IndexNow et les contenus faciles à partager.
-2. **Faire cliquer vers les marchands partenaires.** Liens affiliés Awin, Rakuten et Amazon (tag prixbasmalin2-21) bien visibles, offres partenaires et codes promo officiels.
+2. **Faire cliquer vers les marchands partenaires.** Liens affiliés Awin, Rakuten et Amazon (tag prixbasmalin3-21) bien visibles, offres partenaires et codes promo officiels.
 3. **Garder un site propre et pro** : vraies photos marchandes, prix datés, rien de cassé.
 
 La conformité et la sécurité restent obligatoires, mais elles ne doivent pas bloquer l'avancement.
