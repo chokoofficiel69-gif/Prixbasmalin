@@ -557,8 +557,8 @@ GUIDES = [
 ]
 
 EXISTING = [
-    ("guide-choisir-smartphone", "Comment choisir un smartphone sans payer trop cher ?", "Écran, autonomie, stockage, photo et mises à jour."),
-    ("guide-cadeaux", "Guide cadeaux 2026 : idées pour tous les budgets", "Des idées high-tech, beauté, mode et enfants."),
+    ("guide-choisir-smartphone", "Comment choisir un smartphone sans payer trop cher ?", "Autonomie, stockage, écran, photo et durée des mises à jour : les critères qui comptent selon votre usage, et comment vérifier une promotion."),
+    ("guide-cadeaux", "Idées cadeaux : comment choisir selon la personne et le budget", "Anniversaire, Noël, naissance : une méthode simple pour trouver un cadeau utile selon la personne et votre budget, sans se tromper."),
 ]
 
 

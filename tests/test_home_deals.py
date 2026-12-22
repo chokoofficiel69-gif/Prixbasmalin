@@ -243,8 +243,11 @@ class HomeDealsTests(unittest.TestCase):
 
     def test_homepage_sections_partners_and_affiliate_rel(self):
         page = (ROOT / "index.html").read_text(encoding="utf-8")
-        for marker in ('id="pm-partners"', 'id="pm-top-prices"', 'id="pm-gifts"', 'fetch("/data/home-deals.json"'):
+        for marker in ('id="pm-partners"', 'id="pm-gifts"', 'fetch("/data/home-deals.json"'):
             self.assertIn(marker, page)
+        # Rubriques en double retirées pour AdSense (22/12/2026) : pas de contenu caché ni de chargement sans fin.
+        for removed in ('id="pm-top-prices"', 'id="live-comparisons"', 'id="deals"', "Chargement des comparaisons", 'href="#deals"'):
+            self.assertNotIn(removed, page)
         self.assertIn('href="https://www.amazon.fr/gp/goldbox?tag=prixbasmalin3-21"', page)
         # Les liens restent masqués tant que le statut joined n’est pas confirmé.
         self.assertIn('data-partner="decathlon" data-authorization-status="joined" data-href="https://click.linksynergy.com/deeplink?id=GnFjGr9kD3Y&amp;mid=44806&amp;murl=https%3A%2F%2Fwww.decathlon.fr%2F" target="_blank" rel="sponsored nofollow noopener" hidden', page)

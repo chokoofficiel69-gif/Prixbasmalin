@@ -82,3 +82,6 @@ a.pm-card:hover,a.pm-card:focus-visible{transform:translateY(-3px)}
 .pm-cards{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
 @media(min-width:760px){.pm-cards{grid-template-columns:repeat(auto-fill,minmax(200px,1fr))!important}}
 @media(prefers-reduced-motion:reduce){a.pm-card{transition:none}}
+/* Encadrés « L'astuce » des guides : texte foncé sur fond clair (il était blanc, donc illisible). */
+main .tip,main .tip p,main .tip li,main .tip strong{color:#252a32!important}
+main .tip a{color:#b84700!important}
