@@ -461,18 +461,22 @@ def partner_section():
 
 
 AMAZON_TAG = "prixbasmalin3-21"
-# Sélection Amazon mise en avant en tête d'accueil, du produit le plus cher au moins cher.
+# Sélection Amazon mise en avant en tête d'accueil, classée par commission estimée en euros
+# (prix × taux de la catégorie Amazon.fr : maison 6 %, mode 8 %, high-tech 3 %, consoles 1 %).
 # Aucun prix Amazon n'est stocké ni affiché (règles du Programme Partenaires d'Amazon).
 AMAZON_PICKS = [
+    ("Dreame X50 Ultra (aspirateur robot)", "/assets/produits/dreame-x50-ultra.jpg", "s?k=Dreame+X50+Ultra"),
+    ("Samsung Galaxy S26 Ultra", "/assets/produits/galaxy-s26-ultra.jpg", "s?k=Samsung+Galaxy+S26+Ultra"),
     ("Apple iPhone 18 Pro", "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-iPhone-18-Pro-Max-black-iPhone-18-Pro-black_inline.jpg.large.jpg", "s?k=Apple+iPhone+18+Pro"),
     ("Apple MacBook Air M5", "https://www.apple.com/v/macbook-air/z/images/overview/design/color/design_top_skyblue__eepkvlvjzcia_large.jpg", "s?k=Apple+MacBook+Air+M5"),
-    ("PS5 Pro", "/assets/produits/ps5-pro.jpg", "s?k=PS5+Pro+console"),
     ("Casque Sony 1000X The ColleXion", "https://cdn.uc.assets.prezly.com/f5442a12-58b4-4188-a97d-64b1caa2eb85/1000X_THE_COLLEXION_In-situation_Color_Variation-Large.jpg", "s?k=Sony+1000X+The+ColleXion"),
+    ("Apple Watch Series 12", "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-Watch-Series-12-black-aluminum-with-burgundy-plaid-Sport-Loop_inline.jpg.large.jpg", "s?k=Apple+Watch+Series+12"),
+    ("Jean Levi’s 501 Original", "https://lsco.scene7.com/is/image/lsco/005013220-front-pdp?fit=crop%2C1&fmt=jpeg&hei=700&op_usm=0.6%2C0.6%2C8&qlt=85&resMode=sharp2&wid=700", "s?k=Levi%27s+501+Original+homme"),
+    ("Polo Lacoste L.12.12 Original", "https://image1.lacoste.com/dw/image/v2/AAQM_PRD/on/demandware.static/Sites-FR-Site/Sites-master/fr/dwda797075/L1212_166_24.jpg?impolicy=zoom&imwidth=700", "s?k=polo+Lacoste+L.12.12+homme"),
+    ("JBL Boombox 3", "/assets/produits/jbl-boombox-3.jpg", "s?k=JBL+Boombox+3"),
+    ("PS5 Pro", "/assets/produits/ps5-pro.jpg", "s?k=PS5+Pro+console"),
     ("PS5 Slim (édition disque)", "/assets/produits/ps5-slim.jpg", "s?k=PS5+Slim+standard"),
     ("Nintendo Switch 2 + Mario Kart World", "/assets/produits/switch-2-mario-kart.jpg", "s?k=Nintendo+Switch+2+Mario+Kart+World"),
-    ("Apple Watch Series 12", "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-Watch-Series-12-black-aluminum-with-burgundy-plaid-Sport-Loop_inline.jpg.large.jpg", "s?k=Apple+Watch+Series+12"),
-    ("JBL Boombox 3", "/assets/produits/jbl-boombox-3.jpg", "s?k=JBL+Boombox+3"),
-    ("PlayStation Portal", "/assets/produits/playstation-portal.jpg", "dp/B0DSPWD3RP"),
 ]
 
 
