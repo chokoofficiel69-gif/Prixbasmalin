@@ -92,7 +92,7 @@ MERCHANTS = {
     "eleclerchightechfr": ("E.Leclerc High-Tech", lambda q: "https://www.e.leclerc/recherche?" + urlencode({"q": q})),
     "eleclercfrmarketplac": ("E.Leclerc Marketplace", lambda q: "https://www.e.leclerc/recherche?" + urlencode({"q": q})),
 }
-NAMES = {
+NAMES = {"carrefourfrmarketpla": "Carrefour (marketplace)", 
     "pixmaniafr": "Pixmania", "onbuycomfr": "OnBuy", "joybuyfr": "Joybuy", "alternatefr": "Alternate",
     "pccomponentesfr": "PcComponentes", "helloedgefr": "Hello Edge", "sonvideocom": "Son-Vidéo.com",
     "getgoodscomfr": "GetGoods", "inmacwstorecom": "Inmac wstore", "grouponfr": "Groupon", "topbizfr": "Topbiz",

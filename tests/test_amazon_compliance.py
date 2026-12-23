@@ -45,6 +45,8 @@ class AmazonComplianceTests(unittest.TestCase):
         self.assertNotIn('data-nav="alerts"', index)
         self.assertNotIn("alert", (ROOT / "js" / "prix-malin-auth.js").read_text(encoding="utf-8").lower())
         self.assertNotIn("historique", visible_text(ROOT / "index.html").lower())
+        self.assertNotIn("Évolution du plus bas prix", index)
+        self.assertNotIn("Voir tous les relevés", index)
         catalogue = (ROOT / "catalogue.html").read_text(encoding="utf-8")
         self.assertNotIn("card.append(alertButton", catalogue)
         self.assertNotIn("document.body.append(pmGlobalAlert)", catalogue)
