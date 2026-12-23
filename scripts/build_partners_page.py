@@ -76,6 +76,7 @@ def campaign_codes():
             "conditions": c["description"],
             "debut": c["start"],
             "fin": c["end"],
+            "fin_non_annoncee": c.get("end_unannounced") is True,
             "url": c["url"],
             "exclusif": False,
         }
@@ -85,7 +86,7 @@ def campaign_codes():
 
 def code_card(c):
     excl = '<span class="bp-ex">Exclusif Prix Bas Malin</span>' if c.get("exclusif") is True else ""
-    validity = ("Disponible du " + seo.date_fr(c["debut"]) + " au " + seo.date_fr(c["fin"])) if c.get("debut") else ("Valable jusqu’au " + seo.date_fr(c["fin"]))
+    validity = "Sans date de fin annoncée par le marchand" if c.get("fin_non_annoncee") else ("Disponible du " + seo.date_fr(c["debut"]) + " au " + seo.date_fr(c["fin"])) if c.get("debut") else ("Valable jusqu’au " + seo.date_fr(c["fin"]))
     return (f'<article class="bp-code" data-debut="{e(c.get("debut") or "")}" data-fin="{e(c["fin"])}">{excl}<small>{e(c["marchand"])}</small>'
             f'<strong>{e(c["reduction"])}</strong><p>{e(c["conditions"])}</p>'
             f'<div class="bp-copy"><code>{e(c["code"])}</code><button type="button" data-code="{e(c["code"])}">Copier</button></div>'

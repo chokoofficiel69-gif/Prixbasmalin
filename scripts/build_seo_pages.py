@@ -92,7 +92,7 @@ MERCHANTS = {
     "eleclerchightechfr": ("E.Leclerc High-Tech", lambda q: "https://www.e.leclerc/recherche?" + urlencode({"q": q})),
     "eleclercfrmarketplac": ("E.Leclerc Marketplace", lambda q: "https://www.e.leclerc/recherche?" + urlencode({"q": q})),
 }
-NAMES = {
+NAMES = {"carrefourfrmarketpla": "Carrefour (marketplace)", 
     "pixmaniafr": "Pixmania", "onbuycomfr": "OnBuy", "joybuyfr": "Joybuy", "alternatefr": "Alternate",
     "pccomponentesfr": "PcComponentes", "helloedgefr": "Hello Edge", "sonvideocom": "Son-Vidéo.com",
     "getgoodscomfr": "GetGoods", "inmacwstorecom": "Inmac wstore", "grouponfr": "Groupon", "topbizfr": "Topbiz",
@@ -790,7 +790,7 @@ def partner_codes_section(today=None):
         return ""
     cards = "".join(
         f'<div class="card pm-code" data-start="{e(c["start"])}" data-end="{e(c["end"])}"><div class="c">'
-        f'<small>{e(c["merchant"])} · du {date_fr(c["start"])} au {date_fr(c["end"])}</small>'
+        f'<small>{e(c["merchant"])} · {"sans date de fin annoncée" if c.get("end_unannounced") else "du " + date_fr(c["start"]) + " au " + date_fr(c["end"])}</small>'
         f'<b>{e(c["description"])}</b><strong>Code : <code>{e(c["code"])}</code> ({e(c["discount"])})</strong>'
         f'<a class="buy" href="{e(c["url"])}" target="_blank" rel="sponsored nofollow noopener">Voir l’offre ↗</a></div></div>'
         for c in codes)

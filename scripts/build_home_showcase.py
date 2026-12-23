@@ -103,19 +103,7 @@ def offer_card(p):
             f'<a class="pmx-ph" href="/prix/{e(p["id"])}.html"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy" decoding="async"></a>'
             f'<h3>{e(p["name"])}</h3><small>Plus bas prix relevé</small><strong>{seo.euro(best["price_eur"])}</strong>'
             f'<small>chez {e(seo.merchant_name(best["merchant"]))} · le {seo.date_fr(best["date"])}</small>'
-            f'<ul>{rows}</ul><a class="pmx-go" href="/prix/{e(p["id"])}.html">Comparer les prix →</a></article>')
-
-
-def sparkline(p):
-    hist = p.get("history") or []
-    if len(hist) < 2:
-        return ""
-    ys = [h["min_price_eur"] for h in hist]
-    lo, hi = min(ys), max(ys)
-    span = (hi - lo) or 1
-    pts = " ".join(f"{6 + i * 228 / (len(ys) - 1):.1f},{58 - (y - lo) * 46 / span:.1f}" for i, y in enumerate(ys))
-    return (f'<svg viewBox="0 0 240 64" role="img" aria-label="Évolution du plus bas prix relevé">'
-            f'<polyline points="{pts}" fill="none" stroke="#ffb02e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/></svg>')
+            f'<ul>{rows}</ul><a class="pmx-go" href="/prix/{e(p["id"])}.html">Voir les boutiques →</a></article>')
 
 
 def compare_block(p):
@@ -124,14 +112,14 @@ def compare_block(p):
         f'<li><span class="m">{e(seo.merchant_name(o["merchant"]))}</span>'
         f'{"<em>Plus bas relevé</em>" if i == 0 else "<em class=\"x\"></em>"}'
         f'<b>{seo.euro(o["price_eur"])}</b><small>{seo.date_fr(o["date"])}</small>'
-        f'<a href="/prix/{e(p["id"])}.html">Comparer →</a></li>'
+        f'<a href="/prix/{e(p["id"])}.html">Boutiques →</a></li>'
         for i, o in enumerate(p["offers"][:4]))
     gap = p["max_price_eur"] - p["min_price_eur"]
     return f"""<section class="pmx-sec pmx-compare" aria-labelledby="pmx-compare-t">
 <div class="pmx-head"><h2 id="pmx-compare-t">📊 Comparatif de prix <span>relevés</span></h2><small>Un exemple réel : prix communiqués par les marchands et datés</small></div>
-<div class="pmx-cmp"><div class="pmx-cmp-p"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"><div><h3>{e(p["name"])}</h3><small>{p["offer_count"]} marchands relevés ces {FRESH_DAYS} derniers jours</small><a class="pmx-btn" href="/prix/{e(p["id"])}.html">Voir tous les relevés</a></div></div>
+<div class="pmx-cmp"><div class="pmx-cmp-p"><img src="{e(p["image"])}" alt="{e(p["name"])}" loading="lazy"><div><h3>{e(p["name"])}</h3><small>{p["offer_count"]} marchands relevés ces {FRESH_DAYS} derniers jours</small><a class="pmx-btn" href="/prix/{e(p["id"])}.html">Voir les boutiques</a></div></div>
 <ul class="pmx-cmp-l">{rows}</ul>
-<div class="pmx-cmp-g"><small>Écart entre marchands</small><strong>{seo.euro(gap)}</strong><small>entre le plus bas et le plus haut relevé ces {FRESH_DAYS} derniers jours</small>{sparkline(p)}<small>Plus bas relevé : {seo.euro(best["price_eur"])} le {seo.date_fr(best["date"])}</small></div></div>
+<div class="pmx-cmp-g"><small>Écart entre marchands</small><strong>{seo.euro(gap)}</strong><small>entre le plus bas et le plus haut relevé ces {FRESH_DAYS} derniers jours</small><small>Plus bas relevé : {seo.euro(best["price_eur"])} le {seo.date_fr(best["date"])}</small></div></div>
 </section>"""
 
 
@@ -417,7 +405,7 @@ def partner_card(p, day):
 
 # Partenaires Awin les mieux rémunérés d'abord (taux Awin relevés le 15/12/2026) ; un code n'apparaît
 # que pour un programme rejoint et pendant sa période de validité.
-PROMO_PRIORITY = ["87255", "59933", "107814", "115393", "36144", "131739", "122426"]
+PROMO_PRIORITY = ["132460", "87255", "59933", "107814", "115393", "36144", "131739", "122426"]
 
 
 def promo_codes_section(today=None):
@@ -438,11 +426,12 @@ def promo_codes_section(today=None):
     if len(codes) < 2:
         return ""
     cards = "".join(
-        f'<article class="pmx-card pmx-promo-card" data-end="{e(c["end"])}"><small>{e(c["merchant"])} · jusqu’au {seo.date_fr(c["end"])}</small>'
+        f'<article class="pmx-card pmx-promo-card" data-end="{e(c["end"])}"><small>{e(c["merchant"])} · {"sans date de fin annoncée" if c.get("end_unannounced") else "jusqu’au " + seo.date_fr(c["end"])}</small>'
         f'<h3>{e(c["description"])}</h3><p class="pmx-promo-code">Code <b>{e(c["code"])}</b> · {e(c["discount"])}</p>'
         f'<a class="pmx-go" href="{e(c["url"])}" target="_blank" rel="sponsored nofollow noopener">J’en profite →</a></article>'
         for _, c in codes[:8])
-    return ('<section class="pmx-sec" id="pm-promo-codes" aria-labelledby="pmx-codes-t"><div class="pmx-head"><h2 id="pmx-codes-t">🎁 Codes promo de Noël <span>chez nos partenaires</span></h2>'
+    heading = "🎁 Codes promo de Noël" if "-11-15" <= today[4:] <= "-12-25" else "🏷️ Codes promo du moment"
+    return (f'<section class="pmx-sec" id="pm-promo-codes" aria-labelledby="pmx-codes-t"><div class="pmx-head"><h2 id="pmx-codes-t">{heading} <span>chez nos partenaires</span></h2>'
             '<a href="/boutiques-partenaires.html">Toutes les boutiques →</a><small>Codes officiels fournis par les marchands · liens partenaires, sans surcoût pour vous</small></div>'
             f'<div class="pmx-rail pmx-offers">{cards}</div></section>'
             '<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".pmx-promo-card").forEach(function(el){if(d>el.dataset.end)el.remove();});})();</script>')
@@ -561,7 +550,7 @@ def build_block():
 {promo_codes_section()}
 {gta_feature_section()}
 {popular_section(all_sheets)}
-<section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tout le comparateur →</a><small>Les produits les plus recherchés, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
+<section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tous les produits →</a><small>Les produits les plus recherchés, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
 <div class="pmx-rail pmx-offers">{"".join(offer_card(p) for p in top)}</div></section>
 <section class="pmx-sec" aria-labelledby="pmx-noel-t"><div class="pmx-head"><h2 id="pmx-noel-t">🎄 Guides cadeaux de <span>Noël</span></h2><a href="/guides.html">Tous les guides →</a><small>Les bons critères pour offrir sans se tromper</small></div>
 <div class="pmx-noel"><a href="/guide-cadeaux-noel-2026.html"><b>🎁 Idées cadeaux 2026</b><small>Les cadeaux qui font plaisir</small></a><a href="/guide-quel-bijou-offrir.html"><b>💍 Quel bijou offrir ?</b><small>Or, argent, tailles</small></a><a href="/guide-quelle-montre-offrir.html"><b>⌚ Quelle montre offrir ?</b><small>Taille, quartz, bracelet</small></a><a href="/guide-quelle-machine-a-cafe-choisir.html"><b>☕ Machine à café</b><small>Capsules, grains, filtre</small></a><a href="/guide-quelle-ps5-choisir.html"><b>🎮 Quelle PS5 choisir ?</b><small>Slim, Digital ou Pro</small></a><a href="/guide-cadeaux-derniere-minute.html"><b>⏰ Dernière minute</b><small>Livré à temps pour Noël</small></a></div></section>
