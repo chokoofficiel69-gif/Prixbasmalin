@@ -11,7 +11,7 @@ import re
 import sys
 from html import escape as e
 from pathlib import Path
-from urllib.parse import urlencode
+from urllib.parse import quote, urlencode
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from site_chrome import CONSENT_SCRIPT, CSS_LINK, header_html  # noqa: E402  (en-tête commun)
@@ -31,6 +31,12 @@ AWIN_PUBLISHER = "3137386"
 def awin(mid):
     """Lien Awin vers la page d'accueil d'un marchand dont le programme est accepté (lien standard Awin)."""
     return f"https://www.awin1.com/cread.php?awinmid={mid}&awinaffid={AWIN_PUBLISHER}"
+
+
+def decathlon(q):
+    """Lien Rakuten Advertising vers la recherche Decathlon (programme 44806, accepté)."""
+    target = "https://www.decathlon.fr/search?" + urlencode({"Ntt": q}, quote_via=quote)
+    return "https://click.linksynergy.com/deeplink?" + urlencode({"id": "GnFjGr9kD3Y", "mid": "44806", "murl": target})
 
 
 def out(label, url):
@@ -135,7 +141,7 @@ GUIDES = [
             ("3. Moteur, freins et poids", """<p>Le <strong>moteur dans la roue arrière</strong> est simple et abordable, idéal en ville. Le <strong>moteur pédalier</strong> (au centre) donne une assistance plus naturelle et grimpe mieux les côtes, mais coûte plus cher. Préférez les <strong>freins à disque</strong>, plus efficaces sous la pluie, surtout hydrauliques. Enfin, vérifiez le <strong>poids</strong> si vous devez porter le vélo dans des escaliers : beaucoup de modèles dépassent 20 kg.</p>"""),
             ("4. Ce que dit la loi en France", """<p>Un vélo à assistance électrique (VAE) doit respecter trois règles : un moteur de <strong>250 W</strong> de puissance nominale maximum, une assistance qui <strong>se coupe à 25 km/h</strong>, et une assistance qui ne fonctionne <strong>que si l'on pédale</strong>. Au-delà, c'est un cyclomoteur, avec immatriculation, assurance et casque homologué obligatoires.</p>
 <div class="tip"><strong>Bon à savoir :</strong> des aides à l'achat existent parfois au niveau de l'État, de la région ou de la commune. Renseignez-vous avant d'acheter, certaines doivent être demandées dans un délai précis après l'achat.</div>"""),
-            ("5. Où acheter et comparer", f"""<p>Privilégiez une marque qui assure le <strong>service après-vente</strong> et vend des <strong>pièces détachées</strong> en France. Notre partenaire {out("Fiido", awin("85523"))} propose notamment des vélos électriques pliants et urbains. Vous pouvez aussi comparer les {out("vélos électriques pliants", amazon("vélo électrique pliant"))} et les {out("vélos électriques urbains", amazon("vélo électrique ville"))}.</p>"""),
+            ("5. Où acheter et comparer", f"""<p>Privilégiez une marque qui assure le <strong>service après-vente</strong> et vend des <strong>pièces détachées</strong> en France. Notre partenaire {out("Fiido", awin("85523"))} propose notamment des vélos électriques pliants et urbains. {out("Decathlon", decathlon("vélo électrique"))}, également partenaire, a un large rayon vélo. Vous pouvez aussi comparer les {out("vélos électriques pliants", amazon("vélo électrique pliant"))} et les {out("vélos électriques urbains", amazon("vélo électrique ville"))}.</p>"""),
             ("6. Les pièges à éviter", """<ol class="checklist">
 <li><strong>Se fier à l'autonomie annoncée</strong> sans regarder les Wh de la batterie.</li>
 <li><strong>Acheter un modèle non conforme</strong> (plus de 25 km/h ou accélérateur sans pédaler) : il n'est pas autorisé sur la voie publique comme un vélo.</li>
@@ -148,7 +154,7 @@ GUIDES = [
             ("Faut-il une assurance pour un vélo électrique ?", "Pour un VAE conforme (250 W, 25 km/h, assistance au pédalage), l'assurance n'est pas obligatoire, mais une responsabilité civile et une assurance vol sont recommandées."),
             ("Vélo pliant ou vélo urbain ?", "Pliant si vous combinez avec le train ou le métro, ou si la place manque. Urbain pour les trajets plus longs et plus de confort."),
         ],
-        "links": [("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Vélos électriques sur Amazon", amazon("vélo électrique")), ("Boutique Fiido", awin("85523"))],
+        "links": [("Guide cadeaux de Noël", "/guide-cadeaux-noel-2026.html"), ("Vélos électriques sur Amazon", amazon("vélo électrique")), ("Boutique Fiido", awin("85523")), ("Vélos électriques chez Decathlon", decathlon("vélo électrique"))],
     },
     {
         "slug": "guide-camera-surveillance-choisir",
@@ -278,7 +284,7 @@ GUIDES = [
             ("4. Sécurité de la maison : la caméra connectée", f"""<p>Une caméra Wi-Fi permet de surveiller son logement, un animal ou l'entrée depuis son téléphone. Les critères qui comptent : la <strong>résolution</strong> (2K ou plus pour lire une plaque ou un visage), la <strong>vision nocturne</strong>, la <strong>détection de personnes</strong> (qui évite les alertes inutiles) et le <strong>stockage</strong> : carte microSD locale ou abonnement cloud. Pour l'extérieur, vérifiez l'indice d'étanchéité (IP65 ou plus).</p>
 <p>Notre partenaire {out("Imou", awin("122426"))} propose des caméras intérieures et extérieures, avec stockage local possible sans abonnement. Tous les critères sont dans notre <a href="/guide-camera-surveillance-choisir.html">guide caméra de surveillance</a>.</p>"""),
             ("5. Mobilité : le vélo électrique, gros cadeau à plusieurs", f"""<p>Pour un cadeau commun, le vélo électrique change vraiment le quotidien. Regardez l'<strong>autonomie réelle</strong> (souvent inférieure à l'annonce en hiver ou en côte), le <strong>poids</strong> si le vélo doit monter des escaliers, le type de <strong>cadre</strong> (pliant pour le train ou l'appartement) et la disponibilité des <strong>pièces détachées</strong>. En France, un vélo à assistance électrique doit couper l'assistance à 25 km/h.</p>
-<p>Notre partenaire {out("Fiido", awin("85523"))} propose notamment des modèles pliants et urbains. Voir aussi notre <a href="/guide-velo-electrique-choisir.html">guide vélo électrique</a>.</p>"""),
+<p>Notre partenaire {out("Fiido", awin("85523"))} propose notamment des modèles pliants et urbains, et {out("Decathlon", decathlon("vélo électrique"))} a aussi un rayon vélo électrique. Voir aussi notre <a href="/guide-velo-electrique-choisir.html">guide vélo électrique</a>.</p>"""),
             ("6. Quel cadeau pour qui ? Nos idées par profil", f"""<p><strong>Pour un ado</strong> : des <a href="/guide-ecouteurs-sans-fil-petit-prix.html">écouteurs sans fil</a>, une manette ou un jeu vidéo (vérifiez l'âge indiqué par le logo PEGI sur la boîte), une enceinte Bluetooth ou une carte cadeau de sa boutique préférée. À cet âge, mieux vaut un objet qu'il a demandé qu'une surprise risquée.</p>
 <p><strong>Pour un couple ou des parents</strong> : un appareil qui simplifie le quotidien (<a href="/guide-air-fryer-pas-cher.html">air fryer</a>, <a href="/guide-quelle-machine-a-cafe-choisir.html">machine à café</a>, <a href="/guide-choisir-aspirateur-robot.html">aspirateur robot</a>) ou un beau linge de maison. Un cadeau commun pour le foyer évite les doublons.</p>
 <p><strong>Pour des grands-parents</strong> : des objets simples à utiliser et chaleureux : plaid, cadre photo numérique, bijou ou montre avec un grand cadran lisible. Évitez les appareils qui demandent une application compliquée à installer.</p>
@@ -544,7 +550,7 @@ GUIDES = [
 </ol>"""),
             ("5. Retours, garantie et achats en ligne", """<p>Un article soldé reste couvert par la <strong>garantie légale de conformité</strong> : en cas de défaut, le vendeur doit réparer, remplacer ou rembourser, même pendant les soldes.</p>
 <p>En ligne, auprès d'un professionnel, vous disposez en principe de <strong>14 jours de rétractation</strong> après réception, soldes compris. En magasin, l'échange d'un article sans défaut dépend de la politique de l'enseigne : demandez-la avant de payer.</p>"""),
-            ("6. Les rayons à surveiller", """<p>Les soldes d'hiver sont particulièrement intéressants pour la <a href="/mode.html">mode</a> (manteaux, baskets, pulls), la <a href="/maison-deco.html">maison et la déco</a> (linge, petit électroménager), le sport et le <a href="/high-tech.html">high-tech</a> de la génération précédente.</p>
+            ("6. Les rayons à surveiller", f"""<p>Les soldes d'hiver sont particulièrement intéressants pour la <a href="/mode.html">mode</a> (manteaux, baskets, pulls), la <a href="/maison-deco.html">maison et la déco</a> (linge, petit électroménager), le {out("sport chez Decathlon", decathlon("soldes"))} et le <a href="/high-tech.html">high-tech</a> de la génération précédente.</p>
 <p>Avant de payer, regardez <a href="/boutiques-partenaires.html">les codes promo officiels de nos partenaires</a> : certains se cumulent avec les soldes. Retrouvez aussi les produits de nos marchands partenaires dans <a href="/catalogue.html">le catalogue</a> : chaque fiche indique la date du prix affiché, à confirmer chez le marchand.</p>"""),
         ],
         "faq": [

@@ -161,11 +161,93 @@ def amazon_link(p):
 
 
 def merchant_link(mid, query, p=None):
+    """(url, libellé, affilié), ou None si le marchand n'a pas de lien direct (on ne renvoie plus vers Google)."""
     if mid == "amazon" and p is not None and AMAZON_ASINS.get(p["id"]):
         return amazon_links.product_url(AMAZON_ASINS[p["id"]]), "Voir le produit", True
     if mid in MERCHANTS:
         return MERCHANTS[mid][1](query), "Rechercher", mid == "amazon"
-    return "https://www.google.com/search?" + urlencode({"q": merchant_name(mid) + " " + query}), "Rechercher", False
+    return None
+
+
+# Topbiz (Awin 22812, programme accepté le 21/12/2026) : lien rémunéré vers le produit exact du flux si son code-barres
+# y figure, sinon vers une recherche Topbiz contrôlée à la main (bon produit en premier résultat).
+TOPBIZ_AWIN_ID = "22812"
+TOPBIZ_GTINS = {
+    "airpods-4": ("0195949688591",),
+    "airpods-max": ("0195949544163", "0195949544309", "0195949544583"),
+    "dualsense": ("0711719575894",),
+    "manette-switch-pro": ("0045496430528",),
+}
+# Recherches ouvertes et vérifiées sur topbiz.fr le 23/12/2026 : n'ajouter une fiche qu'après avoir vu le bon produit en tête.
+# Non vendus ce jour-là (ne pas ajouter) : iPhone 15, GTA 6, JBL Boombox 3, Roborock Saros 10R, manette Switch 2 Pro, Xbox Series S.
+TOPBIZ_SEARCHES = {
+    "airpods-4-anc": "0195949689673",
+    "airpods-pro-3": "0195950543742",
+    "apple-watch-series-12": "Apple Watch Series 12",
+    "apple-watch-ultra-4": "Apple Watch Ultra 4",
+    "dreame-x50-ultra": "Dreame X50 Ultra Complete",
+    "dualsense-edge": "0711719028918",
+    "galaxy-s26-ultra": "Samsung Galaxy S26 Ultra",
+    "galaxy-tab-s11": "8806097712046",
+    "galaxy-watch-8": "Samsung Galaxy Watch8",
+    "galaxy-z-flip-8": "Samsung Galaxy Z Flip8",
+    "galaxy-z-fold-8": "8806099348847",
+    "garmin-fenix-8": "Garmin fenix 8",
+    "ipad-mini-a20-pro": "Apple iPad mini A20 Pro",
+    "iphone-16": "Apple iPhone 16",
+    "iphone-17-pro": "Apple iPhone 17 Pro",
+    "iphone-18-pro-max": "Apple iPhone 18 Pro",
+    "iphone-air": "Apple iPhone Air",
+    "mac-mini-m6": "Apple Mac mini M6",
+    "ps5-pro": "0711719024040",
+    "ps5-slim": "0711719021247",
+    "ps5-slim-digital": "0711719020837",
+    "switch-2": "0045496337414",
+    "switch-lite": "0045496453404",
+}
+AWIN_STATUS = ROOT / "data" / "awin-sync-status.json"
+AWIN_PRODUCTS = ROOT / "data" / "awin-products.json"
+
+
+def load_topbiz():
+    """(programme accepté, {code-barres: lien Awin}) d'après la dernière synchronisation Awin."""
+    try:
+        joined = {str(a.get("id")) for a in json.loads(AWIN_STATUS.read_text(encoding="utf-8")).get("joined_advertisers") or []}
+        products = json.loads(AWIN_PRODUCTS.read_text(encoding="utf-8")).get("products") or []
+    except (OSError, ValueError):
+        return False, {}
+    return TOPBIZ_AWIN_ID in joined, {x["gtin"]: x["sourceUrl"] for x in products
+                                      if x.get("merchant") == "Topbiz FR" and x.get("gtin") and x.get("availability") == "in_stock"
+                                      and str(x.get("sourceUrl") or "").startswith("https://www.awin1.com/")}
+
+
+TOPBIZ_JOINED, TOPBIZ_LINKS = load_topbiz()
+
+
+def topbiz_link(p):
+    """(url, libellé) du lien partenaire Topbiz pour cette fiche, ou None."""
+    if not TOPBIZ_JOINED:
+        return None
+    for gtin in TOPBIZ_GTINS.get(p["id"], ()):
+        if gtin in TOPBIZ_LINKS:
+            return TOPBIZ_LINKS[gtin], "Voir le produit"
+    if p["id"] in TOPBIZ_SEARCHES:
+        target = "https://www.topbiz.fr/recherche-rapide?" + urlencode({"q": TOPBIZ_SEARCHES[p["id"]]}, quote_via=quote)
+        return "https://www.awin1.com/cread.php?" + urlencode({"awinmid": TOPBIZ_AWIN_ID, "awinaffid": "3137386", "ued": target}), "Rechercher"
+    return None
+
+
+def shop_links(p):
+    """Boutiques affichées sur la fiche (hors Amazon) : partenaires rémunérés d'abord, puis les autres par ordre alphabétique."""
+    q, rows = query_for(p), []
+    topbiz = topbiz_link(p)
+    if topbiz:
+        rows.append(("topbizfr", *topbiz, True))
+    for mid in sorted({o["merchant"] for o in p.get("offers") or []} - {"amazon", "topbizfr"}, key=lambda m: merchant_name(m).lower()):
+        link = merchant_link(mid, q, p)
+        if link:
+            rows.append((mid, *link))
+    return rows
 
 
 def query_for(p):
@@ -300,9 +382,9 @@ def historical_lowest_offer(p):
 
 def product_card(p, now=None):
     """Carte produit sans prix : conformité Amazon Partenaires (aucun suivi ni historique de prix)."""
-    merchants = len({o["merchant"] for o in p.get("offers") or []})
+    merchants = 1 + len(shop_links(p))  # Amazon + boutiques réellement affichées sur la fiche
     return (f'<a class="card pm-card" href="/prix/{e(p["id"])}.html">{visual(p)}<div class="c"><small>{e(p["category_label"])} · {e(p["brand"])}</small>'
-            f'<b>{e(p["name"])}</b><small>Où l’acheter : {merchants} boutiques</small></div></a>')
+            f'<b>{e(p["name"])}</b><small>Où l’acheter : {merchants} boutique{"s" if merchants > 1 else ""}</small></div></a>')
 
 
 def trend_sentence(p):
@@ -382,19 +464,17 @@ def similar_products(p, sheets, limit=8):
 
 def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     """Fiche « où acheter » : aucun prix, aucun historique, aucune alerte (conformité Amazon Partenaires, 15/12/2026)."""
-    q = query_for(p)
-    seen, merchants = set(), []
-    for o in sorted(p.get("offers") or [], key=lambda o: merchant_name(o["merchant"]).lower()):
-        if o["merchant"] in seen or o["merchant"] == "amazon":
-            continue
-        seen.add(o["merchant"])
-        merchants.append(o["merchant"])
+    merchants = shop_links(p)
+    topbiz = next((m for m in merchants if m[0] == "topbizfr"), None)
     rows = []
-    for mid in merchants:
-        url, label, aff = merchant_link(mid, q, p)
+    for mid, url, label, aff in merchants:
         rel = "sponsored nofollow noopener" if aff else "nofollow noopener"
-        refurb = ' <small style="color:#6b7280;font-weight:600">· reconditionné</small>' if mid in REFURBISHED else ""
-        rows.append(f'<tr><td><b>{e(merchant_name(mid))}</b>{refurb}</td><td><a class="go" href="{e(url)}" target="_blank" rel="{rel}">{label}</a></td></tr>')
+        note = ' <small style="color:#6b7280;font-weight:600">· reconditionné</small>' if mid in REFURBISHED else ""
+        if aff:
+            note += ' <small style="color:#6b7280;font-weight:600">· partenaire</small>'
+        rows.append(f'<tr><td><b>{e(merchant_name(mid))}</b>{note}</td><td><a class="go" href="{e(url)}" target="_blank" rel="{rel}">{label}</a></td></tr>')
+    topbiz_cta = (f'<a class="cta pm-btn pm-btn-block" href="{e(topbiz[1])}" target="_blank" rel="sponsored nofollow noopener">{"Voir" if topbiz[2] == "Voir le produit" else "Rechercher"} chez Topbiz ↗</a>\n'
+                  if topbiz else "")
     similar = similar_products(p, sheets)
     cat_slug = CATEGORY_SLUGS.get(p["category"], p["category"])
     amz_url, amz_label, amz_direct = amazon_link(p)
@@ -403,7 +483,7 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     description = fit_description(f"{p['name']} ({p['brand']}) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.")
     faq = [
         (f"Où acheter {p['name']} ?",
-         f"Plusieurs boutiques en ligne proposent {p['name']} : Amazon et {len(merchants)} autres marchands listés sur cette page. Les liens ouvrent la recherche du produit chez chaque marchand."),
+         f"Plusieurs boutiques en ligne proposent {p['name']} : Amazon et {len(merchants)} autre{'s' if len(merchants) > 1 else ''} marchand{'s' if len(merchants) > 1 else ''} sur cette page. Les liens ouvrent la recherche du produit chez chaque marchand."),
         ("Quel est le prix ?",
          "Le prix et la disponibilité sont ceux affichés par le marchand au moment de l’achat : ouvrez le lien de la boutique pour les voir."),
     ]
@@ -423,11 +503,11 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
 <div class="hero"><div><h1>Où acheter {e(p['name'])}</h1><div style="color:#5b6474;font-weight:700">{e(p['brand'])} · {e(p['category_label'])}</div>
 <p class="from">Comparez les boutiques : le prix et la disponibilité sont affichés par chaque marchand.</p></div>{visual(p)}</div>
 {credit}<a class="cta pm-btn pm-btn-amazon pm-btn-block" href="{e(amz_url)}" target="_blank" rel="sponsored nofollow noopener">{amz_label}</a>
-<a class="cta pm-btn pm-btn-compare pm-btn-block" href="#boutiques">Voir les autres boutiques</a>
+{topbiz_cta}<a class="cta pm-btn pm-btn-compare pm-btn-block" href="#boutiques">Voir les autres boutiques</a>
 </article>
 {editorial_html(p, editorial, sheets) if editorial else ""}<section class="panel" id="boutiques"><h2>Boutiques en ligne pour {e(p['name'])}</h2>
 <table><thead><tr><th>Marchand</th><th><span style="position:absolute;left:-9999px">Lien</span></th></tr></thead><tbody>{''.join(rows)}</tbody></table>
-<p class="source" style="color:#6b7280">Les liens ouvrent la recherche du produit chez le marchand ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison sur son site.</p>
+<p class="source" style="color:#6b7280">Les liens ouvrent la recherche du produit chez le marchand ; vérifiez la référence exacte, le prix final, la disponibilité et la livraison sur son site.{' Les boutiques « partenaire » nous versent une commission et sont affichées en premier.' if topbiz else ''}</p>
 </section>
 {category_partners_html(p["category"])}{"" if editorial else ai_guide_html(guide)}<section class="panel"><h2>Questions fréquentes</h2><dl>{faq_html}</dl></section>
 {f'<section class="panel"><h2>Autres {e(p["category_label"].lower())}</h2><div class="grid pm-cards">{"".join(product_card(s) for s in similar)}</div><p><a href="/prix/{cat_slug}.html">Tous les {e(p["category_label"].lower())} →</a></p></section>' if similar else f'<p class="source"><a href="/prix/{cat_slug}.html">{e(p["category_label"])} →</a> · <a href="/prix/#toutes-les-fiches">Toutes les fiches</a></p>'}
