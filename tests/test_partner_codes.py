@@ -23,6 +23,13 @@ class PartnerCodesTest(unittest.TestCase):
         self.assertNotIn("BFCM35", seo.partner_codes_section("2026-12-02"))
         self.assertEqual(seo.partner_codes_section("2099-01-01"), "")
 
+    def test_code_without_announced_end_never_shows_an_invented_date(self):
+        html = seo.partner_codes_section("2026-12-23")
+        card = html.split("SHAPE10")[0].rsplit('<div class="card pm-code"', 1)[1]
+        self.assertIn("sans date de fin annoncée", card)
+        self.assertNotIn("31/01/2027", card)
+        self.assertNotIn("SHAPE10", seo.partner_codes_section("2027-02-01"))
+
 
 if __name__ == "__main__":
     unittest.main()

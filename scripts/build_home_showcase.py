@@ -417,7 +417,7 @@ def partner_card(p, day):
 
 # Partenaires Awin les mieux rémunérés d'abord (taux Awin relevés le 15/12/2026) ; un code n'apparaît
 # que pour un programme rejoint et pendant sa période de validité.
-PROMO_PRIORITY = ["87255", "59933", "107814", "115393", "36144", "131739", "122426"]
+PROMO_PRIORITY = ["132460", "87255", "59933", "107814", "115393", "36144", "131739", "122426"]
 
 
 def promo_codes_section(today=None):
@@ -438,11 +438,12 @@ def promo_codes_section(today=None):
     if len(codes) < 2:
         return ""
     cards = "".join(
-        f'<article class="pmx-card pmx-promo-card" data-end="{e(c["end"])}"><small>{e(c["merchant"])} · jusqu’au {seo.date_fr(c["end"])}</small>'
+        f'<article class="pmx-card pmx-promo-card" data-end="{e(c["end"])}"><small>{e(c["merchant"])} · {"sans date de fin annoncée" if c.get("end_unannounced") else "jusqu’au " + seo.date_fr(c["end"])}</small>'
         f'<h3>{e(c["description"])}</h3><p class="pmx-promo-code">Code <b>{e(c["code"])}</b> · {e(c["discount"])}</p>'
         f'<a class="pmx-go" href="{e(c["url"])}" target="_blank" rel="sponsored nofollow noopener">J’en profite →</a></article>'
         for _, c in codes[:8])
-    return ('<section class="pmx-sec" id="pm-promo-codes" aria-labelledby="pmx-codes-t"><div class="pmx-head"><h2 id="pmx-codes-t">🎁 Codes promo de Noël <span>chez nos partenaires</span></h2>'
+    heading = "🎁 Codes promo de Noël" if "-11-15" <= today[4:] <= "-12-25" else "🏷️ Codes promo du moment"
+    return (f'<section class="pmx-sec" id="pm-promo-codes" aria-labelledby="pmx-codes-t"><div class="pmx-head"><h2 id="pmx-codes-t">{heading} <span>chez nos partenaires</span></h2>'
             '<a href="/boutiques-partenaires.html">Toutes les boutiques →</a><small>Codes officiels fournis par les marchands · liens partenaires, sans surcoût pour vous</small></div>'
             f'<div class="pmx-rail pmx-offers">{cards}</div></section>'
             '<script>(function(){var d=new Date().toISOString().slice(0,10);document.querySelectorAll(".pmx-promo-card").forEach(function(el){if(d>el.dataset.end)el.remove();});})();</script>')

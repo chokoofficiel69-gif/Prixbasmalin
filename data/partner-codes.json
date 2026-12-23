@@ -2,6 +2,17 @@
   "note": "Codes promo autorisés par les annonceurs (campagnes rejointes dans le réseau d'affiliation). Ne jamais ajouter un code sans campagne officielle.",
   "codes": [
     {
+      "merchant": "BESHAP",
+      "description": "Lingerie gainante : réduction cumulable avec les offres du site",
+      "code": "SHAPE10",
+      "discount": "10 % de réduction",
+      "start": "2026-12-22",
+      "end": "2027-01-31",
+      "end_unannounced": true,
+      "url": "https://www.awin1.com/cread.php?awinmid=132460&awinaffid=3137386",
+      "source": "E-mail Awin de l'annonceur BESHAP (programme 132460) du 22/12/2026 ; aucune date de fin annoncée, code à revérifier avant le 31/01/2027"
+    },
+    {
       "merchant": "Jowissa",
       "description": "Montres et bijoux suisses : offre officielle Black Friday et Cyber Monday",
       "code": "BFCM35",
