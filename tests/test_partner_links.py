@@ -18,7 +18,7 @@ class PartnerLinksTests(unittest.TestCase):
 
     def test_topbiz_ids_exist_and_partner_comes_first(self):
         ids = {p["id"] for p in SHEETS}
-        self.assertLessEqual(set(b.TOPBIZ_SEARCHES) | set(b.TOPBIZ_GTINS), ids)
+        self.assertLessEqual(set(b.TOPBIZ_SEARCHES), ids)
         for p in SHEETS:
             rows = b.shop_links(p)
             self.assertTrue(rows, p["id"])

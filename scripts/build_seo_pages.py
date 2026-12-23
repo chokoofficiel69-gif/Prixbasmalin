@@ -169,23 +169,20 @@ def merchant_link(mid, query, p=None):
     return None
 
 
-# Topbiz (Awin 22812, programme accepté le 21/12/2026) : lien rémunéré vers le produit exact du flux si son code-barres
-# y figure, sinon vers une recherche Topbiz contrôlée à la main (bon produit en premier résultat).
+# Topbiz (Awin 22812, programme accepté le 21/12/2026) : lien rémunéré vers une recherche Topbiz contrôlée à la main,
+# par code-barres quand c'est possible (le flux Awin importé est plafonné à 3 000 produits qui changent : on ne s'y fie pas).
 TOPBIZ_AWIN_ID = "22812"
-TOPBIZ_GTINS = {
-    "airpods-4": ("0195949688591",),
-    "airpods-max": ("0195949544163", "0195949544309", "0195949544583"),
-    "dualsense": ("0711719575894",),
-    "manette-switch-pro": ("0045496430528",),
-}
 # Recherches ouvertes et vérifiées sur topbiz.fr le 23/12/2026 : n'ajouter une fiche qu'après avoir vu le bon produit en tête.
 # Non vendus ce jour-là (ne pas ajouter) : iPhone 15, GTA 6, JBL Boombox 3, Roborock Saros 10R, manette Switch 2 Pro, Xbox Series S.
 TOPBIZ_SEARCHES = {
+    "airpods-4": "0195949688591",
     "airpods-4-anc": "0195949689673",
+    "airpods-max": "0195949544583",
     "airpods-pro-3": "0195950543742",
     "apple-watch-series-12": "Apple Watch Series 12",
     "apple-watch-ultra-4": "Apple Watch Ultra 4",
     "dreame-x50-ultra": "Dreame X50 Ultra Complete",
+    "dualsense": "0711719575894",
     "dualsense-edge": "0711719028918",
     "galaxy-s26-ultra": "Samsung Galaxy S26 Ultra",
     "galaxy-tab-s11": "8806097712046",
@@ -199,6 +196,7 @@ TOPBIZ_SEARCHES = {
     "iphone-18-pro-max": "Apple iPhone 18 Pro",
     "iphone-air": "Apple iPhone Air",
     "mac-mini-m6": "Apple Mac mini M6",
+    "manette-switch-pro": "0045496430528",
     "ps5-pro": "0711719024040",
     "ps5-slim": "0711719021247",
     "ps5-slim-digital": "0711719020837",
@@ -206,35 +204,26 @@ TOPBIZ_SEARCHES = {
     "switch-lite": "0045496453404",
 }
 AWIN_STATUS = ROOT / "data" / "awin-sync-status.json"
-AWIN_PRODUCTS = ROOT / "data" / "awin-products.json"
 
 
-def load_topbiz():
-    """(programme accepté, {code-barres: lien Awin}) d'après la dernière synchronisation Awin."""
+def topbiz_joined():
+    """Programme Topbiz toujours accepté d'après la dernière synchronisation Awin."""
     try:
-        joined = {str(a.get("id")) for a in json.loads(AWIN_STATUS.read_text(encoding="utf-8")).get("joined_advertisers") or []}
-        products = json.loads(AWIN_PRODUCTS.read_text(encoding="utf-8")).get("products") or []
+        status = json.loads(AWIN_STATUS.read_text(encoding="utf-8"))
     except (OSError, ValueError):
-        return False, {}
-    return TOPBIZ_AWIN_ID in joined, {x["gtin"]: x["sourceUrl"] for x in products
-                                      if x.get("merchant") == "Topbiz FR" and x.get("gtin") and x.get("availability") == "in_stock"
-                                      and str(x.get("sourceUrl") or "").startswith("https://www.awin1.com/")}
+        return False
+    return any(str(a.get("id")) == TOPBIZ_AWIN_ID for a in status.get("joined_advertisers") or [])
 
 
-TOPBIZ_JOINED, TOPBIZ_LINKS = load_topbiz()
+TOPBIZ_JOINED = topbiz_joined()
 
 
 def topbiz_link(p):
     """(url, libellé) du lien partenaire Topbiz pour cette fiche, ou None."""
-    if not TOPBIZ_JOINED:
+    if not TOPBIZ_JOINED or p["id"] not in TOPBIZ_SEARCHES:
         return None
-    for gtin in TOPBIZ_GTINS.get(p["id"], ()):
-        if gtin in TOPBIZ_LINKS:
-            return TOPBIZ_LINKS[gtin], "Voir le produit"
-    if p["id"] in TOPBIZ_SEARCHES:
-        target = "https://www.topbiz.fr/recherche-rapide?" + urlencode({"q": TOPBIZ_SEARCHES[p["id"]]}, quote_via=quote)
-        return "https://www.awin1.com/cread.php?" + urlencode({"awinmid": TOPBIZ_AWIN_ID, "awinaffid": "3137386", "ued": target}), "Rechercher"
-    return None
+    target = "https://www.topbiz.fr/recherche-rapide?" + urlencode({"q": TOPBIZ_SEARCHES[p["id"]]}, quote_via=quote)
+    return "https://www.awin1.com/cread.php?" + urlencode({"awinmid": TOPBIZ_AWIN_ID, "awinaffid": "3137386", "ued": target}), "Rechercher"
 
 
 def shop_links(p):
@@ -473,7 +462,7 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
         if aff:
             note += ' <small style="color:#6b7280;font-weight:600">· partenaire</small>'
         rows.append(f'<tr><td><b>{e(merchant_name(mid))}</b>{note}</td><td><a class="go" href="{e(url)}" target="_blank" rel="{rel}">{label}</a></td></tr>')
-    topbiz_cta = (f'<a class="cta pm-btn pm-btn-block" href="{e(topbiz[1])}" target="_blank" rel="sponsored nofollow noopener">{"Voir" if topbiz[2] == "Voir le produit" else "Rechercher"} chez Topbiz ↗</a>\n'
+    topbiz_cta = (f'<a class="cta pm-btn pm-btn-block" href="{e(topbiz[1])}" target="_blank" rel="sponsored nofollow noopener">Rechercher chez Topbiz ↗</a>\n'
                   if topbiz else "")
     similar = similar_products(p, sheets)
     cat_slug = CATEGORY_SLUGS.get(p["category"], p["category"])
