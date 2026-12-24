@@ -665,20 +665,42 @@ def gift_page(slug, label, items, all_budgets, joined_ids=None):
                   f"/idees-cadeaux/{slug}.html", body, [("Accueil", "/"), ("Idées cadeaux", "/idees-cadeaux/"), (label, f"/idees-cadeaux/{slug}.html")])
 
 
+GIFT_ADVICE = """<section class="panel"><h2>Quel cadeau pour qui ?</h2><ul>
+<li><strong>Pour un proche qui aime la technologie</strong> : des écouteurs, une enceinte ou une montre connectée. Vérifiez d’abord la marque de son téléphone. Voir <a href="/guide-ecouteurs-sans-fil-petit-prix.html">bien choisir des écouteurs</a>.</li>
+<li><strong>Pour un adolescent</strong> : une manette, un jeu ou un accessoire compatible avec sa console. Demandez le modèle exact à la famille. Voir <a href="/prix/consoles.html">les consoles</a> et <a href="/guide-quelle-ps5-choisir.html">quelle PS5 choisir</a>.</li>
+<li><strong>Pour un sportif</strong> : un accessoire utile plutôt qu’un vêtement à la taille incertaine. Pour des chaussures, lisez <a href="/guide-chaussures-running-choisir.html">notre guide running</a>.</li>
+<li><strong>Pour un amateur de café</strong> : une machine adaptée à ses habitudes, ou un joli moulin. Voir <a href="/guide-quelle-machine-a-cafe-choisir.html">quelle machine à café choisir</a>.</li>
+<li><strong>Pour un couple ou une occasion marquante</strong> : un bijou ou une montre, simple et facile à porter. Voir <a href="/guide-quel-bijou-offrir.html">quel bijou offrir</a> et <a href="/guide-quelle-montre-offrir.html">quelle montre offrir</a>.</li>
+<li><strong>Pour toute la famille</strong> : une tablette partagée ou un appareil de cuisine. Voir <a href="/guide-tablette-choisir.html">quelle tablette choisir</a>.</li>
+</ul></section>
+<section class="panel"><h2>Fixer son budget en trois étapes</h2><ol>
+<li><strong>Décidez du total avant de chercher</strong>, livraison et emballage compris.</li>
+<li><strong>Pensez au cadeau à plusieurs</strong> : trois petites participations permettent souvent d’offrir un objet durable plutôt que trois gadgets.</li>
+<li><strong>Comptez les accessoires indispensables</strong> : piles, carte mémoire, câble, jeu ou étui. Un cadeau inutilisable le jour même déçoit.</li>
+</ol></section>
+<section class="panel"><h2>Avant de commander</h2><ul>
+<li>Contrôlez la date de livraison annoncée et le nom du vendeur.</li>
+<li>Gardez la facture ou demandez un ticket cadeau.</li>
+<li>Lisez le délai de retour : il peut être écoulé le jour où le cadeau est ouvert.</li>
+<li>Regardez <a href="/boutiques-partenaires.html#codes">les codes promo de nos partenaires</a> avant de payer.</li>
+</ul><p>Pour aller plus loin : <a href="/guide-cadeaux.html">notre méthode pour choisir un cadeau</a>, <a href="/guide-soldes-hiver-2027.html">les dates des soldes d’hiver 2027</a> et <a href="/guides.html">tous nos guides d’achat</a>.</p></section>"""
+
+
 def gift_index(budgets_with_items, joined_ids=None):
     sections = "".join(
         f'<section class="panel"><h2><a style="color:inherit" href="/idees-cadeaux/{s}.html">{e(l)}</a></h2><div class="grid pm-cards">{"".join(gift_card(p, joined_ids) for p in items[:6])}</div>'
         f'<p><a href="/idees-cadeaux/{s}.html">Voir les {len(items)} idées →</a></p></section>'
         for s, l, _, _, items in budgets_with_items if items
     )
+    # Mention gardée, mais en bas de page : en haut, la rubrique semblait vide.
     empty = "" if sections else (
-        '<p class="notice">Aucune offre avec prix TTC confirmé et date marchande de moins de 48 h n’est disponible actuellement. '
-        'Les prix incomplets ou périmés sont masqués. Consultez le catalogue pour découvrir les produits sans prix affiché.</p>'
+        '<p class="source">Aucune offre avec prix TTC confirmé et date marchande de moins de 48 h n’est disponible actuellement. '
+        'Les prix incomplets ou périmés sont masqués. Consultez le catalogue pour découvrir les produits.</p>'
     )
-    body = f"""<section class="panel"><h1>Idées cadeaux de Noël par budget</h1>
-<p>Les prix ne sont affichés que lorsque le flux marchand confirme le TTC et fournit une date marchande récente. Les montants peuvent évoluer ; vérifiez le prix final et la livraison avant achat.</p>{empty}</section>{sections}"""
-    return layout("Idées cadeaux de Noël | Prix Bas Malin",
-                  "Sélection de cadeaux issue de flux marchands autorisés. Les prix sont masqués si la date marchande récente ou le statut TTC ne sont pas confirmés.",
+    body = f"""<section class="panel"><h1>Idées cadeaux par personne et par budget</h1>
+<p>Un bon cadeau n’est pas forcément cher : il répond à un vrai besoin ou à un goût connu. Voici nos pistes pour un anniversaire, une naissance, la Saint-Valentin ou Noël, avec un guide pour chaque type de cadeau.</p></section>{sections}{GIFT_ADVICE}{empty}"""
+    return layout("Idées cadeaux par personne et budget | Prix Bas Malin",
+                  "Idées cadeaux pour un parent, un ado, un sportif ou un couple : pistes par personne, méthode pour fixer son budget et conseils pour pouvoir échanger.",
                   "/idees-cadeaux/", body, [("Accueil", "/"), ("Idées cadeaux", "/idees-cadeaux/")])
 
 

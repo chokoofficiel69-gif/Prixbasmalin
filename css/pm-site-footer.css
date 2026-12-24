@@ -59,3 +59,14 @@ body::after{
 @media(prefers-reduced-motion:reduce){
   body::before,body::after{transition:none!important;animation:none!important}
 }
+
+/* Lisibilité : texte foncé sur les blocs clairs, texte clair sur le fond sombre (contrôle du 24/12/2026) */
+#pm-cookie-banner .pm-cookie-title{color:#17213a!important}
+#mailForm label,#prospectForm label,#providerForm label,.provider-form h2,main .bottom h2,main .empty strong,#demande .template{color:#1f2430!important}
+main .panel>.source{color:#5b6472!important}
+#main-content #discoveryTitle,#main-content #products .pm-product-row-head h3{color:#f5f7fa!important}
+.pm-c2-offers .pm-c2-empty{color:#4b5260!important}
+.pm-c2-offers a.pm-c2-offer-cta{background:#14804a!important;color:#fff!important}
+#pmVerifiedComparisonEmpty a{color:#b84700!important}
+/* Le raccourci « Menu principal » recouvrait le bouton « Soutenir » */
+body .pm-home-shortcut{bottom:72px}
