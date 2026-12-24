@@ -4,7 +4,7 @@
   "source_url": "https://prixtracker.fr/donnees/prix-par-marchand.csv",
   "license": "Licence Ouverte 2.0",
   "attribution": "Source : PrixTracker (prixtracker.fr/donnees), réutilisé sous Licence Ouverte 2.0 via data.gouv.fr.",
-  "generated_at": "2026-12-24T12:43:31.063Z",
+  "generated_at": "2026-12-24T13:17:11.146Z",
   "dataset_period": {
     "from": "2026-10-09",
     "to": "2026-12-23"

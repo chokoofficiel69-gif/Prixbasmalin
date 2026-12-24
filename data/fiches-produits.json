@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_from": "data/prixtracker-prices.json",
- "source_generated_at": "2026-12-24T12:43:31.063Z",
+ "source_generated_at": "2026-12-24T13:17:11.146Z",
  "dataset_period": {
   "from": "2026-10-09",
   "to": "2026-12-23"
