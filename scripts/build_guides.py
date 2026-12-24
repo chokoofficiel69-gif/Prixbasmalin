@@ -45,6 +45,277 @@ def out(label, url):
 
 GUIDES = [
     {
+        "slug": "guide-soldes-hiver-2027",
+        "title": "Soldes d'hiver 2027 : dates et bons plans | Prix Bas Malin",
+        "h1": "Soldes d'hiver 2027 : dates, démarques et méthode pour acheter au bon prix",
+        "description": "Soldes d'hiver 2027 du 6 janvier au 9 février : dates par département, démarques, prix de référence, retours et méthode pour repérer les vraies réductions.",
+        "eyebrow": "Guide pratique · Soldes",
+        "crumb": ("Offres du moment", "/offres.html"),
+        "lead": "Les soldes d'hiver 2027 commencent le mercredi 6 janvier 2027 à 8 h dans la plupart des départements et se terminent le mardi 9 février 2027, une semaine plus tard que prévu. En ligne comme en boutique, voici comment préparer vos achats, suivre les démarques et éviter les fausses bonnes affaires.",
+        "sections": [
+            ("1. Les dates des soldes d'hiver 2027", """<p>Dans la grande majorité de la France métropolitaine, les soldes d'hiver 2027 se déroulent <strong>du mercredi 6 janvier 2027 à 8 h au mardi 9 février 2027</strong>. Elles durent exceptionnellement <strong>cinq semaines au lieu de quatre</strong>, d'après l'arrêté du 22 décembre 2026. Les mêmes dates s'appliquent aux sites marchands qui vendent en France.</p>
+<p>Quelques territoires ont un calendrier décalé : en <strong>Meurthe-et-Moselle, Meuse, Moselle et Vosges</strong>, les soldes commencent plus tôt, le samedi 2 janvier 2027. La durée y est aussi portée à cinq semaines. Plusieurs territoires d'outre-mer ont leurs propres dates :</p>
+<div class="tablewrap"><table><thead><tr><th>Territoire</th><th>Début des soldes d'hiver 2027</th></tr></thead><tbody>
+<tr><td>Cas général en métropole</td><td>Mercredi 6 janvier, 8 h</td></tr>
+<tr><td>Meurthe-et-Moselle, Meuse, Moselle, Vosges</td><td>Samedi 2 janvier</td></tr>
+<tr><td>Guadeloupe</td><td>Samedi 2 janvier</td></tr>
+<tr><td>Saint-Pierre-et-Miquelon</td><td>Mercredi 20 janvier</td></tr>
+<tr><td>Saint-Barthélemy et Saint-Martin</td><td>Samedi 1er mai</td></tr>
+<tr><td>La Réunion</td><td>Samedi 4 septembre (soldes d'été dès le 6 février)</td></tr>
+</tbody></table></div>
+<p class="muted">Source : <a href="https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-dates-des-soldes" target="_blank" rel="noopener">entreprises.gouv.fr</a>, consulté le 24 décembre 2026.</p>"""),
+            ("2. Préparez votre liste dès maintenant", """<p>Les meilleures affaires partent dans les premières heures. Notez dès aujourd'hui les produits que vous voulez vraiment, leur référence exacte (taille, couleur, capacité) et le prix maximal que vous êtes prêt à payer.</p>
+<p>Ajoutez-les à vos favoris chez les marchands et comparez les boutiques sur <a href="/prix/">nos fiches « Où acheter »</a> avant de valider.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le prix que vous voyez en décembre est votre point de comparaison. Si l'article soldé coûte à peine moins cher, ce n'est pas une vraie affaire.</div>"""),
+            ("3. Comment vérifier qu'une réduction est réelle", """<p>Une annonce de réduction doit se calculer à partir du <strong>prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents</strong> (article L112-1-1 du Code de la consommation). Méfiez-vous des pourcentages spectaculaires sur des prix de départ que vous n'avez jamais vus.</p>
+<p>Pendant les soldes, les articles soldés doivent avoir été proposés à la vente depuis au moins un mois avant le début des soldes. Un produit « spécial soldes » arrivé la veille ne peut donc pas être soldé.</p>"""),
+            ("4. Démarques : quand acheter ?", """<p>La plupart des enseignes appliquent une première remise dès l'ouverture, puis une <strong>deuxième et une troisième démarque</strong> au fil des semaines. Plus vous attendez, plus le prix baisse, mais plus le choix de tailles et de couleurs diminue.</p>
+<ol class="checklist">
+<li><strong>Le premier jour</strong> : pour les articles très demandés (tailles courantes, high-tech, nouveautés).</li>
+<li><strong>Les 2e et 3e semaines</strong> : pour la mode et la maison, quand les démarques s'accumulent.</li>
+<li><strong>La dernière semaine</strong> : pour les fins de séries, si la taille ou le modèle vous importe peu.</li>
+</ol>"""),
+            ("5. Retours, garantie et achats en ligne", """<p>Un article soldé reste couvert par la <strong>garantie légale de conformité</strong> : en cas de défaut, le vendeur doit réparer, remplacer ou rembourser, même pendant les soldes.</p>
+<p>En ligne, auprès d'un professionnel, vous disposez en principe de <strong>14 jours de rétractation</strong> après réception, soldes compris. En magasin, l'échange d'un article sans défaut dépend de la politique de l'enseigne : demandez-la avant de payer.</p>"""),
+            ("6. Les rayons à surveiller", f"""<p>Les soldes d'hiver sont particulièrement intéressants pour la <a href="/mode.html">mode</a> (manteaux, baskets, pulls), la <a href="/maison-deco.html">maison et la déco</a> (linge, petit électroménager), le {out("sport chez Decathlon", decathlon("soldes"))} et le <a href="/high-tech.html">high-tech</a> de la génération précédente.</p>
+<p>Avant de payer, regardez <a href="/boutiques-partenaires.html">les codes promo officiels de nos partenaires</a> : certains se cumulent avec les soldes. Pour préparer vos achats : <a href="/guide-soldes-high-tech.html">que choisir en high-tech pendant les soldes</a>, <a href="/guide-chaussures-running-choisir.html">quelles chaussures de running</a> et <a href="/guide-lingerie-gainante-choisir.html">comment choisir une lingerie gainante</a>. Retrouvez aussi les produits de nos marchands partenaires dans <a href="/catalogue.html">le catalogue</a> : chaque fiche indique la date du prix affiché, à confirmer chez le marchand.</p>"""),
+        ],
+        "faq": [
+            ("Quand commencent les soldes d'hiver 2027 ?", "Le mercredi 6 janvier 2027 à 8 h dans la plupart des départements, jusqu'au mardi 9 février 2027. Quatre départements de l'Est (54, 55, 57, 88) commencent le samedi 2 janvier."),
+            ("Les soldes en ligne ont-elles les mêmes dates ?", "Oui, dans le cas général. Les sites de vente en ligne suivent le calendrier national, du 6 janvier au 9 février 2027, quel que soit le lieu du siège de l'entreprise."),
+            ("Peut-on retourner un article soldé ?", "En ligne, vous avez en principe 14 jours de rétractation. En magasin, l'échange d'un article sans défaut n'est pas obligatoire, sauf si l'enseigne le propose. La garantie légale s'applique toujours en cas de défaut."),
+        ],
+        "links": [("Voir le catalogue", "/catalogue.html"), ("Où acheter", "/prix/"), ("Guide : payer moins cher en ligne", "/guide-payer-moins-cher-en-ligne.html")],
+    },
+    {
+        "slug": "guide-soldes-high-tech",
+        "title": "Soldes high-tech 2027 : quoi acheter ? | Prix Bas Malin",
+        "h1": "Soldes high-tech 2027 : que faut-il acheter, et que faut-il éviter ?",
+        "description": "Smartphone, console, écouteurs, tablette : ce qui vaut le coup pendant les soldes d'hiver 2027, les pièges à éviter et la méthode pour vérifier une remise.",
+        "eyebrow": "Guide soldes · High-tech",
+        "crumb": ("High-tech", "/high-tech.html"),
+        "lead": "Les soldes d'hiver 2027 commencent le 6 janvier dans la plupart des départements. En high-tech, tout n'est pas soldé et toutes les remises ne se valent pas. Voici où regarder en premier, quoi laisser de côté et comment contrôler une promotion en deux minutes.",
+        "sections": [
+            ("1. Pourquoi le high-tech n'est pas soldé comme la mode", """<p>Un magasin de vêtements doit vider ses rayons avant la saison suivante. Un vendeur de high-tech, lui, déstocke surtout quand <strong>un nouveau modèle remplace l'ancien</strong>. Les produits qui viennent de sortir et qui se vendent bien sont donc rarement les plus remisés.</p>
+<p>Autre différence : beaucoup d'offres de janvier sont de simples <strong>promotions</strong>, pas des soldes au sens de la loi. Ce n'est pas un problème si le prix est bon, mais ne vous fiez pas au mot affiché : fiez-vous au prix final.</p>"""),
+            ("2. Ce qui mérite votre attention", """<ul class="checklist">
+<li><strong>Le smartphone de la génération précédente</strong> : il garde de bonnes performances et reste mis à jour plusieurs années. Vérifiez la date de fin des mises à jour avant d'acheter. Notre guide <a href="/guide-choisir-smartphone.html">choisir un smartphone</a> détaille les critères.</li>
+<li><strong>Les écouteurs et casques</strong> : les gammes se renouvellent souvent, et l'écart entre deux générations est parfois faible. Voir <a href="/guide-ecouteurs-sans-fil-petit-prix.html">bien choisir ses écouteurs à petit prix</a>.</li>
+<li><strong>Les enceintes portables</strong> : le modèle précédent suffit à la plupart des usages. Comparez dans <a href="/prix/enceintes.html">nos fiches enceintes</a>.</li>
+<li><strong>Les aspirateurs robots</strong> : les modèles changent vite, ce qui pousse les anciens vers la sortie. Notre <a href="/guide-choisir-aspirateur-robot.html">guide aspirateur robot</a> aide à trier les fonctions utiles.</li>
+<li><strong>Les accessoires</strong> : coques, chargeurs, câbles. Utile seulement si vous en avez besoin : trois accessoires inutiles coûtent plus cher qu'une petite remise.</li>
+</ul>"""),
+            ("3. Ce qu'il vaut mieux laisser de côté", """<ul class="checklist">
+<li><strong>Un appareil qui ne reçoit plus de mises à jour de sécurité</strong>, même à très bas prix.</li>
+<li><strong>Une référence inconnue</strong> créée pour une opération commerciale : si vous ne trouvez aucun test ni aucune fiche complète, passez votre chemin.</li>
+<li><strong>Un pack</strong> dont vous n'utiliserez qu'un élément. Additionnez le prix des articles vendus seuls avant de conclure que le lot est avantageux.</li>
+<li><strong>Une capacité trop juste</strong> : un stockage insuffisant et non extensible se regrette vite.</li>
+</ul>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> demandez-vous si vous achèteriez cet appareil à ce prix sans l'étiquette « soldes ». Si la réponse est non, attendez.</div>"""),
+            ("4. Vérifier une remise en deux minutes", """<ol class="checklist">
+<li><strong>Relevez la référence exacte</strong> : modèle, capacité, couleur, année. Deux versions proches peuvent avoir des prix très différents.</li>
+<li><strong>Cherchez cette référence chez deux ou trois autres marchands</strong>. Si tout le monde vend au même prix « soldé », la remise n'a rien d'exceptionnel.</li>
+<li><strong>Lisez le prix de référence</strong> : pour une annonce de réduction, il doit correspondre au prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents.</li>
+<li><strong>Ajoutez la livraison</strong> et regardez qui vend : le site lui-même ou un vendeur tiers hébergé sur sa place de marché.</li>
+<li><strong>Vérifiez l'état</strong> : neuf, reconditionné ou reprise de démonstration. Un reconditionné peut être une bonne affaire, à condition que ce soit écrit clairement.</li>
+</ol>"""),
+            ("5. Le calendrier à retenir", """<p>Dans la plupart des départements, les soldes vont du <strong>mercredi 6 janvier à 8 h au mardi 9 février 2027</strong>, soit cinq semaines cette année au lieu de quatre. Les dates par territoire sont dans notre <a href="/guide-soldes-hiver-2027.html">guide des soldes d'hiver 2027</a>.</p>
+<p>Pour un produit très demandé, décidez de votre prix maximum <strong>avant</strong> le 6 janvier et regardez dès l'ouverture. Pour un modèle courant, vous pouvez attendre les semaines suivantes, en acceptant le risque de rupture.</p>"""),
+            ("6. Garantie et droit de retour", """<p>Un appareil neuf acheté en soldes à un professionnel garde la <strong>garantie légale de conformité de deux ans</strong>. Une remise ne supprime pas ce droit.</p>
+<p>Pour un achat en ligne à un professionnel, vous avez en principe <strong>14 jours pour changer d'avis</strong> après la réception. Conservez l'emballage et la facture, et lisez qui paie les frais de retour.</p>"""),
+        ],
+        "faq": [
+            ("Les consoles sont-elles soldées en janvier ?", "Pas toujours. Les consoles récentes font plutôt l'objet de promotions ponctuelles ou de packs avec un jeu. Comparez le prix du pack à celui de la console et du jeu vendus séparément."),
+            ("Vaut-il mieux acheter pendant les soldes ou au Black Friday ?", "Cela dépend du produit et du stock. Le bon moment est celui où le modèle voulu passe sous votre prix maximum, chez un vendeur fiable. Fixez ce montant à l'avance."),
+            ("Un produit reconditionné peut-il être en soldes ?", "Oui, les soldes peuvent aussi concerner des marchandises d'occasion. L'état doit être indiqué clairement. Vérifiez la durée de garantie et l'état de la batterie."),
+        ],
+        "links": [("Comparer les produits high-tech", "/prix/"), ("Voir le catalogue", "/catalogue.html"), ("Codes promo partenaires", "/boutiques-partenaires.html#codes")],
+    },
+    {
+        "slug": "guide-chaussures-running-choisir",
+        "title": "Quelles chaussures de running choisir ? | Prix Bas Malin",
+        "h1": "Quelles chaussures de running choisir pour débuter ou reprendre ?",
+        "description": "Pointure, amorti, terrain, poids, usure : les critères simples pour choisir ses chaussures de running sans surpayer, surtout pendant les soldes.",
+        "eyebrow": "Guide d'achat · Sport",
+        "crumb": ("Sport", "/produits/sport.html"),
+        "lead": "Nouvelle année, bonne résolution : vous vous mettez à courir ? La chaussure est le seul achat vraiment important. Pas besoin du modèle le plus cher : il faut une paire à votre pied, adaptée à votre terrain. Voici comment la choisir.",
+        "sections": [
+            ("1. Le confort passe avant tout", """<p>La meilleure chaussure est celle que vous oubliez en courant. Aucune fiche technique ne remplace un essai : si la paire gêne en magasin, elle gênera davantage après plusieurs kilomètres.</p>
+<p>Essayez-les <strong>en fin de journée</strong>, quand le pied est légèrement gonflé, avec vos chaussettes de sport. Marchez, puis trottinez quelques mètres si le magasin le permet.</p>"""),
+            ("2. Bien choisir sa pointure", """<p>En courant, le pied avance un peu dans la chaussure. Gardez environ <strong>un centimètre devant le gros orteil</strong>, soit souvent une demi-pointure à une pointure de plus que vos chaussures de ville.</p>
+<ul class="checklist">
+<li>Le talon ne doit pas glisser quand vous marchez.</li>
+<li>L'avant du pied doit pouvoir s'étaler, sans être comprimé sur les côtés.</li>
+<li>Les pointures varient d'une marque à l'autre : comparez la longueur en centimètres, pas seulement le numéro.</li>
+</ul>"""),
+            ("3. Route, chemin ou les deux ?", """<div class="tablewrap"><table><thead><tr><th>Où courez-vous ?</th><th>Type de chaussure</th><th>À vérifier</th></tr></thead><tbody>
+<tr><td>Route, trottoir, tapis</td><td>Running route</td><td>Amorti confortable, semelle assez lisse</td></tr>
+<tr><td>Forêt, sentier, boue</td><td>Trail</td><td>Crampons, protection à l'avant du pied</td></tr>
+<tr><td>Parc et chemins faciles</td><td>Route polyvalente ou modèle mixte</td><td>Accroche correcte sur sol humide</td></tr>
+<tr><td>Salle et cours collectifs</td><td>Chaussure de training</td><td>Stabilité sur les côtés</td></tr>
+</tbody></table></div>
+<p>Une chaussure de trail sur le bitume s'use plus vite. À l'inverse, une chaussure de route glisse dans la boue. Choisissez selon le terrain que vous fréquentez <strong>le plus souvent</strong>.</p>"""),
+            ("4. Amorti, poids, plaque : ce qui compte vraiment", """<ul class="checklist">
+<li><strong>L'amorti</strong> : plus il est épais, plus la sensation est douce. C'est surtout une affaire de goût. Pour débuter, un amorti moyen convient à beaucoup de coureurs.</li>
+<li><strong>Le poids</strong> : une paire légère est agréable pour aller vite, mais ce n'est pas une priorité quand on commence.</li>
+<li><strong>La plaque carbone</strong> : pensée pour la compétition, souvent chère. Inutile pour deux sorties par semaine.</li>
+<li><strong>L'imperméabilité</strong> : pratique sous la pluie, mais la chaussure respire moins et sèche plus lentement une fois l'eau entrée.</li>
+</ul>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> pour débuter, prenez un modèle simple de la saison précédente. Une nouvelle couleur ou un numéro de version de plus ne vous fera pas courir plus vite.</div>"""),
+            ("5. Payer moins cher sans se tromper", f"""<p>Les soldes d'hiver sont un bon moment, car les anciennes couleurs laissent leur place. Les pointures courantes partent vite : repérez votre modèle et votre taille avant le <a href="/guide-soldes-hiver-2027.html">début des soldes</a>.</p>
+<ul class="checklist">
+<li>Regardez les marques de distributeur, souvent suffisantes pour courir une à deux fois par semaine : {out("chaussures de running chez Decathlon", decathlon("chaussures running"))}.</li>
+<li>Pour les sentiers, comparez aussi {out("les modèles de trail chez Decathlon", decathlon("chaussures trail"))}.</li>
+<li>Vérifiez la politique de retour : beaucoup d'enseignes demandent une paire propre, essayée à l'intérieur seulement.</li>
+</ul>"""),
+            ("6. Quand faut-il les remplacer ?", """<p>On cite souvent un repère de <strong>500 à 800 kilomètres</strong>, mais il dépend de votre poids, du terrain et du modèle. Fiez-vous surtout aux signes visibles : semelle lisse, mousse tassée, talon qui penche, inconfort nouveau.</p>
+<p>Laissez sécher vos chaussures à l'air libre, loin d'un radiateur, et évitez la machine à laver : elles dureront plus longtemps. En cas de douleur qui persiste, demandez conseil à un médecin ou à un kinésithérapeute avant de changer de modèle.</p>"""),
+        ],
+        "faq": [
+            ("Faut-il dépenser beaucoup pour bien débuter ?", "Non. Pour une ou deux sorties par semaine, un modèle simple et confortable suffit. Gardez votre budget pour une paire bien ajustée plutôt que pour des technologies de compétition."),
+            ("Peut-on courir avec des baskets de ville ?", "Pour un essai très court, oui, mais elles amortissent peu et tiennent moins bien le pied. Si vous courez chaque semaine, prenez une vraie chaussure de running."),
+            ("Faut-il une analyse de foulée avant d'acheter ?", "Ce n'est pas indispensable. Elle peut donner des indications, mais le confort ressenti à l'essai reste un très bon guide. Si vous avez des douleurs, voyez un professionnel de santé."),
+        ],
+        "links": [("Chaussures de running chez Decathlon", decathlon("chaussures running")), ("Voir les produits sport", "/produits/sport.html"), ("Guide des soldes", "/guide-soldes-hiver-2027.html")],
+    },
+    {
+        "slug": "guide-lingerie-gainante-choisir",
+        "title": "Lingerie gainante : comment bien choisir ? | Prix Bas Malin",
+        "h1": "Lingerie gainante : comment choisir la bonne taille et le bon modèle ?",
+        "description": "Culotte haute, body, panty ou short : quel modèle gainant choisir selon la tenue, comment prendre ses mesures et éviter l'erreur de la taille trop petite.",
+        "eyebrow": "Guide d'achat · Mode",
+        "crumb": ("Mode", "/mode.html"),
+        "lead": "Sous une robe de fête, un pantalon ajusté ou une tenue de mariage, la lingerie gainante lisse la silhouette. Encore faut-il qu'elle soit confortable. Le secret tient en deux points : la bonne taille et le bon modèle pour la tenue.",
+        "sections": [
+            ("1. Ce qu'elle fait, et ce qu'elle ne fait pas", """<p>Une pièce gainante <strong>lisse et maintient</strong> pendant que vous la portez. Elle évite les marques sous un tissu fin et aide un vêtement à mieux tomber. Elle ne fait pas maigrir et ne change rien une fois retirée : méfiez-vous des publicités qui promettent le contraire.</p>
+<p>Vous n'en avez jamais « besoin » pour porter une tenue. C'est un choix de confort et de style, rien de plus.</p>"""),
+            ("2. Quel modèle pour quelle tenue ?", """<div class="tablewrap"><table><thead><tr><th>Tenue</th><th>Modèle adapté</th><th>Pourquoi</th></tr></thead><tbody>
+<tr><td>Robe moulante</td><td>Body ou combinaison</td><td>Pas de démarcation à la taille</td></tr>
+<tr><td>Jupe ou robe fluide</td><td>Short ou panty</td><td>Limite aussi les frottements entre les cuisses</td></tr>
+<tr><td>Pantalon taille haute</td><td>Culotte haute</td><td>Maintient le ventre sans épaisseur sur la jambe</td></tr>
+<tr><td>Dos nu ou grand décolleté</td><td>Culotte haute ou body à dos échancré</td><td>Reste invisible</td></tr>
+<tr><td>Tous les jours</td><td>Culotte à maintien léger</td><td>Plus facile à garder longtemps</td></tr>
+</tbody></table></div>"""),
+            ("3. Prendre ses mesures correctement", """<ol class="checklist">
+<li><strong>La taille</strong> : passez le mètre à l'endroit le plus étroit du buste, sans serrer.</li>
+<li><strong>Les hanches</strong> : mesurez à l'endroit le plus large, pieds joints.</li>
+<li><strong>La poitrine</strong>, pour un body : mesurez au point le plus fort, bras le long du corps.</li>
+<li>Reportez-vous au <strong>tableau de la marque</strong>, pas à votre taille habituelle : il change d'un fabricant à l'autre.</li>
+</ol>
+<div class="tip"><strong>L'erreur classique :</strong> prendre une taille en dessous « pour que ça gaine plus ». Le tissu roule, crée des bourrelets et devient vite désagréable. Entre deux tailles, prenez en général la plus grande.</div>"""),
+            ("4. Maintien léger, moyen ou fort", """<ul class="checklist">
+<li><strong>Léger</strong> : lisse sous les vêtements, pour la journée entière.</li>
+<li><strong>Moyen</strong> : bon compromis pour un repas, un mariage ou une soirée.</li>
+<li><strong>Fort</strong> : pour quelques heures et une tenue précise.</li>
+</ul>
+<p>Dans tous les cas, vous devez pouvoir respirer, vous asseoir et manger normalement. Fourmillements, douleur ou gêne pour respirer : retirez la pièce. En cas de grossesse, de suite d'opération ou de problème de circulation, demandez d'abord l'avis d'un professionnel de santé.</p>"""),
+            ("5. Matière, couleur et finitions", """<ul class="checklist">
+<li><strong>La couleur</strong> : sous du blanc ou un tissu clair, une teinte proche de votre peau se voit moins que le blanc.</li>
+<li><strong>Le gousset en coton</strong> : plus agréable au quotidien.</li>
+<li><strong>Les bords plats ou sans couture</strong> : moins de marques sous le tissu.</li>
+<li><strong>Les bandes antiglisse</strong> : utiles pour une culotte haute qui a tendance à rouler. Vérifiez la composition si vous êtes allergique au latex ou au silicone.</li>
+</ul>
+<p>Pour l'entretien, suivez l'étiquette : un lavage doux, sans sèche-linge ni adoucissant, préserve l'élasticité.</p>"""),
+            ("6. Acheter au bon prix", f"""<p>Mieux vaut une pièce que vous porterez vraiment qu'un lot de trois oublié dans un tiroir. Avant de commander en ligne, lisez les <strong>conditions de retour</strong> : pour des raisons d'hygiène, certains sous-vêtements ne sont pas repris une fois descellés ou portés.</p>
+<p>Parmi nos partenaires, {out("la marque française BESHAP", awin("132460"))} est spécialisée dans la lingerie gainante. Le code <strong>SHAPE10</strong> y est annoncé pour 10 % de réduction : vérifiez qu'il est toujours actif dans <a href="/boutiques-partenaires.html#codes">notre liste de codes promo</a> avant de payer. Pensez aussi aux <a href="/guide-soldes-hiver-2027.html">soldes d'hiver</a>, qui durent cinq semaines en 2027.</p>"""),
+        ],
+        "faq": [
+            ("Faut-il prendre une taille en dessous ?", "Non. Prenez la taille indiquée par le tableau de la marque d'après vos mesures. Une pièce trop petite roule, marque la peau et se voit davantage sous les vêtements."),
+            ("Peut-on porter une gaine toute la journée ?", "Un maintien léger se porte plus facilement longtemps. Gardez les maintiens forts pour quelques heures. Retirez la pièce si vous avez mal, des fourmillements ou du mal à respirer."),
+            ("Quel modèle ne se voit pas sous une robe moulante ?", "Un body ou une combinaison sans couture, d'une teinte proche de votre peau, évite la démarcation à la taille."),
+        ],
+        "links": [("Découvrir BESHAP", awin("132460")), ("Codes promo partenaires", "/boutiques-partenaires.html#codes"), ("Voir la mode", "/mode.html")],
+    },
+    {
+        "slug": "guide-ordinateur-portable-choisir",
+        "title": "Quel ordinateur portable choisir ? | Prix Bas Malin",
+        "h1": "Quel ordinateur portable choisir selon votre usage ?",
+        "description": "Mémoire, stockage, processeur, écran, autonomie : les critères qui comptent pour choisir un PC portable ou un MacBook, et les pièges des petits prix.",
+        "eyebrow": "Guide d'achat · Informatique",
+        "crumb": ("Ordinateurs portables", "/prix/ordinateurs-portables.html"),
+        "lead": "Études, bureautique, retouche photo ou jeux : on n'a pas tous besoin du même ordinateur. Ce guide vous aide à payer pour ce qui compte et à repérer les modèles trop limités, même quand leur prix fait envie.",
+        "sections": [
+            ("1. Partez de votre usage", """<div class="tablewrap"><table><thead><tr><th>Usage</th><th>Mémoire vive</th><th>Stockage SSD</th><th>Priorité</th></tr></thead><tbody>
+<tr><td>Internet, mails, vidéos</td><td>8 Go au minimum</td><td>256 Go</td><td>Écran et autonomie</td></tr>
+<tr><td>Études, télétravail</td><td>16 Go conseillés</td><td>512 Go</td><td>Clavier, poids, webcam</td></tr>
+<tr><td>Photo, création</td><td>16 Go ou plus</td><td>512 Go à 1 To</td><td>Qualité de l'écran, processeur</td></tr>
+<tr><td>Jeux, montage vidéo</td><td>16 à 32 Go</td><td>1 To</td><td>Carte graphique, refroidissement</td></tr>
+</tbody></table></div>
+<p>Ces repères sont volontairement simples. Si vous gardez vos ordinateurs longtemps, prenez un cran au-dessus en mémoire : sur beaucoup de portables fins, elle est <strong>soudée et ne pourra pas être augmentée</strong>.</p>"""),
+            ("2. Les pièges des ordinateurs très bon marché", """<ul class="checklist">
+<li><strong>4 Go de mémoire</strong> : suffisant pour très peu de choses aujourd'hui. L'appareil ralentit dès que plusieurs onglets sont ouverts.</li>
+<li><strong>64 ou 128 Go de stockage</strong> : le système et ses mises à jour en occupent déjà une bonne partie.</li>
+<li><strong>Un stockage eMMC</strong> à la place d'un SSD : c'est nettement plus lent.</li>
+<li><strong>Un écran de basse définition</strong> : visez au moins 1920 × 1080 pixels.</li>
+<li><strong>Un modèle de reprise vendu sous Windows 10</strong> : son support standard s'est arrêté en octobre 2025. Vérifiez qu'il est compatible avec Windows 11.</li>
+</ul>"""),
+            ("3. Windows, Mac ou Chromebook ?", """<p><strong>Windows</strong> offre le plus grand choix et la meilleure compatibilité avec les logiciels et les jeux. Un <strong>MacBook</strong> est apprécié pour son autonomie, sa finition et sa valeur de revente, mais sa mémoire et son stockage se choisissent définitivement à l'achat. Un <strong>Chromebook</strong> convient à un usage presque entièrement en ligne : contrôlez sa date de fin de mises à jour.</p>
+<p>Avant de changer de système, faites la liste des logiciels dont vous avez vraiment besoin et vérifiez qu'ils existent dessus. Vous pouvez parcourir les modèles dans <a href="/prix/ordinateurs-portables.html">nos fiches ordinateurs portables</a>.</p>"""),
+            ("4. Écran, clavier, poids : le confort de tous les jours", """<ul class="checklist">
+<li><strong>13 à 14 pouces</strong> : le bon format pour se déplacer chaque jour.</li>
+<li><strong>15 à 16 pouces</strong> : plus confortable à la maison, mais plus lourd.</li>
+<li><strong>La luminosité</strong> : importante si vous travaillez près d'une fenêtre. Un écran mat limite les reflets.</li>
+<li><strong>Le clavier</strong> : vérifiez qu'il est bien en AZERTY et, si vous voyagez, rétroéclairé.</li>
+<li><strong>Les prises</strong> : comptez vos besoins en USB classique, USB-C et HDMI. Un adaptateur oublié peut gâcher une présentation.</li>
+</ul>"""),
+            ("5. Autonomie, recharge et réparation", """<p>L'autonomie annoncée est mesurée dans des conditions favorables. En usage réel, attendez-vous à moins, et cherchez des tests indépendants. La recharge en <strong>USB-C</strong> est un vrai plus : un même chargeur peut servir à plusieurs appareils.</p>
+<p>Regardez aussi l'<strong>indice de réparabilité</strong> affiché en France sur les ordinateurs portables. Une batterie et un SSD remplaçables prolongent la vie de la machine.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> un modèle professionnel reconditionné par un vendeur sérieux peut être mieux construit qu'un ordinateur neuf d'entrée de gamme. Comparez l'état, la garantie et l'âge de la batterie.</div>"""),
+            ("6. Quand et comment acheter", """<p>Les bonnes périodes sont les <a href="/guide-soldes-hiver-2027.html">soldes de janvier</a>, la rentrée et la fin novembre. Notez la <strong>référence complète</strong> du modèle : un même nom commercial peut cacher plusieurs processeurs et plusieurs quantités de mémoire.</p>
+<p>Méfiez-vous des lots avec sacoche et souris : comparez d'abord l'ordinateur seul. Et si vous êtes étudiant, regardez les tarifs éducation des fabricants avant de payer le prix public. D'autres astuces sont dans notre guide <a href="/guide-payer-moins-cher-en-ligne.html">payer moins cher en ligne</a>.</p>"""),
+        ],
+        "faq": [
+            ("8 Go de mémoire suffisent-ils ?", "Pour internet, les mails et la vidéo, oui dans la plupart des cas. Pour travailler avec de nombreux onglets ou garder l'ordinateur plusieurs années, 16 Go sont plus confortables."),
+            ("Faut-il acheter un ordinateur reconditionné ?", "C'est une bonne option si le vendeur est identifié, l'état clairement décrit et la garantie écrite. Demandez l'état de la batterie et vérifiez la compatibilité avec le système actuel."),
+            ("Un ordinateur portable peut-il remplacer une tablette ?", "Oui pour écrire et travailler. Pour lire, regarder des vidéos dans le canapé ou dessiner, une tablette est souvent plus pratique. Notre guide des tablettes détaille la différence."),
+        ],
+        "links": [("Voir les ordinateurs portables", "/prix/ordinateurs-portables.html"), ("Guide : quelle tablette choisir ?", "/guide-tablette-choisir.html"), ("Rechercher sur Amazon", amazon("ordinateur portable 16 Go"))],
+    },
+    {
+        "slug": "guide-tablette-choisir",
+        "title": "Quelle tablette choisir ? Le guide simple | Prix Bas Malin",
+        "h1": "Quelle tablette choisir pour la famille, les études ou les films ?",
+        "description": "iPad ou Android, taille d'écran, stockage, mises à jour, stylet et contrôle parental : le guide simple pour choisir une tablette sans payer pour rien.",
+        "eyebrow": "Guide d'achat · Tablettes",
+        "crumb": ("Tablettes", "/prix/tablettes.html"),
+        "lead": "Regarder un film, lire, dessiner, occuper les enfants en voiture : une tablette rend service si elle correspond à l'usage. Voici comment choisir la taille, le système et le stockage, et quels accessoires prévoir dans le budget.",
+        "sections": [
+            ("1. À quoi va-t-elle servir ?", """<div class="tablewrap"><table><thead><tr><th>Usage</th><th>Taille conseillée</th><th>À privilégier</th></tr></thead><tbody>
+<tr><td>Lecture, voyage</td><td>8 à 9 pouces</td><td>Poids léger</td></tr>
+<tr><td>Films, internet, famille</td><td>10 à 11 pouces</td><td>Bon écran, haut-parleurs corrects</td></tr>
+<tr><td>Prise de notes, dessin</td><td>11 à 13 pouces</td><td>Stylet compatible, réactivité</td></tr>
+<tr><td>Enfants</td><td>8 à 10 pouces</td><td>Coque renforcée, contrôle parental</td></tr>
+</tbody></table></div>
+<p>Pour écrire de longs documents ou utiliser des logiciels complets, un ordinateur reste plus adapté : voyez notre guide <a href="/guide-ordinateur-portable-choisir.html">quel ordinateur portable choisir</a>.</p>"""),
+            ("2. iPad ou Android ?", """<p>L'<strong>iPad</strong> dispose d'un large choix d'applications conçues pour les grands écrans et d'un bon suivi des mises à jour. Son stockage ne s'agrandit pas : il faut bien le choisir au départ.</p>
+<p>Les tablettes <strong>Android</strong> couvrent plus de prix et de formats. Certaines acceptent une carte microSD. La durée des mises à jour varie beaucoup selon la marque et la gamme : c'est le premier point à vérifier.</p>
+<p>Le plus simple est souvent de rester dans le même univers que votre téléphone : photos, applications déjà achetées et partages fonctionnent plus facilement. Comparez les modèles dans <a href="/prix/tablettes.html">nos fiches tablettes</a>, par exemple l'<a href="/prix/ipad-a16.html">iPad A16</a>.</p>"""),
+            ("3. Stockage et mémoire : ne prenez pas trop juste", """<ul class="checklist">
+<li><strong>64 Go</strong> : pour le streaming et quelques applications, à condition de peu télécharger.</li>
+<li><strong>128 Go</strong> : un choix équilibré pour une famille.</li>
+<li><strong>256 Go et plus</strong> : pour les films hors connexion, les gros jeux, la photo ou le dessin.</li>
+</ul>
+<p>Sur Android, regardez aussi la mémoire vive. En dessous de 4 Go, l'usage devient vite lent ; 6 Go ou plus apportent un vrai confort.</p>"""),
+            ("4. Écran, son et connexion", """<ul class="checklist">
+<li><strong>La définition</strong> : sur 10 pouces et plus, évitez les écrans dont la largeur est inférieure à 1920 pixels si vous regardez des films.</li>
+<li><strong>Les services vidéo</strong> : certaines tablettes peu connues ne lisent pas les plateformes de streaming en haute définition. Vérifiez la certification Widevine L1 sur Android.</li>
+<li><strong>Le son</strong> : deux haut-parleurs placés de chaque côté sont préférables.</li>
+<li><strong>Wi-Fi ou 5G</strong> : le Wi-Fi suffit presque toujours, car votre téléphone peut partager sa connexion.</li>
+</ul>"""),
+            ("5. Pour un enfant : les bons réglages", """<p>Créez un <strong>compte enfant</strong> dès la première utilisation, fixez un temps d'écran et bloquez les achats par un code. Apple et Google proposent gratuitement ces réglages.</p>
+<p>Une tablette ordinaire avec une bonne coque dure souvent plus longtemps qu'un modèle « jouet » : l'enfant grandit, et la tablette pourra servir à toute la famille.</p>
+<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> ajoutez la coque, le film de protection, le stylet et le clavier au total <strong>avant</strong> de comparer. Les accessoires peuvent changer complètement le classement.</div>"""),
+            ("6. Bien acheter pendant les soldes", """<p>La génération précédente est souvent le meilleur compromis, tant qu'elle reçoit encore des mises à jour. Notez la référence, la capacité et la version (Wi-Fi ou 5G), puis comparez-les chez plusieurs vendeurs avant le <a href="/guide-soldes-hiver-2027.html">6 janvier 2027</a>.</p>
+<p>Écartez les tablettes sans marque aux caractéristiques spectaculaires : une quantité de mémoire annoncée comme « extensible » ou « virtuelle » n'est pas de la vraie mémoire vive. Pour contrôler une remise, suivez la méthode de notre <a href="/guide-soldes-high-tech.html">guide des soldes high-tech</a>.</p>"""),
+        ],
+        "faq": [
+            ("Quelle taille de tablette choisir ?", "10 à 11 pouces conviennent à la plupart des familles. Prenez 8 à 9 pouces pour lire et voyager, et 12 à 13 pouces pour dessiner ou travailler avec un clavier."),
+            ("Une tablette peut-elle remplacer un ordinateur ?", "Pour naviguer, lire et répondre à des mails, oui. Pour de longs documents, certains logiciels ou plusieurs fenêtres ouvertes, un ordinateur portable reste plus pratique."),
+            ("Faut-il une version 5G ?", "Seulement si vous l'utilisez souvent hors de chez vous sans pouvoir partager la connexion de votre téléphone. Elle coûte plus cher et demande un forfait."),
+        ],
+        "links": [("Voir les tablettes", "/prix/tablettes.html"), ("Guide : quel ordinateur portable ?", "/guide-ordinateur-portable-choisir.html"), ("Rechercher sur Amazon", amazon("tablette tactile"))],
+    },
+    {
         "slug": "guide-cadeaux-derniere-minute",
         "title": "Cadeaux de Noël de dernière minute | Prix Bas Malin",
         "h1": "Cadeaux de Noël de dernière minute : nos idées pour être à l'heure",
@@ -526,40 +797,6 @@ GUIDES = [
         ],
         "links": [("Ouvrir le comparateur", "/prix/"), ("Voir le catalogue", "/catalogue.html"), ("Offres du jour Amazon", "https://www.amazon.fr/gp/goldbox?tag=" + TAG)],
     },
-    {
-        "slug": "guide-soldes-hiver-2027",
-        "title": "Soldes d'hiver 2027 : dates et bons plans | Prix Bas Malin",
-        "h1": "Soldes d'hiver 2027 : dates, démarques et méthode pour acheter au bon prix",
-        "description": "Soldes d'hiver 2027 du 6 janvier au 2 février : dates par département, démarques, prix de référence, retours et méthode pour repérer les vraies réductions.",
-        "eyebrow": "Guide pratique · Soldes",
-        "crumb": ("Offres du moment", "/offres.html"),
-        "lead": "Les soldes d'hiver 2027 commencent le mercredi 6 janvier 2027 à 8 h dans la plupart des départements et se terminent le mardi 2 février 2027. En ligne comme en boutique, voici comment préparer vos achats, suivre les démarques et éviter les fausses bonnes affaires.",
-        "sections": [
-            ("1. Les dates des soldes d'hiver 2027", """<p>Dans la grande majorité de la France métropolitaine, les soldes d'hiver 2027 se déroulent <strong>du mercredi 6 janvier 2027 à 8 h au mardi 2 février 2027</strong>, soit quatre semaines. Les mêmes dates s'appliquent aux sites marchands qui vendent en France.</p>
-<p>Quelques territoires ont un calendrier décalé : en <strong>Meurthe-et-Moselle, Meuse, Moselle et Vosges</strong>, les soldes commencent plus tôt, le samedi 2 janvier 2027, et finissent le vendredi 29 janvier. Plusieurs collectivités d'outre-mer ont aussi leurs propres dates : vérifiez celles de votre département sur le site officiel entreprises.gouv.fr.</p>"""),
-            ("2. Préparez votre liste dès maintenant", """<p>Les meilleures affaires partent dans les premières heures. Notez dès aujourd'hui les produits que vous voulez vraiment, leur référence exacte (taille, couleur, capacité) et le prix maximal que vous êtes prêt à payer.</p>
-<p>Ajoutez-les à vos favoris chez les marchands et comparez les boutiques sur <a href="/prix/">nos fiches « Où acheter »</a> avant de valider.</p>
-<div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le prix que vous voyez en décembre est votre point de comparaison. Si l'article soldé coûte à peine moins cher, ce n'est pas une vraie affaire.</div>"""),
-            ("3. Comment vérifier qu'une réduction est réelle", """<p>Une annonce de réduction doit se calculer à partir du <strong>prix le plus bas pratiqué par le vendeur au cours des 30 jours précédents</strong> (article L112-1-1 du Code de la consommation). Méfiez-vous des pourcentages spectaculaires sur des prix de départ que vous n'avez jamais vus.</p>
-<p>Pendant les soldes, les articles soldés doivent avoir été proposés à la vente depuis au moins un mois avant le début des soldes. Un produit « spécial soldes » arrivé la veille ne peut donc pas être soldé.</p>"""),
-            ("4. Démarques : quand acheter ?", """<p>La plupart des enseignes appliquent une première remise dès l'ouverture, puis une <strong>deuxième et une troisième démarque</strong> au fil des semaines. Plus vous attendez, plus le prix baisse, mais plus le choix de tailles et de couleurs diminue.</p>
-<ol class="checklist">
-<li><strong>Le premier jour</strong> : pour les articles très demandés (tailles courantes, high-tech, nouveautés).</li>
-<li><strong>Les 2e et 3e semaines</strong> : pour la mode et la maison, quand les démarques s'accumulent.</li>
-<li><strong>La dernière semaine</strong> : pour les fins de séries, si la taille ou le modèle vous importe peu.</li>
-</ol>"""),
-            ("5. Retours, garantie et achats en ligne", """<p>Un article soldé reste couvert par la <strong>garantie légale de conformité</strong> : en cas de défaut, le vendeur doit réparer, remplacer ou rembourser, même pendant les soldes.</p>
-<p>En ligne, auprès d'un professionnel, vous disposez en principe de <strong>14 jours de rétractation</strong> après réception, soldes compris. En magasin, l'échange d'un article sans défaut dépend de la politique de l'enseigne : demandez-la avant de payer.</p>"""),
-            ("6. Les rayons à surveiller", f"""<p>Les soldes d'hiver sont particulièrement intéressants pour la <a href="/mode.html">mode</a> (manteaux, baskets, pulls), la <a href="/maison-deco.html">maison et la déco</a> (linge, petit électroménager), le {out("sport chez Decathlon", decathlon("soldes"))} et le <a href="/high-tech.html">high-tech</a> de la génération précédente.</p>
-<p>Avant de payer, regardez <a href="/boutiques-partenaires.html">les codes promo officiels de nos partenaires</a> : certains se cumulent avec les soldes. Retrouvez aussi les produits de nos marchands partenaires dans <a href="/catalogue.html">le catalogue</a> : chaque fiche indique la date du prix affiché, à confirmer chez le marchand.</p>"""),
-        ],
-        "faq": [
-            ("Quand commencent les soldes d'hiver 2027 ?", "Le mercredi 6 janvier 2027 à 8 h dans la plupart des départements, jusqu'au mardi 2 février 2027. Quatre départements de l'Est (54, 55, 57, 88) commencent le samedi 2 janvier."),
-            ("Les soldes en ligne ont-elles les mêmes dates ?", "Oui. Les sites qui vendent en France suivent le même calendrier que les magasins de votre département."),
-            ("Peut-on retourner un article soldé ?", "En ligne, vous avez en principe 14 jours de rétractation. En magasin, l'échange d'un article sans défaut n'est pas obligatoire, sauf si l'enseigne le propose. La garantie légale s'applique toujours en cas de défaut."),
-        ],
-        "links": [("Voir le catalogue", "/catalogue.html"), ("Où acheter", "/prix/"), ("Guide : payer moins cher en ligne", "/guide-payer-moins-cher-en-ligne.html")],
-    },
 ]
 
 EXISTING = [
@@ -663,7 +900,7 @@ def render_index(style, footer):
     ld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": 1, "name": "Accueil", "item": SITE + "/"},
         {"@type": "ListItem", "position": 2, "name": "Guides d’achat", "item": SITE + "/guides.html"}]}
-    desc = "Guides d’achat Prix Bas Malin : air fryer, écouteurs sans fil, aspirateur robot, smartphone, Black Friday et astuces pour payer moins cher en ligne."
+    desc = "Guides d’achat Prix Bas Malin : soldes, ordinateur portable, tablette, running, smartphone, maison et astuces pour payer moins cher en ligne."
     return f"""<!doctype html>
 <html lang="fr">
 <head>
