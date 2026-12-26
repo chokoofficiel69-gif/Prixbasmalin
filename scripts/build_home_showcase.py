@@ -517,6 +517,18 @@ def gta_feature_section():
 <a class="pmx-gta-console pmx-gta-art" href="https://store.playstation.com/fr-fr/product/EP1004-PPSA01547_00-GTAVISTANDARD001" target="_blank" rel="noopener noreferrer" aria-label="Voir GTA VI sur le PlayStation Store"><img src="/assets/produits/gta-6-illustration-officielle.jpg" alt="Illustration officielle de Grand Theft Auto VI" width="576" height="324" loading="lazy" decoding="async"><small>Illustration © Rockstar Games</small></a></section>'''
 
 
+def seasonal_cta(today=None):
+    """Bouton secondaire du bandeau : Noël, puis soldes d'hiver, sinon idées cadeaux toute l'année."""
+    today = today or dt.date.today().isoformat()
+    if "-11-15" <= today[4:] <= "-12-25":
+        url, text = "/idees-cadeaux/", "🎄 Idées cadeaux de Noël"
+    elif "2026-12-26" <= today <= "2027-02-09":
+        url, text = "/guide-soldes-hiver-2027.html", "📅 Préparer les soldes d’hiver" if today < "2027-01-06" else "📅 Soldes d’hiver : le guide"
+    else:
+        url, text = "/idees-cadeaux/", "🎁 Idées cadeaux"
+    return f'<a class="pmx-btn ghost" href="{url}">{text}</a>'
+
+
 def build_block():
     all_sheets = json.loads((ROOT / "data" / "fiches-produits.json").read_text(encoding="utf-8"))["products"]
     ref_date = max(p["last_date"] for p in all_sheets if p.get("last_date"))
@@ -539,9 +551,9 @@ def build_block():
     hero = """<section class="pmx-hero pmx-hero-banner" id="pm-home-hero" aria-label="Les meilleures offres au même endroit">
 <picture class="pmx-hero-media"><img src="/assets/accueil/hero-prix-bas-malin.png" alt="Les meilleures offres au même endroit : la mascotte Prix Bas Malin présente plusieurs produits et les avantages du comparateur." width="2172" height="724" fetchpriority="high" decoding="async"></picture>
 <div class="pmx-hero-mobile-copy"><p class="pmx-hero-kicker">Prix Bas Malin</p><h1>Les meilleures offres<br><span>au même endroit !</span></h1><p>Comparez, économisez et trouvez les meilleurs prix sur vos produits préférés, avec la date de chaque prix relevé.</p></div>
-<div class="pmx-cta"><a class="pmx-btn" href="/prix/">Voir toutes les offres →</a><a class="pmx-btn ghost" href="/idees-cadeaux/">🎄 Idées cadeaux de Noël</a></div>
+<div class="pmx-cta"><a class="pmx-btn" href="/prix/">Voir toutes les offres →</a>__CTA_SAISON__</div>
 <div class="pmx-trust"><span><i>⌕</i>Comparateur<br>de prix</span><span><i>€</i>Prix datés<br>et sourcés</span><span><i>✓</i>Sources<br>vérifiables</span><span><i>♥</i>100 % gratuit<br>sans inscription</span></div>
-</section>"""
+</section>""".replace("__CTA_SAISON__", seasonal_cta())
     body = f"""{START}
 {CSS}
 <div class="pmx">
