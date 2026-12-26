@@ -224,7 +224,7 @@ GUIDES = [
             ("Peut-on porter une gaine toute la journée ?", "Un maintien léger se porte plus facilement longtemps. Gardez les maintiens forts pour quelques heures. Retirez la pièce si vous avez mal, des fourmillements ou du mal à respirer."),
             ("Quel modèle ne se voit pas sous une robe moulante ?", "Un body ou une combinaison sans couture, d'une teinte proche de votre peau, évite la démarcation à la taille."),
         ],
-        "links": [("Découvrir BESHAP", awin("132460")), ("Codes promo partenaires", "/boutiques-partenaires.html#codes"), ("Voir la mode", "/mode.html")],
+        "links": [("Notre sélection BESHAP", "/beshap.html"), ("Découvrir BESHAP", awin("132460")), ("Codes promo partenaires", "/boutiques-partenaires.html#codes"), ("Voir la mode", "/mode.html")],
     },
     {
         "slug": "guide-ordinateur-portable-choisir",
