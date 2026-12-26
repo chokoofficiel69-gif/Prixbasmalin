@@ -46,7 +46,7 @@ FAQ = [
     ("Quelle taille choisir ?", "Suivez le guide des tailles affiché sur chaque fiche BESHAP plutôt que votre taille habituelle. Entre deux tailles, prenez en général la plus grande."),
 ]
 CSS = """<style>
-.bs{max-width:1080px;margin:0 auto;padding:22px 16px 60px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+body{margin:0}.bs{max-width:1080px;margin:0 auto;padding:22px 16px 60px;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
 .bs .crumb,.bs .note{font-size:13px;color:#626a73}.bs h1{font-size:clamp(28px,5.5vw,44px);line-height:1.12;margin:10px 0}.bs h2{font-size:25px;margin:36px 0 12px;line-height:1.2}
 .bs-offer{background:#2b0f1c;color:#fff;border-radius:18px;padding:22px;margin:18px 0}.bs-offer strong{display:block;font-size:clamp(22px,4.5vw,32px);line-height:1.2;color:#fff}.bs-offer p{color:#fff;margin:8px 0}
 .bs-code{display:inline-block;border:2px dashed #ffb27d;border-radius:10px;padding:7px 14px;font-weight:800;letter-spacing:.06em;color:#fff}
@@ -74,6 +74,14 @@ def cards(items):
 
 
 def build():
+    head, rest = render().split("<main", 1)
+    body, tail = rest.split("</main>", 1)
+    for sign in "€?%↗":  # espace insécable : pas de signe seul en début de ligne
+        body = body.replace(" " + sign, "\u00a0" + sign)
+    return head + "<main" + body.replace("€ :", "€\u00a0:") + "</main>" + tail
+
+
+def render():
     url = f"{SITE}/beshap.html"
     footer = (ROOT / "scripts" / "partials" / "site-footer.html").read_text(encoding="utf-8")
     ld = [
