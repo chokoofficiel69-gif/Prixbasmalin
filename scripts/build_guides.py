@@ -64,13 +64,13 @@ GUIDES = [
 <tr><td>La Réunion</td><td>Samedi 4 septembre (soldes d'été dès le 6 février)</td></tr>
 </tbody></table></div>
 <p class="muted">Source : <a href="https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-dates-des-soldes" target="_blank" rel="noopener">entreprises.gouv.fr</a>, consulté le 24 décembre 2026.</p>"""),
-            ("Où regarder pendant les soldes : nos boutiques partenaires", f"""<p>Ces partenaires vendent en ligne en France. Vérifiez sur leur site quels articles sont soldés : toutes ne participent pas forcément. <span class="muted">Liens affiliés : nous touchons une commission si vous achetez, sans surcoût pour vous.</span></p>
-<div class="tablewrap"><table><thead><tr><th>Vous cherchez</th><th>Boutique</th><th>Code promo</th></tr></thead><tbody>
-<tr><td>Sport, manteaux, chaussures</td><td>{out("Voir Decathlon ↗", decathlon("soldes"))}</td><td>—</td></tr>
-<tr><td>Lingerie gainante, bodys, leggings</td><td>{out("Voir BESHAP ↗", awin("132460"))}</td><td><strong>SHAPE10</strong> : -10 %</td></tr>
-<tr><td>Robot aspirateur laveur</td><td>{out("Voir Narwal ↗", awin("114674"))}</td><td>—</td></tr>
-<tr><td>High-tech</td><td>{out("Voir Topbiz ↗", awin("22812"))}</td><td>—</td></tr>
-<tr><td>Caméra de surveillance</td><td>{out("Voir Imou ↗", awin("122426"))}</td><td><strong>IMOUAFF5</strong> : -5 %, jusqu'au 14 janvier</td></tr>
+            ("Où regarder pendant les soldes : nos boutiques partenaires", f"""<p>Ces partenaires vendent en ligne en France. Vérifiez sur leur site quels articles sont soldés : toutes ne participent pas forcément. Liens affiliés : nous touchons une commission si vous achetez, sans surcoût pour vous.</p>
+<div class="tablewrap"><table><thead><tr><th>Vous cherchez</th><th>Boutique partenaire</th></tr></thead><tbody>
+<tr><td>Sport, manteaux, chaussures</td><td>{out("Voir Decathlon ↗", decathlon("soldes"))}</td></tr>
+<tr><td>Lingerie gainante, bodys, leggings</td><td>{out("Voir BESHAP ↗", awin("132460"))}<br>Code <strong>SHAPE10</strong> : -10 %</td></tr>
+<tr><td>Robot aspirateur laveur</td><td>{out("Voir Narwal ↗", awin("114674"))}</td></tr>
+<tr><td>High-tech</td><td>{out("Voir Topbiz ↗", awin("22812"))}</td></tr>
+<tr><td>Caméra de surveillance</td><td>{out("Voir Imou ↗", awin("122426"))}<br>Code <strong>IMOUAFF5</strong> : -5 % jusqu'au 14 janvier</td></tr>
 </tbody></table></div>
 <p>Pour la lingerie, voyez aussi <a href="/beshap.html">notre sélection BESHAP</a>.</p>"""),
             ("2. Préparez votre liste dès maintenant", """<p>Les meilleures affaires partent dans les premières heures. Notez dès aujourd'hui les produits que vous voulez vraiment, leur référence exacte (taille, couleur, capacité) et le prix maximal que vous êtes prêt à payer.</p>
