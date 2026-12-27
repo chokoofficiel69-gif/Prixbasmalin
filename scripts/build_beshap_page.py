@@ -17,11 +17,11 @@ from site_chrome import CONSENT_SCRIPT, CSS_LINK, header_html  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://prixbasmalin.fr"
 RELEVE = "2026-12-26"
-FIN_AFFICHAGE = "2027-01-31"
+FIN_AFFICHAGE = "2027-01-02"  # fin de « la 3e offerte » (mail BESHAP du 27/12/2026) ; SHAPE10 continue sans date de fin
 CDN = "https://cdn.shopify.com/s/files/1/0896/9112/8173/files/"
 TITLE = "BESHAP : lingerie sexy et code SHAPE10 | Prix Bas Malin"
 H1 = "BESHAP : lingerie sexy, bodys et leggings gainants"
-DESC = "Bodys en dentelle, dos nu, string et leggings BESHAP : 10 % de réduction avec le code SHAPE10, cumulable avec l'offre 2 achetées = la 3e offerte."
+DESC = "Bodys en dentelle, dos nu, string et leggings BESHAP : 10 % de réduction avec le code SHAPE10. Photos officielles et conseils de taille."
 
 # (nom, texte, prix relevé, fiche beshap.com, photo officielle)
 LINGERIE = [
@@ -40,9 +40,13 @@ LEGGINGS = [
     ("Legging zippé", "Legging noir taille haute, fermeture zip", "44,99", "legging-taille-haute-gainant-avec-fermeture-zip", "legging-taille-haute-gainant-avec-fermeture-zip__Noir__1.webp"),
     ("Affinexa", "Legging sculptant gris foncé", "44,99", "legging-sculptant", "legging-sculptant__Gris_fonce__1.webp"),
 ]
-FAQ = [
+# Questions sur « la 3e offerte » : masquées après FIN_AFFICHAGE, absentes des données structurées.
+FAQ_OFFRE = [
     ("Le code SHAPE10 se cumule-t-il avec l'offre « la 3e offerte » ?", "Oui. Nous l'avons testé dans le panier de beshap.com le 26 décembre 2026 : la pièce la moins chère passe à 0 €, puis les 10 % s'appliquent sur le reste. SHAPE10 ne se cumule pas avec un autre code promo."),
     ("Peut-on mélanger les modèles ?", "Oui, l'offre a fonctionné avec trois modèles différents. Certains articles sont exclus : les packs et les produits déjà en « 1 acheté = 1 offert ». Vérifiez que la 3e pièce est bien à 0 € avant de payer."),
+]
+FAQ = [
+    ("Jusqu'à quand le code SHAPE10 est-il valable ?", "BESHAP n'a prévu aucune date de fin pour SHAPE10 (-10 %). Il ne se cumule pas avec un autre code promo."),
     ("Quelle taille choisir ?", "Suivez le guide des tailles affiché sur chaque fiche BESHAP plutôt que votre taille habituelle. Entre deux tailles, prenez en général la plus grande."),
 ]
 CSS = """<style>
@@ -92,7 +96,9 @@ def render():
             {"@type": "ListItem", "position": 3, "name": "BESHAP", "item": url}]},
     ]
     lds = "\n".join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)
-    faq = "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in FAQ)
+    def questions(items):
+        return "".join(f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in items)
+    faq = f'<div data-fin="{FIN_AFFICHAGE}">{questions(FAQ_OFFRE)}</div>{questions(FAQ)}'
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -125,13 +131,13 @@ def render():
 <h1>{e(H1)}</h1>
 <p>Dentelle, dos nu, transparence ou legging taille haute : notre sélection chez BESHAP, marque de lingerie gainante partenaire de Prix Bas Malin.</p>
 <p class="note">Page partenaire : les liens sont affiliés. Prix Bas Malin touche une commission si vous achetez, sans surcoût pour vous.</p>
-<section class="bs-offer" data-fin="{FIN_AFFICHAGE}"><strong>2 achetées = la 3<sup>e</sup> offerte</strong><p>La moins chère des trois est offerte, et 10 % de réduction s'ajoutent avec le code :</p><p><span class="bs-code">SHAPE10</span></p><p><a class="bs-go" href="{e(awin())}" {REL}>Profiter de l'offre ↗</a></p><p style="font-size:13px">Offre et code testés le 26/12/2026, sans date de fin annoncée. Hors packs et produits déjà en « 1 acheté = 1 offert ».</p></section>
+<section class="bs-offer"><div data-fin="{FIN_AFFICHAGE}"><strong>2 achetées = la 3<sup>e</sup> offerte</strong><p>Jusqu'au 2 janvier 2027 inclus. La moins chère des trois est offerte, et le code SHAPE10 s'ajoute. Hors packs et produits déjà en « 1 acheté = 1 offert ».</p></div><p>10 % de réduction avec le code :</p><p><span class="bs-code">SHAPE10</span></p><p><a class="bs-go" href="{e(awin())}" {REL}>Profiter du code ↗</a></p><p style="font-size:13px">Code testé le 26/12/2026, sans date de fin prévue.</p></section>
 <h2>Lingerie et bodys sexy</h2>
 {cards(LINGERIE)}
 <h2>Leggings taille haute</h2>
 {cards(LEGGINGS)}
 <p class="note" data-prix>Prix à l'unité relevés sur beshap.com le 26/12/2026, à confirmer sur le site. Tailles et couleurs selon le stock.</p>
-<section data-prix><h2>Combien paie-t-on vraiment ?</h2>
+<section data-prix data-fin="{FIN_AFFICHAGE}"><h2>Combien paie-t-on vraiment ?</h2>
 <p>Exemple avec trois pièces Hipnexa® à 43,99 € :</p>
 <div class="bs-table"><table><tbody><tr><th>Trois pièces sans offre</th><td>131,97 €</td></tr><tr><th>Avec la 3<sup>e</sup> offerte</th><td>87,98 €</td></tr><tr><th>Avec la 3<sup>e</sup> offerte et SHAPE10</th><td><strong>79,18 €</strong></td></tr></tbody></table></div>
 <p class="note">Hors frais de livraison. BESHAP annonce la livraison offerte dès 100 € d'achat.</p></section>
