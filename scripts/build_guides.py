@@ -64,6 +64,15 @@ GUIDES = [
 <tr><td>La Réunion</td><td>Samedi 4 septembre (soldes d'été dès le 6 février)</td></tr>
 </tbody></table></div>
 <p class="muted">Source : <a href="https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-dates-des-soldes" target="_blank" rel="noopener">entreprises.gouv.fr</a>, consulté le 24 décembre 2026.</p>"""),
+            ("Où regarder pendant les soldes : nos boutiques partenaires", f"""<p>Ces partenaires vendent en ligne en France. Vérifiez sur leur site quels articles sont soldés : toutes ne participent pas forcément. Liens affiliés : nous touchons une commission si vous achetez, sans surcoût pour vous.</p>
+<ul class="checklist">
+<li><strong>Sport, manteaux, chaussures</strong> : {out("Voir Decathlon ↗", decathlon("soldes"))}</li>
+<li><strong>Lingerie gainante, bodys, leggings</strong> : {out("Voir BESHAP ↗", awin("132460"))}<br>Code <strong>SHAPE10</strong> : -10 %</li>
+<li><strong>Robot aspirateur laveur</strong> : {out("Voir Narwal ↗", awin("114674"))}</li>
+<li><strong>High-tech</strong> : {out("Voir Topbiz ↗", awin("22812"))}</li>
+<li><strong>Caméra de surveillance</strong> : {out("Voir Imou ↗", awin("122426"))}<br>Code <strong>IMOUAFF5</strong> : -5 % jusqu'au 14 janvier</li>
+</ul>
+<p>Pour la lingerie, voyez aussi <a href="/beshap.html">notre sélection BESHAP</a>.</p>"""),
             ("2. Préparez votre liste dès maintenant", """<p>Les meilleures affaires partent dans les premières heures. Notez dès aujourd'hui les produits que vous voulez vraiment, leur référence exacte (taille, couleur, capacité) et le prix maximal que vous êtes prêt à payer.</p>
 <p>Ajoutez-les à vos favoris chez les marchands et comparez les boutiques sur <a href="/prix/">nos fiches « Où acheter »</a> avant de valider.</p>
 <div class="tip"><strong>Le réflexe Prix Bas Malin :</strong> le prix que vous voyez en décembre est votre point de comparaison. Si l'article soldé coûte à peine moins cher, ce n'est pas une vraie affaire.</div>"""),
