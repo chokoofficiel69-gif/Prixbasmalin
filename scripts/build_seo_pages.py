@@ -451,6 +451,10 @@ def similar_products(p, sheets, limit=8):
     return picks
 
 
+# Fiches déjà vues dans Google sur des recherches « prix + produit » (Search Console, 27/12/2026) : titre aligné sur la recherche.
+PRICE_TITLES = {"galaxy-s26", "galaxy-s26-ultra", "dyson-v15-detect-absolute", "sony-wh-1000xm6"}
+
+
 def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     """Fiche « où acheter » : aucun prix, aucun historique, aucune alerte (conformité Amazon Partenaires, 15/12/2026)."""
     merchants = shop_links(p)
@@ -469,6 +473,10 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     amz_url, amz_label, amz_direct = amazon_link(p)
     title = fit_title(f"Où acheter {p['name']} : boutiques en ligne | Prix Bas Malin",
                       f"Où acheter {p['name']} | Prix Bas Malin", f"{p['name']} : où l’acheter", p['name'])
+    h1 = f"Où acheter {p['name']}"
+    if p["id"] in PRICE_TITLES:
+        title = fit_title(f"Prix {p['name']} : où comparer | Prix Bas Malin", f"Prix {p['name']} : où comparer", f"Prix {p['name']}")
+        h1 = f"Prix {p['name']} : où comparer et acheter"
     description = fit_description(f"{p['name']} ({p['brand']}) : les boutiques en ligne où le trouver, avec des liens directs pour vérifier le prix et la disponibilité chez chaque marchand.")
     faq = [
         (f"Où acheter {p['name']} ?",
@@ -479,6 +487,8 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
     if editorial:
         faq = [(f["q"], f["a"]) for f in editorial["faq"]]
         description = fit_description(f"{p['name']} : pour qui, points forts, points faibles, ce qu’il faut vérifier avant d’acheter et les boutiques où le trouver.")
+        if p["id"] in PRICE_TITLES:
+            description = fit_description(f"Prix {p['name']} : les boutiques où le comparer avant d’acheter, nos points forts et points faibles, et les modèles proches.")
     elif guide:
         faq += [(f["q"], f["a"]) for f in guide["faq"]]
     faq_html = "".join(f"<dt>{e(qq)}</dt><dd>{e(a)}</dd>" for qq, a in faq)
@@ -489,7 +499,7 @@ def product_page(p, sheets, period, guide=None, now=None, editorial=None):
         c = p["image_credit"]
         credit = f'<p class="source" style="color:#6b7280">Photo : {e(c.get("author") or "")} · {e(c.get("license") or "")} · <a style="color:#0b63ce" href="{e(c.get("file_page") or "")}">{"Wikimedia Commons" if "wikimedia.org" in (c.get("file_page") or "") else "Icecat"}</a></p>'
     body = f"""<article class="panel">
-<div class="hero"><div><h1>Où acheter {e(p['name'])}</h1><div style="color:#5b6474;font-weight:700">{e(p['brand'])} · {e(p['category_label'])}</div>
+<div class="hero"><div><h1>{e(h1)}</h1><div style="color:#5b6474;font-weight:700">{e(p['brand'])} · {e(p['category_label'])}</div>
 <p class="from">Comparez les boutiques : le prix et la disponibilité sont affichés par chaque marchand.</p></div>{visual(p)}</div>
 {credit}<a class="cta pm-btn pm-btn-amazon pm-btn-block" href="{e(amz_url)}" target="_blank" rel="sponsored nofollow noopener">{amz_label}</a>
 {topbiz_cta}<a class="cta pm-btn pm-btn-compare pm-btn-block" href="#boutiques">Voir les autres boutiques</a>
