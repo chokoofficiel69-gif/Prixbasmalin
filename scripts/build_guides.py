@@ -14,6 +14,7 @@ from pathlib import Path
 from urllib.parse import quote, urlencode
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import amazon_links  # noqa: E402
 from site_chrome import CONSENT_SCRIPT, CSS_LINK, header_html  # noqa: E402  (en-tête commun)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -43,6 +44,19 @@ def out(label, url):
     return f'<a href="{e(url)}" target="_blank" rel="sponsored nofollow noopener">{e(label)}</a>'
 
 
+def amazon_dp(pid):
+    """Fiche Amazon directe (référence copiée par le propriétaire dans data/amazon-asins.json)."""
+    return amazon_links.product_url(amazon_links.load()[pid])
+
+
+def amazon_soldes(products, searches):
+    """Bloc Amazon des guides soldes : fiches directes puis rayons, sans prix ni promesse de remise."""
+    direct = "".join(f"<li><strong>{e(why)}</strong>\u00a0: {out(name + chr(160) + '↗', amazon_dp(pid))}</li>" for why, name, pid in products)
+    buttons = " ".join(f'<a class="cta" href="{e(amazon(q))}" target="_blank" rel="sponsored nofollow noopener">{e(label)}\u00a0↗</a>' for label, q in searches)
+    return (f"<p>Ouvrez la fiche, notez le prix d'aujourd'hui, puis comparez-le le jour des soldes. Liens affiliés\u00a0: "
+            f"nous touchons une commission si vous achetez, sans surcoût pour vous.</p>\n<ul class=\"checklist\">{direct}</ul>\n<p>{buttons}</p>")
+
+
 GUIDES = [
     {
         "slug": "guide-soldes-hiver-2027",
@@ -64,6 +78,10 @@ GUIDES = [
 <tr><td>La Réunion</td><td>Samedi 4 septembre (soldes d'été dès le 6 février)</td></tr>
 </tbody></table></div>
 <p class="muted">Source : <a href="https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/les-dates-des-soldes" target="_blank" rel="noopener">entreprises.gouv.fr</a>, consulté le 24 décembre 2026.</p>"""),
+            ("À surveiller sur Amazon", amazon_soldes(
+                [("Écouteurs", "AirPods Pro 3", "airpods-pro-3"), ("Enceinte portable", "JBL Flip 7", "jbl-flip-7"),
+                 ("Montre connectée", "Apple Watch SE 3", "apple-watch-se-3"), ("Console", "Nintendo Switch 2", "switch-2")],
+                [("Aspirateurs", "aspirateur balai sans fil"), ("Air fryers", "air fryer"), ("Machines à café", "machine à café grain"), ("Manteaux", "manteau hiver")])),
             ("Où regarder pendant les soldes : nos boutiques partenaires", f"""<p>Ces partenaires vendent en ligne en France. Vérifiez sur leur site quels articles sont soldés : toutes ne participent pas forcément. Liens affiliés : nous touchons une commission si vous achetez, sans surcoût pour vous.</p>
 <ul class="checklist">
 <li><strong>Sport, manteaux, chaussures</strong> : {out("Voir Decathlon ↗", decathlon("soldes"))}</li>
@@ -114,6 +132,11 @@ GUIDES = [
 <li><strong>Les aspirateurs robots</strong> : les modèles changent vite, ce qui pousse les anciens vers la sortie. Notre <a href="/guide-choisir-aspirateur-robot.html">guide aspirateur robot</a> aide à trier les fonctions utiles.</li>
 <li><strong>Les accessoires</strong> : coques, chargeurs, câbles. Utile seulement si vous en avez besoin : trois accessoires inutiles coûtent plus cher qu'une petite remise.</li>
 </ul>"""),
+            ("À surveiller sur Amazon", amazon_soldes(
+                [("Écouteurs", "AirPods 4", "airpods-4"), ("Écouteurs avec réduction de bruit", "AirPods Pro 3", "airpods-pro-3"),
+                 ("Petite enceinte", "JBL Go 4", "jbl-go-4"), ("Enceinte plus puissante", "JBL Flip 7", "jbl-flip-7"),
+                 ("Montre connectée", "Apple Watch SE 3", "apple-watch-se-3"), ("Manette PS5", "DualSense", "dualsense")],
+                [("Smartphones", "smartphone"), ("Casques", "casque bluetooth réduction de bruit"), ("Tablettes", "tablette tactile"), ("Robots aspirateurs", "robot aspirateur")])),
             ("3. Ce qu'il vaut mieux laisser de côté", """<ul class="checklist">
 <li><strong>Un appareil qui ne reçoit plus de mises à jour de sécurité</strong>, même à très bas prix.</li>
 <li><strong>Une référence inconnue</strong> créée pour une opération commerciale : si vous ne trouvez aucun test ni aucune fiche complète, passez votre chemin.</li>
