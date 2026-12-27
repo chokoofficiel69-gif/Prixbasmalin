@@ -17,7 +17,7 @@ from site_chrome import CONSENT_SCRIPT, CSS_LINK, header_html  # noqa: E402
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://prixbasmalin.fr"
 RELEVE = "2026-12-26"
-FIN_AFFICHAGE = "2027-01-02"  # fin de « la 3e offerte » (mail BESHAP du 27/12/2026) ; SHAPE10 continue sans date de fin
+FIN_AFFICHAGE = "2027-01-05"  # fin de « la 3e offerte » (prolongée : mail BESHAP du 27/12/2026, 12 h 15) ; SHAPE10 continue sans date de fin
 CDN = "https://cdn.shopify.com/s/files/1/0896/9112/8173/files/"
 TITLE = "BESHAP : lingerie sexy et code SHAPE10 | Prix Bas Malin"
 H1 = "BESHAP : lingerie sexy, bodys et leggings gainants"
@@ -131,7 +131,7 @@ def render():
 <h1>{e(H1)}</h1>
 <p>Dentelle, dos nu, transparence ou legging taille haute : notre sélection chez BESHAP, marque de lingerie gainante partenaire de Prix Bas Malin.</p>
 <p class="note">Page partenaire : les liens sont affiliés. Prix Bas Malin touche une commission si vous achetez, sans surcoût pour vous.</p>
-<section class="bs-offer"><div data-fin="{FIN_AFFICHAGE}"><strong>2 achetées = la 3<sup>e</sup> offerte</strong><p>Jusqu'au 2 janvier 2027 inclus. La moins chère des trois est offerte, et le code SHAPE10 s'ajoute. Hors packs et produits déjà en « 1 acheté = 1 offert ».</p></div><p>10 % de réduction avec le code :</p><p><span class="bs-code">SHAPE10</span></p><p><a class="bs-go" href="{e(awin())}" {REL}>Profiter du code ↗</a></p><p style="font-size:13px">Code testé le 26/12/2026, sans date de fin prévue.</p></section>
+<section class="bs-offer"><div data-fin="{FIN_AFFICHAGE}"><strong>2 achetées = la 3<sup>e</sup> offerte</strong><p>Jusqu'au 5 janvier 2027 inclus. La moins chère des trois est offerte, et le code SHAPE10 s'ajoute. Hors packs et produits déjà en « 1 acheté = 1 offert ».</p></div><p>10 % de réduction avec le code :</p><p><span class="bs-code">SHAPE10</span></p><p><a class="bs-go" href="{e(awin())}" {REL}>Profiter du code ↗</a></p><p style="font-size:13px">Code testé le 26/12/2026, sans date de fin prévue.</p></section>
 <h2>Lingerie et bodys sexy</h2>
 {cards(LINGERIE)}
 <h2>Leggings taille haute</h2>
