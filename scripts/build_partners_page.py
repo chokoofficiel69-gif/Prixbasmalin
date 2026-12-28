@@ -25,12 +25,14 @@ import re
 import sys
 from datetime import date
 from pathlib import Path
+from urllib.parse import quote
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import build_seo_pages as seo  # noqa: E402  (mise en page commune, en-tête, pied de page, consentement)
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "data" / "boutiques-partenaires.json"
+AWIN_PARTNERS = ROOT / "data" / "partenaires-awin.json"
 PARTNER_CODES = ROOT / "data" / "partner-codes.json"
 OUT = ROOT / "boutiques-partenaires.html"
 e = lambda s: html.escape(str(s), quote=True)
@@ -94,6 +96,30 @@ def code_card(c):
             f'<small>{e(validity)}</small></article>')
 
 
+def awin_url(partner_id, destination=""):
+    url = f"https://www.awin1.com/cread.php?awinmid={partner_id}&awinaffid=3137386"
+    return url + ("&ued=" + quote(destination, safe="") if destination else "")
+
+
+def all_partners_section():
+    """Programmes Awin acceptés ; une carte disparaît côté navigateur si le programme n'est plus « joined »."""
+    groups = {}
+    for p in json.loads(AWIN_PARTNERS.read_text(encoding="utf-8"))["partenaires"]:
+        groups.setdefault(p["categorie"], []).append(p)
+    blocks = "".join(
+        f'<h3>{e(name)}</h3><div class="bp-all">' + "".join(
+            f'<a data-awin-id="{e(p["id"])}" href="{e(awin_url(p["id"], p.get("destination", "")))}" target="_blank" rel="sponsored nofollow noopener"><b>{e(p["nom"])}</b><small>{e(p["texte"])}</small></a>'
+            for p in items) + "</div>" for name, items in groups.items())
+    return (f'<section class="panel" id="tous-les-partenaires"><h2>Tous nos partenaires</h2>'
+            f'<p>Accès direct à chaque boutique. Pour les eSIM et les visites, voyez aussi <a href="/voyage.html">notre page Voyage</a>.</p>{blocks}</section>')
+
+
+JOINED_SCRIPT = """<script>fetch("/data/awin-sync-status.json",{cache:"no-store"}).then(function(r){return r.json();}).then(function(s){
+if(s.status!=="ok"||s.programmes_check_status!=="verified"||!Array.isArray(s.joined_advertisers))return;
+var ok=s.joined_advertisers.map(function(x){return String(x.id);});
+document.querySelectorAll("[data-awin-id]").forEach(function(a){if(ok.indexOf(a.dataset.awinId)<0)a.remove();});}).catch(function(){});</script>"""
+
+
 def shop_card(b):
     prods = "".join(
         f'<li><img src="{e(p["image"])}" alt="{e(p["nom"])}" loading="lazy"><b>{e(p["nom"])}</b>'
@@ -119,6 +145,7 @@ CSS = """<style>
 .bp-go{display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:#f05a00;color:#fff!important;font-weight:850;text-decoration:none}
 .bp-prods{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px}.bp-prods li{display:flex;flex-direction:column;gap:2px;font-size:13px}
 .bp-prods img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;background:#f3f4f6}
+.bp-all{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.bp-all a{display:flex;flex-direction:column;gap:2px;padding:12px;border:1px solid #e3e7ee;border-left:5px solid #f05a00;border-radius:12px;background:#fff;color:#111827;text-decoration:none}.bp-all small{color:#4b5563}
 .bp-empty{padding:16px;border-radius:12px;background:#f8fafc;border:1px solid #e3e7ee;color:#374151}
 .bp-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}.bp-steps div{padding:12px;border-radius:12px;background:#fff7f0;border:1px solid #ffd7ad}
 .bp-steps b{display:block;font-size:18px;margin-bottom:4px}
@@ -159,6 +186,7 @@ def build(today=None):
 <p>Retrouvez les codes promo transmis par les marchands et les offres de nos réseaux partenaires. Chaque code indique sa période ; les prix des flux restent datés et marqués « à confirmer ».</p></section>
 <section class="panel" id="codes"><h2>Codes promo partenaires</h2>{codes_html}</section>
 {network_html}
+{all_partners_section()}
 <section class="panel" id="boutiques"><h2>Boutiques partenaires indépendantes</h2>{shops_html}</section>
 <section class="panel" id="devenir-partenaire"><h2>Commerçant, artisan, créateur ? Devenez boutique partenaire</h2>
 <p>Prix Bas Malin met vos produits en avant sur prixbasmalin.fr et sur ses réseaux (TikTok, Instagram, Snapchat). Vous ne payez rien pour être présent : une commission, convenue ensemble, n’est due que sur les ventes que nous vous apportons.</p>
@@ -170,7 +198,8 @@ def build(today=None):
 <div><p>Écrivez-nous :</p><p class="bp-mail"><a href="mailto:{e(mail)}?subject=Boutique%20partenaire%20Prix%20Malin">{e(mail)}</a></p>
 <p><a href="/assets/partenaires-commercants/fiche-boutique-partenaire.jpg">Voir la fiche de présentation</a></p></div></div></section>
 <p class="source">Liens partenaires : Prix Bas Malin peut percevoir une commission sur les ventes, sans surcoût pour vous. Les réductions et conditions sont celles fixées par chaque marchand.</p>
-{SCRIPT}"""
+{SCRIPT}
+{JOINED_SCRIPT}"""
     if codes:
         featured = codes[0]
         merchant = str(featured["marchand"]).split(" · ")[0]

@@ -98,6 +98,7 @@ jobs:
           python3 scripts/check_awin_gift_images.py --previous /tmp/home-deals-previous.json
           python3 scripts/build_seo_pages.py
           python3 scripts/build_awin_pages.py
+          python3 scripts/build_travel_page.py
           python3 scripts/build_home_showcase.py
           python3 scripts/build_sitemap.py
       - name: Tester les pages cadeaux et historiques publiées
@@ -114,7 +115,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          if git diff --quiet -- data/awin-products.json data/awin-catalogue.json data/awin-sync-status.json data/home-deals.json index.html idees-cadeaux prix produits sitemap.xml sitemap.txt data/sitemap-lastmod.json black-friday.html cyber-monday.html; then
+          if git diff --quiet -- data/awin-products.json data/awin-catalogue.json data/awin-sync-status.json data/home-deals.json index.html idees-cadeaux prix produits sitemap.xml sitemap.txt data/sitemap-lastmod.json black-friday.html cyber-monday.html voyage.html; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
             echo "Aucune nouvelle donnée catalogue ; aucun commit inutile."
             exit 0
@@ -128,7 +129,7 @@ jobs:
           echo "expected_fetched_at=$EXPECTED_FETCHED_AT" >> "$GITHUB_OUTPUT"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/awin-products.json data/awin-catalogue.json data/awin-sync-status.json data/home-deals.json index.html idees-cadeaux prix produits sitemap.xml sitemap.txt data/sitemap-lastmod.json black-friday.html cyber-monday.html
+          git add data/awin-products.json data/awin-catalogue.json data/awin-sync-status.json data/home-deals.json index.html idees-cadeaux prix produits sitemap.xml sitemap.txt data/sitemap-lastmod.json black-friday.html cyber-monday.html voyage.html
           git commit -m "Refresh authorized Awin product catalogue"
           if [ -n "$(git status --porcelain)" ]; then
             echo "::warning::Fichiers régénérés hors commit, mis de côté pour ne pas bloquer le rebase :"

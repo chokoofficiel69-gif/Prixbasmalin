@@ -210,7 +210,12 @@ class HomeDealsTests(unittest.TestCase):
         for entry in pending:
             name = entry.get("displayName") or entry.get("name", "")
             name = name.removesuffix(" FR")
-            self.assertNotIn(name.casefold(), section)
+            # Le statut réel vient d'Awin (data/awin-sync-status.json) : une carte peut exister
+            # seulement si elle est masquée par défaut et liée à son identifiant d'annonceur.
+            for line in section.splitlines():
+                if "<a " in line and name.casefold() in line:
+                    self.assertIn(f'data-awin-advertiser-id="{entry["advertiserId"]}" data-authorization-status="unverified"', line)
+                    self.assertIn(" hidden", line)
         for logo_class in ("pm-logo-fiido", "pm-logo-jowissa", "pm-logo-lusini", "pm-logo-imou"):
             self.assertNotIn(logo_class, section)
 

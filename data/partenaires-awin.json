@@ -1,0 +1,152 @@
+{
+ "note": "Programmes Awin acceptés affichés dans « Tous nos partenaires ». Liens ouverts un par un le 28/12/2026. Une carte est masquée dans le navigateur si le programme n'est plus dans data/awin-sync-status.json. Noms écrits en texte : logos en attente de validation du media kit.",
+ "partenaires": [
+  {
+   "id": "114674",
+   "nom": "Narwal",
+   "texte": "Robots aspirateurs laveurs",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "131716",
+   "nom": "Ecovacs",
+   "texte": "Robots aspirateurs",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "129491",
+   "nom": "DREO",
+   "texte": "Chauffage et air",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "122426",
+   "nom": "Imou",
+   "texte": "Caméras de sécurité",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "22812",
+   "nom": "Topbiz",
+   "texte": "Informatique",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "132088",
+   "nom": "Samduo",
+   "texte": "Batteries solaires",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "105805",
+   "nom": "EINSTAR",
+   "texte": "Scanners 3D",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "86907",
+   "nom": "HWT-Pro",
+   "texte": "Ferrures et quincaillerie",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "36144",
+   "nom": "OutIn",
+   "texte": "Machines à expresso portables",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "22619",
+   "nom": "Lusini",
+   "texte": "Matériel de restauration pro",
+   "categorie": "Maison et tech",
+   "destination": ""
+  },
+  {
+   "id": "85523",
+   "nom": "Fiido",
+   "texte": "Vélos électriques",
+   "categorie": "Auto et mobilité",
+   "destination": "https://fr.fiido.com/"
+  },
+  {
+   "id": "123894",
+   "nom": "Goodwheel",
+   "texte": "Pneus auto",
+   "categorie": "Auto et mobilité",
+   "destination": ""
+  },
+  {
+   "id": "59933",
+   "nom": "Jowissa",
+   "texte": "Montres suisses",
+   "categorie": "Mode et beauté",
+   "destination": ""
+  },
+  {
+   "id": "131783",
+   "nom": "Mibro",
+   "texte": "Montres connectées",
+   "categorie": "Mode et beauté",
+   "destination": ""
+  },
+  {
+   "id": "132460",
+   "nom": "BESHAP",
+   "texte": "Lingerie gainante",
+   "categorie": "Mode et beauté",
+   "destination": ""
+  },
+  {
+   "id": "87255",
+   "nom": "Erverte Paris",
+   "texte": "Mode homme",
+   "categorie": "Mode et beauté",
+   "destination": ""
+  },
+  {
+   "id": "115393",
+   "nom": "ANITA & ZAHA",
+   "texte": "Parfums, bougies et accessoires",
+   "categorie": "Mode et beauté",
+   "destination": ""
+  },
+  {
+   "id": "124120",
+   "nom": "Coupons Couture",
+   "texte": "Tissus et mercerie",
+   "categorie": "Mode et beauté",
+   "destination": ""
+  },
+  {
+   "id": "107814",
+   "nom": "Simbye",
+   "texte": "eSIM de voyage",
+   "categorie": "Voyage",
+   "destination": ""
+  },
+  {
+   "id": "131739",
+   "nom": "Sunsy",
+   "texte": "eSIM de voyage",
+   "categorie": "Voyage",
+   "destination": ""
+  },
+  {
+   "id": "132345",
+   "nom": "Go City",
+   "texte": "Pass visites et activités",
+   "categorie": "Voyage",
+   "destination": "https://gocity.com/fr"
+  }
+ ]
+}
