@@ -12,8 +12,8 @@
   "lastmod": "2026-12-23"
  },
  "boutiques-partenaires.html": {
-  "hash": "88461df2b0b8377d",
-  "lastmod": "2026-12-23"
+  "hash": "f69da2b670845289",
+  "lastmod": "2026-12-28"
  },
  "catalogue.html": {
   "hash": "315395d905a53e1f",
@@ -128,8 +128,8 @@
   "lastmod": "2026-12-24"
  },
  "index.html": {
-  "hash": "8a4f032c642c6909",
-  "lastmod": "2026-12-27"
+  "hash": "7146d9965ca48cdb",
+  "lastmod": "2026-12-28"
  },
  "maison-deco.html": {
   "hash": "ceaae3ded13d1d78",
@@ -346,5 +346,9 @@
  "services.html": {
   "hash": "8e1a86b876e2dee2",
   "lastmod": "2026-12-22"
+ },
+ "voyage.html": {
+  "hash": "95ecb19c5882fa59",
+  "lastmod": "2026-12-28"
  }
 }

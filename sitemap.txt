@@ -85,3 +85,4 @@ https://prixbasmalin.fr/produits/sport.html
 https://prixbasmalin.fr/produits/tech.html
 https://prixbasmalin.fr/publicite.html
 https://prixbasmalin.fr/services.html
+https://prixbasmalin.fr/voyage.html
