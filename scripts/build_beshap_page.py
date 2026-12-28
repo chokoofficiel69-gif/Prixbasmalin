@@ -145,7 +145,7 @@ def render():
 {faq}
 <p>Besoin d'aide pour choisir ? Lisez <a href="/guide-lingerie-gainante-choisir.html">notre guide de la lingerie gainante</a>, ou voyez <a href="/boutiques-partenaires.html#codes">tous nos codes promo partenaires</a>.</p>
 </main>
-<script>(function(){{var n=Date.now();if(n>Date.parse("{RELEVE}")+7*864e5)document.querySelectorAll("[data-prix]").forEach(function(x){{x.hidden=true;x.style.display="none"}});document.querySelectorAll("[data-fin]").forEach(function(x){{if(n>Date.parse(x.dataset.fin+"T23:59:59+01:00"))x.style.display="none"}})}})();</script>
+<script>(function(){{var n=Date.now();document.querySelectorAll("[data-fin]").forEach(function(x){{if(n>Date.parse(x.dataset.fin+"T23:59:59+01:00"))x.style.display="none"}})}})();</script>
 {footer}</body>
 </html>
 """
