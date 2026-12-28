@@ -3,7 +3,7 @@
  "awin_fetched_at": "2026-12-28T13:41:31.176Z",
  "sheets_period": {
   "from": "2026-10-09",
-  "to": "2026-12-25"
+  "to": "2026-12-28"
  },
  "price_policy": "Les prix listés des flux marchands sont affichés avec la date du flux et « à confirmer » pendant 7 jours (hors marchands HT). Seuls les prix vérifiés exigent une date marchande de moins de 48 h et une TVA TTC explicitement confirmée. Les données PrixTracker sont historiques, jamais des offres en direct.",
  "top": [
@@ -21,9 +21,9 @@
     "match": "verifie_visuellement"
    },
    "min_price_eur": 1085.59,
-   "max_price_eur": 1499.51,
+   "max_price_eur": 1559.0,
    "offer_count": 22,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-27",
    "price_kind": "historical"
   },
   {
@@ -37,7 +37,7 @@
    "min_price_eur": 130.99,
    "max_price_eur": 161.79,
    "offer_count": 21,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "price_kind": "historical"
   },
   {
@@ -53,10 +53,10 @@
     "file_page": "https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-BR.jpg",
     "match": "verifie_visuellement"
    },
-   "min_price_eur": 49.99,
-   "max_price_eur": 120.4,
+   "min_price_eur": 54.99,
+   "max_price_eur": 124.01,
    "offer_count": 18,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-28",
    "price_kind": "historical"
   },
   {
@@ -75,7 +75,7 @@
    "min_price_eur": 649.0,
    "max_price_eur": 1071.85,
    "offer_count": 19,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-27",
    "price_kind": "historical"
   },
   {
@@ -89,7 +89,7 @@
    "min_price_eur": 1316.0,
    "max_price_eur": 1479.0,
    "offer_count": 15,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-27",
    "price_kind": "historical"
   },
   {
@@ -108,7 +108,7 @@
    "min_price_eur": 2299.99,
    "max_price_eur": 3126.1,
    "offer_count": 10,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-27",
    "price_kind": "historical"
   },
   {
@@ -127,7 +127,7 @@
    "min_price_eur": 789.0,
    "max_price_eur": 1746.41,
    "offer_count": 9,
-   "last_date": "2026-12-25",
+   "last_date": "2026-12-27",
    "price_kind": "historical"
   }
  ],
