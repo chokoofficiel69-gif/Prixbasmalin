@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "status": "ok",
-  "fetched_at": "2026-12-28T13:41:31.176Z",
+  "fetched_at": "2026-12-29T13:03:00.729Z",
   "source": "Awin Publisher Enhanced/standard feeds autorisés",
   "publisher_id": "3137386",
   "locale": "fr_FR",
   "programmes_check_status": "verified",
-  "joined_advertisers_checked": 35,
-  "pending_advertisers_detected": 28,
+  "joined_advertisers_checked": 36,
+  "pending_advertisers_detected": 26,
   "joined_advertisers": [
     {
       "id": "22619",
@@ -134,6 +134,10 @@
       "name": "Mibro FR"
     },
     {
+      "id": "132067",
+      "name": "ELEKWHEELS"
+    },
+    {
       "id": "132088",
       "name": "Samduo FR"
     },
@@ -152,21 +156,21 @@
   ],
   "additional_authorized_offers_imported": 25000,
   "counts": {
-    "joined_advertisers_checked": 35,
-    "pending_advertisers_detected": 28,
+    "joined_advertisers_checked": 36,
+    "pending_advertisers_detected": 26,
     "additional_authorized_offers_imported": 25000,
-    "products": 23280,
+    "products": 23259,
     "merchant_offers": 25000,
     "merchants": 19,
-    "brands": 549,
-    "products_with_gtin": 17855,
-    "products_with_mpn": 15200,
-    "products_with_brand_mpn": 15195,
+    "brands": 556,
+    "products_with_gtin": 17824,
+    "products_with_mpn": 15571,
+    "products_with_brand_mpn": 15566,
     "multi_merchant_products": 0,
-    "offers_with_shipping": 16494,
+    "offers_with_shipping": 16479,
     "offers_with_availability": 19685,
     "offers_with_tax_included": 0,
-    "products_other_category": 2299,
+    "products_other_category": 2300,
     "offers_fresh_last_48h": 0,
     "offers_missing_timestamp": 25000,
     "offers_stale": 0,
