@@ -8,9 +8,10 @@ import json
 import os
 import re
 import xml.etree.ElementTree as ET
-from urllib.parse import urlparse
+from urllib.parse import parse_qs, urlparse
 
 UTC = dt.timezone.utc
+DEAD_PAGES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "rakuten-pages-mortes.json")
 FEEDS = [
     ("44806_4768926_mp.xml.gz", "Decathlon National", "decathlon"),
     # Flux complet Nicchia (avec trailer) en priorité ; flux catégorie en secours.
@@ -336,6 +337,27 @@ def load_priority_gtins(paths):
     return gtins
 
 
+def load_dead_page_codes(path=DEAD_PAGES):
+    """Codes Decathlon (mXXXXXXX) dont la page marchande répond 404 alors que le flux les dit en stock."""
+    try:
+        with open(path, encoding="utf-8") as handle:
+            pages = json.load(handle).get("pages") or []
+    except (OSError, ValueError):
+        return set()
+    return {str(page.get("code") or "").strip() for page in pages} - {""}
+
+
+def drop_dead_pages(rows, codes):
+    """Retire les produits dont le lien final se termine par un code de page morte."""
+    def code(row):
+        target = parse_qs(urlparse(row["sourceUrl"]).query).get("murl", [""])[0]
+        return urlparse(target).path.rstrip("/").rsplit("/", 1)[-1]
+    def dead(row):
+        last = code(row)
+        return any(last == c or re.fullmatch(r"(?:c\d+)+" + re.escape(c), last) for c in codes)
+    return [row for row in rows if not dead(row)]
+
+
 def select_with_priority(rows, limit, priority_gtins):
     """Publie d'abord les produits dont le GTIN existe chez un autre marchand, puis la sélection équilibrée."""
     priority = [row for row in rows if row["gtin"] and gtin14(row["gtin"]) in priority_gtins][:limit]
@@ -435,6 +457,7 @@ def main():
 
     now = dt.datetime.now(UTC)
     priority_gtins = load_priority_gtins(args.priority_gtins_from)
+    dead_page_codes = load_dead_page_codes()
     all_products = []
     source_stats = {}
     source_dates = []
@@ -454,6 +477,9 @@ def main():
         except (OSError, EOFError, ET.ParseError, ValueError) as error:
             print("Source ignorée (" + filename + ") : " + str(error))
             continue
+        alive = drop_dead_pages(rows, dead_page_codes)
+        stats["skipped"]["dead_page"] = len(rows) - len(alive)
+        rows = alive
         limit = args.decathlon_limit if slug == "decathlon" else args.nicchia_limit
         public_authorized = PUBLIC_COMPARISON_AUTHORIZATION.get(slug) is True
         selected, priority_count, excluded_count = select_public_products(rows, slug, limit, priority_gtins)

@@ -341,6 +341,15 @@ class RakutenImportValidationTests(unittest.TestCase):
             self.assertIn("Import incomplet refusé", result.stderr)
             self.assertEqual(json.loads(output.read_text(encoding="utf-8")), previous)
 
+    def test_dead_merchant_pages_are_dropped_without_touching_other_products(self):
+        def row(tail):
+            return {"sourceUrl": "https://click.linksynergy.com/link?id=x&murl=https%3A%2F%2Fwww.decathlon.fr%2Fp%2Fnom%2F1%2F" + tail}
+        rows = [row("c406c132m8830204"), row("m8830204"), row("m88302041"), row("m8993629")]
+        self.assertEqual(MODULE.drop_dead_pages(rows, {"m8830204"}), rows[2:])
+        self.assertEqual(MODULE.drop_dead_pages(rows, set()), rows)
+        self.assertEqual(MODULE.load_dead_page_codes("/inexistant.json"), set())
+        self.assertIn("m8830204", MODULE.load_dead_page_codes())
+
     def test_partner_deals_require_verified_tax_status(self):
         homepage = (Path(__file__).resolve().parents[1] / "index.html").read_text(encoding="utf-8")
         loader = homepage[homepage.index('id="pm-partner-deals-loader"'):]

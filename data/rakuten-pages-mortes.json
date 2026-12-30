@@ -1,0 +1,7 @@
+{
+  "note": "Produits encore annoncés « en stock » par le flux Rakuten alors que leur page marchande répond 404. L'import les ignore. Retirer une entrée si la page du marchand revient.",
+  "pages": [
+    {"code": "m8830204", "name": "Chaussures running homme - kiprun ks900 light gris jaune", "checked_on": "2026-12-30"},
+    {"code": "m8946454", "name": "Chaussures golf homme, Adidas S2G bleues", "checked_on": "2026-12-30"}
+  ]
+}
