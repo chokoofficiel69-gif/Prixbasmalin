@@ -4,15 +4,15 @@
   "source_url": "https://prixtracker.fr/donnees/meilleur-prix-du-jour.csv",
   "license": "Licence Ouverte 2.0",
   "attribution": "Source : PrixTracker (prixtracker.fr/donnees), réutilisé sous Licence Ouverte 2.0 via data.gouv.fr.",
-  "generated_at": "2026-12-30T13:03:13.359Z",
+  "generated_at": "2026-12-31T13:23:38.847Z",
   "dataset_period": {
     "from": "2025-12-11",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
   "status": "historical_reference",
   "methodology": "Historique du prix minimum observé par produit et par jour chez les marchands suivis. Ce relevé n'est pas une offre disponible en temps réel; le CSV ne fournit ni URL produit ni preuve de stock.",
   "counts": {
-    "rows": 10918,
+    "rows": 11081,
     "products": 180,
     "merchants": 56,
     "categories": 23,
@@ -1103,6 +1103,16 @@
   ],
   "records": [
     {
+      "date": "2026-12-31",
+      "product_id": "airpods-3",
+      "product": "AirPods 3",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 170.15,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "airpods-3",
       "product": "AirPods 3",
@@ -2020,6 +2030,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "topbizfr",
       "lowest_observed_price_eur_ttc": 135.19,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "airpods-4",
+      "product": "AirPods 4",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 148,
       "source": "releve PrixTracker"
     },
     {
@@ -3383,6 +3403,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "airpods-4-anc",
+      "product": "AirPods 4 (réduction de bruit)",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "bosavernadefr",
+      "lowest_observed_price_eur_ttc": 129.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "airpods-4-anc",
       "product": "AirPods 4 (réduction de bruit)",
@@ -4743,6 +4773,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "airpods-5",
+      "product": "AirPods 5",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 144.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "airpods-5",
       "product": "AirPods 5",
@@ -5490,6 +5530,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 144,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "airpods-max",
+      "product": "AirPods Max (USB-C)",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "onbuycomfr",
+      "lowest_observed_price_eur_ttc": 460.99,
       "source": "releve PrixTracker"
     },
     {
@@ -6853,6 +6903,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "airpods-max-2",
+      "product": "AirPods Max 2",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "eleclercfrmarketplac",
+      "lowest_observed_price_eur_ttc": 489.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "airpods-max-2",
       "product": "AirPods Max 2",
@@ -6900,6 +6960,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 534.98,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "airpods-pro-2",
+      "product": "AirPods Pro 2",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "bosavernadefr",
+      "lowest_observed_price_eur_ttc": 177.99,
       "source": "releve PrixTracker"
     },
     {
@@ -8300,6 +8370,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 253,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "airpods-pro-3",
+      "product": "AirPods Pro 3",
+      "category": "audio",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 194.99,
       "source": "releve PrixTracker"
     },
     {
@@ -9893,6 +9973,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "animal-crossing-new-horizons-switch-2",
+      "product": "Animal Crossing: New Horizons (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 49.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "animal-crossing-new-horizons-switch-2",
       "product": "Animal Crossing: New Horizons (Switch 2)",
@@ -9950,6 +10040,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "coquedetelephonefr",
       "lowest_observed_price_eur_ttc": 58.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "apple-watch-se-3",
+      "product": "Apple Watch SE 3",
+      "category": "montre",
+      "brand": "Apple",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 266,
       "source": "releve PrixTracker"
     },
     {
@@ -10630,6 +10730,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 279,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "apple-watch-series-11",
+      "product": "Apple Watch Series 11",
+      "category": "montre",
+      "brand": "Apple",
+      "lowest_observed_merchant": "galaxusfr",
+      "lowest_observed_price_eur_ttc": 376.84,
       "source": "releve PrixTracker"
     },
     {
@@ -11333,6 +11443,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "apple-watch-series-12",
+      "product": "Apple Watch Series 12",
+      "category": "montre",
+      "brand": "Apple",
+      "lowest_observed_merchant": "eleclercfrmarketplac",
+      "lowest_observed_price_eur_ttc": 399.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "apple-watch-series-12",
       "product": "Apple Watch Series 12",
@@ -12013,6 +12133,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "apple-watch-ultra-3",
+      "product": "Apple Watch Ultra 3",
+      "category": "montre",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 664.05,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "apple-watch-ultra-3",
       "product": "Apple Watch Ultra 3",
@@ -12680,6 +12810,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "ebay",
       "lowest_observed_price_eur_ttc": 713.19,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "apple-watch-ultra-4",
+      "product": "Apple Watch Ultra 4",
+      "category": "montre",
+      "brand": "Apple",
+      "lowest_observed_merchant": "eleclercfrmarketplac",
+      "lowest_observed_price_eur_ttc": 779.97,
       "source": "releve PrixTracker"
     },
     {
@@ -13563,6 +13703,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "bose-quietcomfort-ultra-earbuds-2",
+      "product": "Bose QuietComfort Ultra Earbuds (2e génération)",
+      "category": "ecouteurs",
+      "brand": "Bose",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 219.95,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "bose-quietcomfort-ultra-earbuds-2",
       "product": "Bose QuietComfort Ultra Earbuds (2e génération)",
@@ -14243,6 +14393,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "bose-soundlink-max",
+      "product": "Bose SoundLink Max",
+      "category": "enceinte",
+      "brand": "Bose",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 265.95,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "bose-soundlink-max",
       "product": "Bose SoundLink Max",
@@ -14283,6 +14443,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "bose-soundlink-plus",
+      "product": "Bose SoundLink Plus",
+      "category": "enceinte",
+      "brand": "Bose",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 179.95,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "bose-soundlink-plus",
       "product": "Bose SoundLink Plus",
@@ -14320,6 +14490,16 @@
       "brand": "Bose",
       "lowest_observed_merchant": "joybuyfr",
       "lowest_observed_price_eur_ttc": 179.95,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "call-of-duty-modern-warfare-4-ps5",
+      "product": "Call of Duty: Modern Warfare 4 (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "Activision",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 59.99,
       "source": "releve PrixTracker"
     },
     {
@@ -14360,6 +14540,26 @@
       "brand": "Activision",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 39.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "cookeo-touch-pro",
+      "product": "Moulinex Cookeo Touch Pro",
+      "category": "cuisine",
+      "brand": "Moulinex",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 479.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "cookeo-touch-pro",
+      "product": "Moulinex Cookeo Touch Pro",
+      "category": "cuisine",
+      "brand": "Moulinex",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 479.99,
       "source": "releve PrixTracker"
     },
     {
@@ -15033,6 +15233,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "dji-osmo-360",
+      "product": "DJI Osmo 360",
+      "category": "camera",
+      "brand": "DJI",
+      "lowest_observed_merchant": "aliexpress",
+      "lowest_observed_price_eur_ttc": 319.84,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "dji-osmo-360",
       "product": "DJI Osmo 360",
@@ -15270,6 +15480,16 @@
       "brand": "DJI",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 244.4,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "dji-osmo-action-6",
+      "product": "DJI Osmo Action 6",
+      "category": "camera",
+      "brand": "DJI",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 410,
       "source": "releve PrixTracker"
     },
     {
@@ -15753,6 +15973,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "donkey-kong-bananza",
+      "product": "Donkey Kong Bananza (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 69.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "donkey-kong-bananza",
       "product": "Donkey Kong Bananza (Switch 2)",
@@ -15990,6 +16220,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 59.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "dreame-l40s-pro-ultra",
+      "product": "Dreame L40s Pro Ultra",
+      "category": "aspirateur",
+      "brand": "Dreame",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 795.55,
       "source": "releve PrixTracker"
     },
     {
@@ -16760,6 +17000,16 @@
       "brand": "Dreame",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 499,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "dreame-l50s-pro-ultra",
+      "product": "Dreame L50s Pro Ultra",
+      "category": "aspirateur",
+      "brand": "Dreame",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 749,
       "source": "releve PrixTracker"
     },
     {
@@ -17723,6 +17973,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "dualsense",
+      "product": "Manette DualSense",
+      "category": "accessoire-ps5",
+      "brand": "Sony",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 69.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "dualsense",
       "product": "Manette DualSense",
@@ -18620,6 +18880,16 @@
       "brand": "Sony",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 64.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "dualsense-edge",
+      "product": "Manette DualSense Edge",
+      "category": "accessoire-ps5",
+      "brand": "Sony",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 187.9,
       "source": "releve PrixTracker"
     },
     {
@@ -19543,6 +19813,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "dyson-airstrait",
+      "product": "Dyson Airstrait",
+      "category": "coiffure",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 399,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "dyson-airstrait",
       "product": "Dyson Airstrait",
@@ -19580,6 +19860,26 @@
       "brand": "Dyson",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 398.78,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "dyson-airwrap-id",
+      "product": "Dyson Airwrap i.d.",
+      "category": "coiffure",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 449,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "dyson-airwrap-id",
+      "product": "Dyson Airwrap i.d.",
+      "category": "coiffure",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 449,
       "source": "releve PrixTracker"
     },
     {
@@ -20023,6 +20323,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "dyson-pencilvac",
+      "product": "Dyson PencilVac Fluffycones",
+      "category": "aspirateur",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 381.44,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "dyson-pencilvac",
       "product": "Dyson PencilVac Fluffycones",
@@ -20060,6 +20370,16 @@
       "brand": "Dyson",
       "lowest_observed_merchant": "darty",
       "lowest_observed_price_eur_ttc": 385.88,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "dyson-pencilwash",
+      "product": "Dyson PencilWash",
+      "category": "aspirateur",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 248.75,
       "source": "releve PrixTracker"
     },
     {
@@ -20103,6 +20423,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "dyson-supersonic",
+      "product": "Dyson Supersonic",
+      "category": "coiffure",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 322,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "dyson-supersonic",
       "product": "Dyson Supersonic",
@@ -20143,6 +20473,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "dyson-supersonic-nural",
+      "product": "Dyson Supersonic Nural",
+      "category": "coiffure",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 396.56,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "dyson-supersonic-nural",
       "product": "Dyson Supersonic Nural",
@@ -20180,6 +20520,16 @@
       "brand": "Dyson",
       "lowest_observed_merchant": "darty",
       "lowest_observed_price_eur_ttc": 392.47,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "dyson-v12s-detect-slim-submarine",
+      "product": "Dyson V12s Detect Slim Submarine",
+      "category": "aspirateur",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 449,
       "source": "releve PrixTracker"
     },
     {
@@ -21063,6 +21413,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "dyson-v15-detect-absolute",
+      "product": "Dyson V15 Detect Absolute",
+      "category": "aspirateur",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 724.27,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "dyson-v15-detect-absolute",
       "product": "Dyson V15 Detect Absolute",
@@ -21930,6 +22290,16 @@
       "brand": "Dyson",
       "lowest_observed_merchant": "pccomponentesfr",
       "lowest_observed_price_eur_ttc": 579,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "dyson-v16-piston-animal-submarine",
+      "product": "Dyson V16 Piston Animal Submarine",
+      "category": "aspirateur",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 757,
       "source": "releve PrixTracker"
     },
     {
@@ -22813,6 +23183,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "dyson-v8-cyclone",
+      "product": "Dyson V8 Cyclone",
+      "category": "aspirateur",
+      "brand": "Dyson",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 308.11,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "dyson-v8-cyclone",
       "product": "Dyson V8 Cyclone",
@@ -22850,6 +23230,16 @@
       "brand": "Dyson",
       "lowest_observed_merchant": "carrefourfr",
       "lowest_observed_price_eur_ttc": 249,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ea-sports-fc-26-ps5",
+      "product": "EA Sports FC 26 (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "EA Sports",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 28.99,
       "source": "releve PrixTracker"
     },
     {
@@ -23083,6 +23473,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "ea-sports-fc-27-ps5",
+      "product": "EA Sports FC 27 (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "EA Sports",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 39.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "ea-sports-fc-27-ps5",
       "product": "EA Sports FC 27 (PS5)",
@@ -23120,6 +23520,16 @@
       "brand": "EA Sports",
       "lowest_observed_merchant": "carrefourfrmarketpla",
       "lowest_observed_price_eur_ttc": 38.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ecovacs-deebot-t90-pro-omni",
+      "product": "Ecovacs Deebot T90 Pro Omni",
+      "category": "aspirateur",
+      "brand": "Ecovacs",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 499.99,
       "source": "releve PrixTracker"
     },
     {
@@ -24033,6 +24443,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "galaxy-a17-5g",
+      "product": "Samsung Galaxy A17 5G",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 177.87,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "galaxy-a17-5g",
       "product": "Samsung Galaxy A17 5G",
@@ -24070,6 +24490,16 @@
       "brand": "Samsung",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 178.64,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "galaxy-a37",
+      "product": "Samsung Galaxy A37",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 319.86,
       "source": "releve PrixTracker"
     },
     {
@@ -24118,8 +24548,8 @@
       "product": "Samsung Galaxy A57",
       "category": "smartphone",
       "brand": "Samsung",
-      "lowest_observed_merchant": "darty",
-      "lowest_observed_price_eur_ttc": 390.96,
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 385.98,
       "source": "releve PrixTracker"
     },
     {
@@ -24353,6 +24783,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "galaxy-buds-4",
+      "product": "Samsung Galaxy Buds4",
+      "category": "ecouteurs",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 105.27,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "galaxy-buds-4",
       "product": "Samsung Galaxy Buds4",
@@ -24399,7 +24839,7 @@
       "category": "ecouteurs",
       "brand": "Samsung",
       "lowest_observed_merchant": "fnac",
-      "lowest_observed_price_eur_ttc": 170.97,
+      "lowest_observed_price_eur_ttc": 169.99,
       "source": "releve PrixTracker"
     },
     {
@@ -24623,6 +25063,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "galaxy-s25",
+      "product": "Samsung Galaxy S25",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 562.97,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "galaxy-s25",
       "product": "Samsung Galaxy S25",
@@ -24660,6 +25110,16 @@
       "brand": "Samsung",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 556.97,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "galaxy-s26",
+      "product": "Samsung Galaxy S26",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 682,
       "source": "releve PrixTracker"
     },
     {
@@ -25310,6 +25770,16 @@
       "brand": "Samsung",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 590.98,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "galaxy-s26-plus",
+      "product": "Samsung Galaxy S26+",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 895,
       "source": "releve PrixTracker"
     },
     {
@@ -25980,6 +26450,16 @@
       "brand": "Samsung",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 718,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "galaxy-s26-ultra",
+      "product": "Samsung Galaxy S26 Ultra",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 999,
       "source": "releve PrixTracker"
     },
     {
@@ -26663,6 +27143,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "galaxy-tab-s11",
+      "product": "Samsung Galaxy Tab S11",
+      "category": "tablette",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 626.25,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "galaxy-tab-s11",
       "product": "Samsung Galaxy Tab S11",
@@ -26903,6 +27393,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "galaxy-watch-8",
+      "product": "Samsung Galaxy Watch8",
+      "category": "montre",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 211.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "galaxy-watch-8",
       "product": "Samsung Galaxy Watch8",
@@ -27140,6 +27640,16 @@
       "brand": "Samsung",
       "lowest_observed_merchant": "darty",
       "lowest_observed_price_eur_ttc": 209,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "galaxy-z-flip-8",
+      "product": "Samsung Galaxy Z Flip8",
+      "category": "smartphone",
+      "brand": "Samsung",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 947,
       "source": "releve PrixTracker"
     },
     {
@@ -27613,6 +28123,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "garmin-fenix-8",
+      "product": "Garmin fēnix 8",
+      "category": "montre",
+      "brand": "Garmin",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 639.38,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "garmin-fenix-8",
       "product": "Garmin fēnix 8",
@@ -27853,6 +28373,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "ghost-of-yotei-ps5",
+      "product": "Ghost of Yōtei (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "Sony",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 59.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "ghost-of-yotei-ps5",
       "product": "Ghost of Yōtei (PS5)",
@@ -27893,6 +28423,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "google-pixel-10",
+      "product": "Google Pixel 10",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 569.97,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "google-pixel-10",
       "product": "Google Pixel 10",
@@ -27930,6 +28470,16 @@
       "brand": "Google",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 569.97,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "google-pixel-10a",
+      "product": "Google Pixel 10a",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 399.97,
       "source": "releve PrixTracker"
     },
     {
@@ -28163,6 +28713,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "google-pixel-11",
+      "product": "Google Pixel 11",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 670.98,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "google-pixel-11",
       "product": "Google Pixel 11",
@@ -28390,6 +28950,16 @@
       "brand": "Google",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 753.44,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "google-pixel-11-pro",
+      "product": "Google Pixel 11 Pro",
+      "category": "smartphone",
+      "brand": "Google",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 849.9,
       "source": "releve PrixTracker"
     },
     {
@@ -29103,6 +29673,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "gta-6-ps5",
+      "product": "GTA 6 (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "Rockstar Games",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 79.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "gta-6-ps5",
+      "product": "GTA 6 (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "Rockstar Games",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 79.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "gta-6-ps5",
       "product": "GTA 6 (PS5)",
@@ -29540,6 +30130,16 @@
       "brand": "Rockstar Games",
       "lowest_observed_merchant": "carrefourfr",
       "lowest_observed_price_eur_ttc": 69.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "harman-kardon-go-play-3",
+      "product": "Harman Kardon Go + Play 3",
+      "category": "enceinte",
+      "brand": "Harman Kardon",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 279.99,
       "source": "releve PrixTracker"
     },
     {
@@ -31033,6 +31633,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "insta360-x5",
+      "product": "Insta360 X5",
+      "category": "camera",
+      "brand": "Insta360",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 404.68,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "insta360-x5",
       "product": "Insta360 X5",
@@ -31270,6 +31880,16 @@
       "brand": "Insta360",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 323.15,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ipad-a16",
+      "product": "iPad 11\" (A16)",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 499,
       "source": "releve PrixTracker"
     },
     {
@@ -32183,6 +32803,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "ipad-air-11-m3",
+      "product": "iPad Air 11\" M3",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 884.53,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "ipad-air-11-m3",
       "product": "iPad Air 11\" M3",
@@ -33040,6 +33670,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "laboutiquedunetcom",
       "lowest_observed_price_eur_ttc": 626.36,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ipad-air-11-m4",
+      "product": "iPad Air 11\" M4",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 719.9,
       "source": "releve PrixTracker"
     },
     {
@@ -33953,6 +34593,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "ipad-air-13-m3",
+      "product": "iPad Air 13\" M3",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "eleclercfrmarketplac",
+      "lowest_observed_price_eur_ttc": 849.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "ipad-air-13-m3",
       "product": "iPad Air 13\" M3",
@@ -34840,6 +35490,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "eleclercfrmarketplac",
       "lowest_observed_price_eur_ttc": 799.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ipad-air-13-m4",
+      "product": "iPad Air 13\" M4",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 879,
       "source": "releve PrixTracker"
     },
     {
@@ -35743,6 +36403,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "ipad-mini-a17-pro",
+      "product": "iPad mini (A17 Pro)",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 602,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "ipad-mini-a17-pro",
       "product": "iPad mini (A17 Pro)",
@@ -36623,6 +37293,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "ipad-mini-a20-pro",
+      "product": "iPad mini (A20 Pro)",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 759,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "ipad-mini-a20-pro",
       "product": "iPad mini (A20 Pro)",
@@ -37103,6 +37783,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "ipad-pro-11-m4",
+      "product": "iPad Pro 11\" (M4)",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 1266.62,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "ipad-pro-11-m4",
       "product": "iPad Pro 11\" (M4)",
@@ -37140,6 +37830,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 1049,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ipad-pro-11-m5",
+      "product": "iPad Pro 11\" M5",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 1319.99,
       "source": "releve PrixTracker"
     },
     {
@@ -38053,6 +38753,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "ipad-pro-13-m5",
+      "product": "iPad Pro 13\" M5",
+      "category": "tablette",
+      "brand": "Apple",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 1581,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "ipad-pro-13-m5",
       "product": "iPad Pro 13\" M5",
@@ -38940,6 +39650,26 @@
       "brand": "Apple",
       "lowest_observed_merchant": "eleclercfrmarketplac",
       "lowest_observed_price_eur_ttc": 1199.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "iphone-15",
+      "product": "iPhone 15",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 679.9,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-15",
+      "product": "iPhone 15",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 679.9,
       "source": "releve PrixTracker"
     },
     {
@@ -41523,6 +42253,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "iphone-15-pro",
+      "product": "iPhone 15 Pro",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1559,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-15-pro",
+      "product": "iPhone 15 Pro",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1559,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-15-pro",
       "product": "iPhone 15 Pro",
@@ -43600,6 +44350,26 @@
       "brand": "Apple",
       "lowest_observed_merchant": "Rakuten",
       "lowest_observed_price_eur_ttc": 1044.98,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "iphone-15-pro-max",
+      "product": "iPhone 15 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1599,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-15-pro-max",
+      "product": "iPhone 15 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1599,
       "source": "releve PrixTracker"
     },
     {
@@ -46150,6 +46920,26 @@
       "brand": "Apple",
       "lowest_observed_merchant": "Ebay",
       "lowest_observed_price_eur_ttc": 1194.3,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "iphone-16",
+      "product": "iPhone 16",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 809.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-16",
+      "product": "iPhone 16",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 809.99,
       "source": "releve PrixTracker"
     },
     {
@@ -50513,6 +51303,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "iphone-16-pro-max",
+      "product": "iPhone 16 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 1349.9,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-16-pro-max",
+      "product": "iPhone 16 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 1349.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-16-pro-max",
       "product": "iPhone 16 Pro Max",
@@ -53083,6 +53893,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "iphone-16e",
+      "product": "iPhone 16e",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 699,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-16e",
+      "product": "iPhone 16e",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 699,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-16e",
       "product": "iPhone 16e",
@@ -54020,6 +54850,26 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 578.9,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "iphone-17",
+      "product": "iPhone 17",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 999,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-17",
+      "product": "iPhone 17",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 999,
       "source": "releve PrixTracker"
     },
     {
@@ -56563,6 +57413,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "iphone-17-pro",
+      "product": "iPhone 17 Pro",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 1209,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-17-pro",
+      "product": "iPhone 17 Pro",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 1209,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-17-pro",
       "product": "iPhone 17 Pro",
@@ -59090,6 +59960,26 @@
       "brand": "Apple",
       "lowest_observed_merchant": "Rakuten",
       "lowest_observed_price_eur_ttc": 1184.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "iphone-17-pro-max",
+      "product": "iPhone 17 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 1306.91,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-17-pro-max",
+      "product": "iPhone 17 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 1306.91,
       "source": "releve PrixTracker"
     },
     {
@@ -61673,6 +62563,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "iphone-17e",
+      "product": "iPhone 17e",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 849,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-17e",
+      "product": "iPhone 17e",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 849,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-17e",
       "product": "iPhone 17e",
@@ -62563,6 +63473,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "iphone-18-pro",
+      "product": "iPhone 18 Pro",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 1359.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-18-pro",
       "product": "iPhone 18 Pro",
@@ -63323,6 +64243,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "iphone-18-pro-max",
+      "product": "iPhone 18 Pro Max",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 1479.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-18-pro-max",
       "product": "iPhone 18 Pro Max",
@@ -64070,6 +65000,26 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 1599,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "iphone-air",
+      "product": "iPhone Air",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 979,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "iphone-air",
+      "product": "iPhone Air",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 979,
       "source": "releve PrixTracker"
     },
     {
@@ -66603,6 +67553,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "iphone-fold",
+      "product": "iPhone Duo",
+      "category": "smartphone",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 2339,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "iphone-fold",
       "product": "iPhone Duo",
@@ -67290,6 +68250,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 2339,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "irobot-roomba-max-705-combo",
+      "product": "iRobot Roomba Max 705 Combo + AutoWash",
+      "category": "aspirateur",
+      "brand": "iRobot",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 623,
       "source": "releve PrixTracker"
     },
     {
@@ -68163,6 +69133,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "jbl-boombox-3",
+      "product": "JBL Boombox 3",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 328.83,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "jbl-boombox-3",
       "product": "JBL Boombox 3",
@@ -68923,6 +69903,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "jbl-boombox-4",
+      "product": "JBL Boombox 4",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 349.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "jbl-boombox-4",
       "product": "JBL Boombox 4",
@@ -68960,6 +69950,16 @@
       "brand": "JBL",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 349.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "jbl-charge-5",
+      "product": "JBL Charge 5",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "boulanger",
+      "lowest_observed_price_eur_ttc": 99.99,
       "source": "releve PrixTracker"
     },
     {
@@ -69683,6 +70683,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "jbl-charge-6",
+      "product": "JBL Charge 6",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 126.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "jbl-charge-6",
       "product": "JBL Charge 6",
@@ -70230,6 +71240,16 @@
       "brand": "JBL",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 134.98,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "jbl-clip-5",
+      "product": "JBL Clip 5",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 47.99,
       "source": "releve PrixTracker"
     },
     {
@@ -71013,6 +72033,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "jbl-flip-6",
+      "product": "JBL Flip 6",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 108.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "jbl-flip-6",
       "product": "JBL Flip 6",
@@ -71690,6 +72720,16 @@
       "brand": "JBL",
       "lowest_observed_merchant": "manomanofr",
       "lowest_observed_price_eur_ttc": 101.93,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "jbl-flip-7",
+      "product": "JBL Flip 7",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 87.9,
       "source": "releve PrixTracker"
     },
     {
@@ -72373,6 +73413,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "jbl-go-4",
+      "product": "JBL Go 4",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 38.9,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "jbl-go-4",
       "product": "JBL Go 4",
@@ -73033,6 +74083,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "jbl-go-5",
+      "product": "JBL Go 5",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 39.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "jbl-go-5",
       "product": "JBL Go 5",
@@ -73523,6 +74583,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "jbl-grip",
+      "product": "JBL Grip",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 68.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "jbl-grip",
       "product": "JBL Grip",
@@ -73560,6 +74630,16 @@
       "brand": "JBL",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 67.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "jbl-xtreme-4",
+      "product": "JBL Xtreme 4",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 260.18,
       "source": "releve PrixTracker"
     },
     {
@@ -74343,6 +75423,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "jbl-xtreme-5",
+      "product": "JBL Xtreme 5",
+      "category": "enceinte",
+      "brand": "JBL",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 249.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "jbl-xtreme-5",
       "product": "JBL Xtreme 5",
@@ -74830,6 +75920,16 @@
       "brand": "JBL",
       "lowest_observed_merchant": "xtremeinnfr",
       "lowest_observed_price_eur_ttc": 330.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "joy-con-2",
+      "product": "Joy-Con 2 (paire)",
+      "category": "accessoire-switch",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 69.99,
       "source": "releve PrixTracker"
     },
     {
@@ -75983,6 +77083,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "mac-studio-m5",
+      "product": "Apple Mac Studio M5 (2026)",
+      "category": "ordinateur",
+      "brand": "Apple",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 2999,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "mac-studio-m5",
       "product": "Apple Mac Studio M5 (2026)",
@@ -76220,6 +77330,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 2689,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-air-13-m4",
+      "product": "MacBook Air 13\" M4",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 1217,
       "source": "releve PrixTracker"
     },
     {
@@ -77210,6 +78330,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "eleclerchightechfr",
       "lowest_observed_price_eur_ttc": 929,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-air-13-m5",
+      "product": "MacBook Air 13\" M5",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 1199,
       "source": "releve PrixTracker"
     },
     {
@@ -78623,6 +79753,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "macbook-air-15-m3",
+      "product": "MacBook Air 15\" M3",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "onbuycomfr",
+      "lowest_observed_price_eur_ttc": 1586.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "macbook-air-15-m3",
       "product": "MacBook Air 15\" M3",
@@ -79510,6 +80650,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 1559,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-air-15-m4",
+      "product": "MacBook Air 15\" M4",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "culturacom",
+      "lowest_observed_price_eur_ttc": 1634,
       "source": "releve PrixTracker"
     },
     {
@@ -80470,6 +81620,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 1074,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-air-15-m5",
+      "product": "MacBook Air 15\" M5",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 1473,
       "source": "releve PrixTracker"
     },
     {
@@ -81803,6 +82963,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "macbook-neo",
+      "product": "MacBook Neo 13\" (2026)",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 737,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "macbook-neo",
       "product": "MacBook Neo 13\" (2026)",
@@ -81850,6 +83020,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "alternatefr",
       "lowest_observed_price_eur_ttc": 737,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-pro-14-m4",
+      "product": "MacBook Pro 14\" M4",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "kauflandfr",
+      "lowest_observed_price_eur_ttc": 2328.23,
       "source": "releve PrixTracker"
     },
     {
@@ -82760,6 +83940,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "rakuten",
       "lowest_observed_price_eur_ttc": 1899,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-pro-14-m5",
+      "product": "MacBook Pro 14\" M5",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 2599,
       "source": "releve PrixTracker"
     },
     {
@@ -84100,6 +85290,16 @@
       "brand": "Apple",
       "lowest_observed_merchant": "cdiscount",
       "lowest_observed_price_eur_ttc": 2159,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "macbook-pro-14-m6",
+      "product": "MacBook Pro 14\" M6",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 2049,
       "source": "releve PrixTracker"
     },
     {
@@ -85533,6 +86733,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "macbook-pro-16-m5",
+      "product": "MacBook Pro 16\" M5",
+      "category": "laptop",
+      "brand": "Apple",
+      "lowest_observed_merchant": "alternatefr",
+      "lowest_observed_price_eur_ttc": 3115,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "macbook-pro-16-m5",
       "product": "MacBook Pro 16\" M5",
@@ -86853,6 +88063,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "manette-switch-2-pro",
+      "product": "Manette Switch 2 Pro",
+      "category": "accessoire-switch",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 72.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "manette-switch-2-pro",
       "product": "Manette Switch 2 Pro",
@@ -87760,6 +88980,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 61.18,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "manette-switch-pro",
+      "product": "Manette Switch Pro",
+      "category": "accessoire-switch",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 54.99,
       "source": "releve PrixTracker"
     },
     {
@@ -88943,6 +90173,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "marshall-emberton-3",
+      "product": "Marshall Emberton III",
+      "category": "enceinte",
+      "brand": "Marshall",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 119.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "marshall-emberton-3",
       "product": "Marshall Emberton III",
@@ -89693,6 +90933,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "marshall-kilburn-3",
+      "product": "Marshall Kilburn III",
+      "category": "enceinte",
+      "brand": "Marshall",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 299.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "marshall-kilburn-3",
       "product": "Marshall Kilburn III",
@@ -89730,6 +90980,16 @@
       "brand": "Marshall",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 299.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "marshall-middleton-2",
+      "product": "Marshall Middleton II",
+      "category": "enceinte",
+      "brand": "Marshall",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 251.39,
       "source": "releve PrixTracker"
     },
     {
@@ -90010,6 +91270,26 @@
       "brand": "Meta",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 527.58,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "meta-quest-3s",
+      "product": "Meta Quest 3S",
+      "category": "casque-vr",
+      "brand": "Meta",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 359.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "meta-quest-3s",
+      "product": "Meta Quest 3S",
+      "category": "casque-vr",
+      "brand": "Meta",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 359.99,
       "source": "releve PrixTracker"
     },
     {
@@ -90453,6 +91733,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "metroid-prime-4-switch-2",
+      "product": "Metroid Prime 4: Beyond (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 47.69,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "metroid-prime-4-switch-2",
       "product": "Metroid Prime 4: Beyond (Switch 2)",
@@ -90490,6 +91780,26 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 47.69,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "ninja-foodi-dual-zone-af200eu",
+      "product": "Ninja Foodi Dual Zone 7,6 L (AF200EU)",
+      "category": "cuisine",
+      "brand": "Ninja",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 129.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "ninja-foodi-dual-zone-af200eu",
+      "product": "Ninja Foodi Dual Zone 7,6 L (AF200EU)",
+      "category": "cuisine",
+      "brand": "Ninja",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 129.99,
       "source": "releve PrixTracker"
     },
     {
@@ -90933,6 +92243,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "oneplus-15",
+      "product": "OnePlus 15",
+      "category": "smartphone",
+      "brand": "OnePlus",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 889.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "oneplus-15",
       "product": "OnePlus 15",
@@ -91230,6 +92550,16 @@
       "brand": "OtterBox",
       "lowest_observed_merchant": "coquedetelephonefr",
       "lowest_observed_price_eur_ttc": 35.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "playstation-portal",
+      "product": "PlayStation Portal",
+      "category": "accessoire-ps5",
+      "brand": "Sony",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 288.88,
       "source": "releve PrixTracker"
     },
     {
@@ -92130,6 +93460,16 @@
       "brand": "Sony",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 244.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "playstation-vr2",
+      "product": "PlayStation VR2",
+      "category": "accessoire-ps5",
+      "brand": "Sony",
+      "lowest_observed_merchant": "galaxusfr",
+      "lowest_observed_price_eur_ttc": 439,
       "source": "releve PrixTracker"
     },
     {
@@ -93043,6 +94383,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "pokemon-legendes-z-a-switch-2",
+      "product": "Légendes Pokémon : Z-A (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 37.47,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "pokemon-legendes-z-a-switch-2",
       "product": "Légendes Pokémon : Z-A (Switch 2)",
@@ -93273,6 +94623,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "pokemon-pokopia",
+      "product": "Pokémon Pokopia (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 69.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "pokemon-pokopia",
       "product": "Pokémon Pokopia (Switch 2)",
@@ -93310,6 +94670,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "carrefourfrmarketpla",
       "lowest_observed_price_eur_ttc": 57.9,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "ps5-pro",
+      "product": "PS5 Pro",
+      "category": "console",
+      "brand": "Sony",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1949,
       "source": "releve PrixTracker"
     },
     {
@@ -94180,6 +95550,16 @@
       "brand": "Sony",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 882,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "ps5-slim",
+      "product": "PS5 Slim (édition disque)",
+      "category": "console",
+      "brand": "Sony",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 899.99,
       "source": "releve PrixTracker"
     },
     {
@@ -95423,6 +96803,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "ps5-slim-digital",
+      "product": "PS5 Slim Édition Digitale",
+      "category": "console",
+      "brand": "Sony",
+      "lowest_observed_merchant": "ebay",
+      "lowest_observed_price_eur_ttc": 849,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "ps5-slim-digital",
       "product": "PS5 Slim Édition Digitale",
@@ -96663,6 +98053,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "resident-evil-requiem-ps5",
+      "product": "Resident Evil Requiem (PS5)",
+      "category": "accessoire-ps5-jeu",
+      "brand": "Capcom",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 45.32,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "resident-evil-requiem-ps5",
       "product": "Resident Evil Requiem (PS5)",
@@ -96700,6 +98100,16 @@
       "brand": "Capcom",
       "lowest_observed_merchant": "carrefourfrmarketpla",
       "lowest_observed_price_eur_ttc": 39,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "roborock-qrevo-curv",
+      "product": "Roborock Qrevo Curv",
+      "category": "aspirateur",
+      "brand": "Roborock",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1075.43,
       "source": "releve PrixTracker"
     },
     {
@@ -97603,6 +99013,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "roborock-saros-10r",
+      "product": "Roborock Saros 10R",
+      "category": "aspirateur",
+      "brand": "Roborock",
+      "lowest_observed_merchant": "manomanofr",
+      "lowest_observed_price_eur_ttc": 766.74,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "roborock-saros-10r",
       "product": "Roborock Saros 10R",
@@ -98480,6 +99900,16 @@
       "brand": "Roborock",
       "lowest_observed_merchant": "manomanofr",
       "lowest_observed_price_eur_ttc": 749.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "rowenta-silence-force-ro7457ea",
+      "product": "Rowenta Silence Force RO7457EA",
+      "category": "aspirateur",
+      "brand": "Rowenta",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 225.57,
       "source": "releve PrixTracker"
     },
     {
@@ -99380,6 +100810,16 @@
       "brand": "Rowenta",
       "lowest_observed_merchant": "eleclerchightechfr",
       "lowest_observed_price_eur_ttc": 176,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "rowenta-x-force-flex-16-60",
+      "product": "Rowenta X-Force Flex 16.60",
+      "category": "aspirateur",
+      "brand": "Rowenta",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 526.61,
       "source": "releve PrixTracker"
     },
     {
@@ -101123,6 +102563,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "sony-pulse-elite",
+      "product": "Casque Sony PULSE Elite",
+      "category": "accessoire-ps5",
+      "brand": "Sony",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 167.53,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "sony-pulse-elite",
       "product": "Casque Sony PULSE Elite",
@@ -101160,6 +102610,16 @@
       "brand": "Sony",
       "lowest_observed_merchant": "carrefourfrmarketpla",
       "lowest_observed_price_eur_ttc": 136.31,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "sony-ult-field-1",
+      "product": "Sony ULT Field 1",
+      "category": "enceinte",
+      "brand": "Sony",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 69,
       "source": "releve PrixTracker"
     },
     {
@@ -101443,6 +102903,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "sony-wh-1000xm5",
+      "product": "Sony WH-1000XM5",
+      "category": "casque",
+      "brand": "Sony",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 229.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "sony-wh-1000xm5",
       "product": "Sony WH-1000XM5",
@@ -101480,6 +102950,26 @@
       "brand": "Sony",
       "lowest_observed_merchant": "boulanger",
       "lowest_observed_price_eur_ttc": 229.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "sony-wh-1000xm6",
+      "product": "Sony WH-1000XM6",
+      "category": "casque",
+      "brand": "Sony",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 319,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "sony-wh-1000xm6",
+      "product": "Sony WH-1000XM6",
+      "category": "casque",
+      "brand": "Sony",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 319,
       "source": "releve PrixTracker"
     },
     {
@@ -101923,6 +103413,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "super-mario-bros-wonder-switch-2",
+      "product": "Super Mario Bros. Wonder + Parc Bellabel (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 58.95,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "super-mario-bros-wonder-switch-2",
       "product": "Super Mario Bros. Wonder + Parc Bellabel (Switch 2)",
@@ -101963,6 +103463,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "super-mario-party-jamboree-switch-2",
+      "product": "Super Mario Party Jamboree + Jamboree TV (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 59.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "super-mario-party-jamboree-switch-2",
       "product": "Super Mario Party Jamboree + Jamboree TV (Switch 2)",
@@ -102000,6 +103510,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "fnac",
       "lowest_observed_price_eur_ttc": 59.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "switch",
+      "product": "Nintendo Switch",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 259.97,
       "source": "releve PrixTracker"
     },
     {
@@ -103443,6 +104963,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "switch-2",
+      "product": "Nintendo Switch 2",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 429.99,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "switch-2",
       "product": "Nintendo Switch 2",
@@ -104763,6 +106293,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "switch-2-mario-kart",
+      "product": "Nintendo Switch 2 + Mario Kart World",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 667.91,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "switch-2-mario-kart",
       "product": "Nintendo Switch 2 + Mario Kart World",
@@ -106080,6 +107620,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "galaxusfr",
       "lowest_observed_price_eur_ttc": 544.73,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "switch-lite",
+      "product": "Nintendo Switch Lite",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 186,
       "source": "releve PrixTracker"
     },
     {
@@ -107510,6 +109060,16 @@
       "brand": "Nintendo",
       "lowest_observed_merchant": "darty",
       "lowest_observed_price_eur_ttc": 164,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "switch-oled",
+      "product": "Nintendo Switch OLED",
+      "category": "console",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "joybuyfr",
+      "lowest_observed_price_eur_ttc": 309.99,
       "source": "releve PrixTracker"
     },
     {
@@ -109113,6 +110673,26 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "xbox-series-s",
+      "product": "Xbox Series S",
+      "category": "console",
+      "brand": "Microsoft",
+      "lowest_observed_merchant": "cdiscount",
+      "lowest_observed_price_eur_ttc": 599,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "xbox-series-s",
+      "product": "Xbox Series S",
+      "category": "console",
+      "brand": "Microsoft",
+      "lowest_observed_merchant": "cdiscount",
+      "lowest_observed_price_eur_ttc": 599,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "xbox-series-s",
       "product": "Xbox Series S",
@@ -109520,6 +111100,26 @@
       "brand": "Microsoft",
       "lowest_observed_merchant": "ebay",
       "lowest_observed_price_eur_ttc": 479,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-31",
+      "product_id": "xbox-series-x",
+      "product": "Xbox Series X",
+      "category": "console",
+      "brand": "Microsoft",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 1459.9,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "xbox-series-x",
+      "product": "Xbox Series X",
+      "category": "console",
+      "brand": "Microsoft",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 1459.9,
       "source": "releve PrixTracker"
     },
     {
@@ -109963,6 +111563,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-31",
+      "product_id": "xiaomi-17",
+      "product": "Xiaomi 17",
+      "category": "smartphone",
+      "brand": "Xiaomi",
+      "lowest_observed_merchant": "darty",
+      "lowest_observed_price_eur_ttc": 1025.38,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-30",
       "product_id": "xiaomi-17",
       "product": "Xiaomi 17",
@@ -110203,6 +111813,16 @@
       "source": "releve PrixTracker"
     },
     {
+      "date": "2026-12-30",
+      "product_id": "xiaomi-robot-vacuum-5-pro",
+      "product": "Xiaomi Robot Vacuum 5 Pro",
+      "category": "aspirateur",
+      "brand": "Xiaomi",
+      "lowest_observed_merchant": "aliexpress",
+      "lowest_observed_price_eur_ttc": 499,
+      "source": "releve PrixTracker"
+    },
+    {
       "date": "2026-12-29",
       "product_id": "xiaomi-robot-vacuum-5-pro",
       "product": "Xiaomi Robot Vacuum 5 Pro",
@@ -110240,6 +111860,16 @@
       "brand": "Xiaomi",
       "lowest_observed_merchant": "aliexpress",
       "lowest_observed_price_eur_ttc": 496.99,
+      "source": "releve PrixTracker"
+    },
+    {
+      "date": "2026-12-30",
+      "product_id": "zelda-ocarina-of-time-switch-2",
+      "product": "Zelda: Ocarina of Time (Switch 2)",
+      "category": "accessoire-switch-jeu",
+      "brand": "Nintendo",
+      "lowest_observed_merchant": "fnac",
+      "lowest_observed_price_eur_ttc": 59.99,
       "source": "releve PrixTracker"
     },
     {
