@@ -41,6 +41,8 @@ class HomeShowcaseTests(unittest.TestCase):
         # Coups de cœur partenaires : prix du flux marchand Awin, datés et « à confirmer ».
         picks, _ = sc.partner_picks()
         known |= {f"{p['price']:.2f}".replace(".", ",") for p in picks}
+        # Pépites originales : même flux Awin, même mention « à confirmer ».
+        known |= {f"{p['price']:.2f}".replace(".", ",") for p in sc.original_picks()[0]}
         for amount in re.findall(r"(\d[\d \u00a0\u202f]*,\d{2})\s?€", self.block):
             amount = re.sub(r"[ \u00a0\u202f]", "", amount)
             self.assertIn(amount, known, amount)
@@ -62,6 +64,19 @@ class HomeShowcaseTests(unittest.TestCase):
         late = dt.datetime.fromisoformat(day + "T00:00:00+00:00") + dt.timedelta(days=9) if day else None
         if late:
             self.assertEqual(sc.partner_picks(now=late)[0], [], "flux trop ancien : aucune carte")
+
+    def test_original_picks_come_from_joined_recent_feed(self):
+        import datetime as dt
+        sc = load("build_home_showcase")
+        fetched = json.loads((sc.ROOT / "data" / "awin-catalogue.json").read_text(encoding="utf-8"))["fetched_at"]
+        at = dt.datetime.fromisoformat(fetched.replace("Z", "+00:00"))
+        joined = sc.joined_advertisers(at + dt.timedelta(hours=1))
+        picks, _ = sc.original_picks(at + dt.timedelta(hours=1))
+        for p in picks:
+            self.assertIn(sc.advertiser_id(p["url"]), joined)
+            self.assertGreater(p["price"], 0)
+            self.assertTrue(p["image"].startswith("https://"))
+        self.assertEqual(sc.original_picks(at + dt.timedelta(days=30))[0], [])
 
     def test_awin_mid_is_extracted_without_guessing(self):
         sc = load("build_home_showcase")
