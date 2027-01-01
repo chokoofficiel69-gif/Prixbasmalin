@@ -63,6 +63,18 @@ class HomeShowcaseTests(unittest.TestCase):
         if late:
             self.assertEqual(sc.partner_picks(now=late)[0], [], "flux trop ancien : aucune carte")
 
+    def test_original_picks_come_from_joined_recent_feed(self):
+        import datetime as dt
+        fetched = json.loads((sc.ROOT / "data" / "awin-catalogue.json").read_text(encoding="utf-8"))["fetched_at"]
+        at = dt.datetime.fromisoformat(fetched.replace("Z", "+00:00"))
+        joined = sc.joined_advertisers(at + dt.timedelta(hours=1))
+        picks, _ = sc.original_picks(at + dt.timedelta(hours=1))
+        for p in picks:
+            self.assertIn(sc.advertiser_id(p["url"]), joined)
+            self.assertGreater(p["price"], 0)
+            self.assertTrue(p["image"].startswith("https://"))
+        self.assertEqual(sc.original_picks(at + dt.timedelta(days=30))[0], [])
+
     def test_awin_mid_is_extracted_without_guessing(self):
         sc = load("build_home_showcase")
         self.assertEqual(sc.advertiser_id("https://www.awin1.com/pclick.php?p=1&a=2&m=105475"), "105475")

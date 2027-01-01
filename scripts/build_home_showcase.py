@@ -486,6 +486,73 @@ def amazon_section():
             f'<small>Liens affiliés : en tant que Partenaire Amazon, Prix Bas Malin réalise un bénéfice sur les achats remplissant les conditions requises, sans surcoût pour vous.</small></div>'
             f'<div class="pmx-rail pmx-offers">{cards}</div></section>')
 
+# Sélection « Pépites originales » : produits peu courants des partenaires rejoints, photos des flux autorisés.
+# (fragment stable de l'identifiant du flux, nom court, accroche tirée du titre marchand). Prix, photo et
+# lien viennent toujours du flux du jour ; un produit disparu, en rupture ou non rejoint est masqué.
+ORIGINAL_PICKS = [
+    ("awin-gtin-6972075738970", "Narwal U50 Pro", "L’aspirateur sans fil pour matelas"),
+    ("velo-longtail-electrique-fiido-t2-200-kg-de-charge-utile-136-26-km-d-autonomie-maximale-vert-foret", "Fiido T2 longtail", "Le vélo cargo électrique qui porte 200 kg"),
+    ("awin-gtin-7630055904935", "Jowissa Safira 12 dorée", "La montre automatique suisse"),
+    ("awin-gtin-810142852760", "DREO 712S", "Le ventilateur de plafond lumineux"),
+    ("awin-awin-85523-brand-name-fiido-fr-fiido-x-velo-electrique-pliant", "Fiido X", "Le vélo électrique qui se plie"),
+    ("awin-gtin-6971927235704", "Imou AOV PT solaire", "La caméra 4G avec panneau solaire"),
+    ("awin-gtin-7630055909169", "Jowissa Facet Brilliant", "La montre suisse au cadran rose"),
+    ("awin-gtin-810225959225", "DREO 706S", "Chauffage et ventilateur en une colonne"),
+    ("fiido-air-velo-electrique-ultraleger-en-fibre-de-carbon-l-", "Fiido Air carbone", "Le vélo électrique ultraléger"),
+    ("awin-gtin-6972075738536", "Narwal Flow 2", "Le robot qui aspire et lave"),
+]
+
+
+def original_picks(now=None):
+    try:
+        cat = json.loads((ROOT / "data" / "awin-catalogue.json").read_text(encoding="utf-8"))
+        fetched_at = dt.datetime.fromisoformat(str(cat.get("fetched_at") or "").replace("Z", "+00:00"))
+    except (OSError, ValueError):
+        return [], None
+    if fetched_at.tzinfo is None:
+        fetched_at = fetched_at.replace(tzinfo=dt.timezone.utc)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    day = fetched_at.date().isoformat()
+    joined = joined_advertisers(now)
+    if (joined is None or cat.get("image_policy") != "authorized_feed_images_only"
+            or not dt.timedelta(0) <= now - fetched_at <= dt.timedelta(days=PARTNER_MAX_AGE_DAYS)):
+        return [], day
+    picks = []
+    for key, name, pitch in ORIGINAL_PICKS:
+        for product in cat.get("products") or []:
+            if key not in str(product.get("id") or ""):
+                continue
+            url, image = str(product.get("sourceUrl") or ""), str(product.get("image") or "")
+            try:
+                price = float(product.get("priceValue"))
+            except (TypeError, ValueError):
+                continue
+            if (advertiser_id(url) in joined and url.startswith("https://") and image.startswith("https://")
+                    and price > 0 and product.get("availability") in ("in_stock", "unknown")):
+                picks.append({"name": name, "pitch": pitch, "price": price, "url": url, "image": _sharp(image),
+                              "merchant": str(product.get("merchant") or "")})
+                break
+    return picks, day
+
+
+def original_section():
+    picks, day = original_picks()
+    if len(picks) < 4:
+        return ""
+    link = 'target="_blank" rel="sponsored nofollow noopener"'
+    cards = "".join(
+        f'<article class="pmx-card pmx-original"><a class="pmx-ph" href="{e(p["url"])}" {link}>'
+        f'<img src="{e(p["image"])}" alt="{e(p["name"])} : {e(p["pitch"])}" loading="lazy" decoding="async"></a>'
+        f'<h3>{e(p["name"])}</h3><small>{e(p["pitch"])}</small><strong>{seo.euro(p["price"])}</strong>'
+        f'<small>Flux marchand du {seo.date_fr(day)} · à confirmer</small>'
+        f'<a class="pmx-go" href="{e(p["url"])}" {link}>Je le veux ↗</a></article>' for p in picks)
+    return (f'<section class="pmx-sec" id="pm-originals" aria-labelledby="pmx-originals-t"><div class="pmx-head">'
+            f'<h2 id="pmx-originals-t">💎 Les pépites <span>qui sortent de l’ordinaire</span></h2>'
+            f'<a href="/boutiques-partenaires.html">Nos boutiques partenaires →</a>'
+            f'<small>Des produits originaux choisis chez nos partenaires · liens affiliés, sans surcoût pour vous</small></div>'
+            f'<div class="pmx-rail pmx-offers">{cards}</div></section>')
+
+
 def popular_section(products):
     eligible = {}
     for product in products:
@@ -559,6 +626,7 @@ def build_block():
 <div class="pmx">
 {hero}
 {amazon_section()}
+{original_section()}
 {promo_codes_section()}
 {gta_feature_section()}
 {popular_section(all_sheets)}
