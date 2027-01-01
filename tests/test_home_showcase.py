@@ -78,6 +78,14 @@ class HomeShowcaseTests(unittest.TestCase):
             self.assertTrue(p["image"].startswith("https://"))
         self.assertEqual(sc.original_picks(at + dt.timedelta(days=30))[0], [])
 
+    def test_popular_selection_rotates_weekly(self):
+        sc = load("build_home_showcase")
+        weeks = [sc.popular_ids(d) for d in ("2026-12-28", "2027-01-04", "2027-01-11")]
+        self.assertEqual(sc.popular_ids("2027-01-03"), weeks[0])
+        self.assertEqual(len({tuple(w) for w in weeks}), 3)
+        self.assertEqual(sc.popular_ids("2027-01-18"), weeks[0])
+        self.assertFalse({"ps5-slim", "playstation-portal", "switch"} & {i for w in weeks for i in w})
+
     def test_awin_mid_is_extracted_without_guessing(self):
         sc = load("build_home_showcase")
         self.assertEqual(sc.advertiser_id("https://www.awin1.com/pclick.php?p=1&a=2&m=105475"), "105475")
