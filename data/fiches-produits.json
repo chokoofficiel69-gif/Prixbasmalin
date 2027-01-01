@@ -1,7 +1,7 @@
 {
  "version": 1,
  "generated_from": "data/prixtracker-prices.json",
- "source_generated_at": "2027-01-01T13:53:34.618Z",
+ "source_generated_at": "2027-01-01T14:54:45.502Z",
  "dataset_period": {
   "from": "2026-10-09",
   "to": "2027-01-01"
@@ -30543,6 +30543,116 @@
    ]
   },
   {
+   "id": "dyson-v8-cyclone",
+   "name": "Dyson V8 Cyclone",
+   "brand": "Dyson",
+   "category": "aspirateur",
+   "category_label": "Aspirateurs",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 13,
+   "min_price_eur": 249.0,
+   "max_price_eur": 399.0,
+   "last_date": "2027-01-01",
+   "offers": [
+    {
+     "merchant": "carrefourfr",
+     "price_eur": 249.0,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "pccomponentesfr",
+     "price_eur": 297.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 319.9,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 338.74,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 342.83,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 355.72,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "manomanofr",
+     "price_eur": 361.6,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "bixotocomfr",
+     "price_eur": 364.5,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "helloedgefr",
+     "price_eur": 387.49,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "boulanger",
+     "price_eur": 399.0,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 399.0,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "cdiscount",
+     "price_eur": 399.0,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "dysonfr",
+     "price_eur": 399.0,
+     "date": "2027-01-01"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-26",
+     "min_price_eur": 249.0
+    },
+    {
+     "date": "2026-12-27",
+     "min_price_eur": 249.0
+    },
+    {
+     "date": "2026-12-28",
+     "min_price_eur": 249.0
+    },
+    {
+     "date": "2026-12-29",
+     "min_price_eur": 249.0
+    },
+    {
+     "date": "2026-12-30",
+     "min_price_eur": 249.0
+    },
+    {
+     "date": "2026-12-31",
+     "min_price_eur": 249.0
+    },
+    {
+     "date": "2027-01-01",
+     "min_price_eur": 249.0
+    }
+   ]
+  },
+  {
    "id": "ea-sports-fc-26-ps5",
    "name": "EA Sports FC 26 (PS5)",
    "brand": "EA Sports",
@@ -32632,6 +32742,116 @@
    ]
   },
   {
+   "id": "super-mario-bros-wonder-switch-2",
+   "name": "Super Mario Bros. Wonder + Parc Bellabel (Switch 2)",
+   "brand": "Nintendo",
+   "category": "accessoire-switch-jeu",
+   "category_label": "High-Tech",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 13,
+   "min_price_eur": 58.95,
+   "max_price_eur": 96.42,
+   "last_date": "2027-01-01",
+   "offers": [
+    {
+     "merchant": "cdiscount",
+     "price_eur": 58.95,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "joybuyfr",
+     "price_eur": 58.95,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "carrefourfr",
+     "price_eur": 59.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 59.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "rueducommercefrmarke",
+     "price_eur": 63.03,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 64.84,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "pccomponentesfr",
+     "price_eur": 66.43,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "cstechstorefr",
+     "price_eur": 69.89,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 82.3,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "bixotocomfr",
+     "price_eur": 86.5,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 88.66,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 89.28,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "ebay",
+     "price_eur": 96.42,
+     "date": "2026-12-31"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-26",
+     "min_price_eur": 58.95
+    },
+    {
+     "date": "2026-12-27",
+     "min_price_eur": 58.95
+    },
+    {
+     "date": "2026-12-28",
+     "min_price_eur": 58.95
+    },
+    {
+     "date": "2026-12-29",
+     "min_price_eur": 58.95
+    },
+    {
+     "date": "2026-12-30",
+     "min_price_eur": 58.95
+    },
+    {
+     "date": "2026-12-31",
+     "min_price_eur": 58.95
+    },
+    {
+     "date": "2027-01-01",
+     "min_price_eur": 58.95
+    }
+   ]
+  },
+  {
    "id": "super-mario-party-jamboree-switch-2",
    "name": "Super Mario Party Jamboree + Jamboree TV (Switch 2)",
    "brand": "Nintendo",
@@ -33022,67 +33242,67 @@
    "offer_count": 12,
    "min_price_eur": 382.76,
    "max_price_eur": 499.0,
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "offers": [
     {
      "merchant": "darty",
      "price_eur": 382.76,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "fnac",
-     "price_eur": 383.67,
-     "date": "2026-12-31"
+     "price_eur": 383.95,
+     "date": "2027-01-01"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 385.48,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 406.93,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "helloedgefr",
      "price_eur": 418.99,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "manomanofr",
      "price_eur": 426.93,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "boulanger",
      "price_eur": 499.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "carrefourfr",
      "price_eur": 499.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 499.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 499.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "dysonfr",
      "price_eur": 499.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "galaxusfr",
      "price_eur": 499.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     }
    ],
    "history": [
@@ -33109,6 +33329,10 @@
     {
      "date": "2026-12-31",
      "min_price_eur": 382.76
+    },
+    {
+     "date": "2027-01-01",
+     "min_price_eur": 382.76
     }
    ]
   },
@@ -33123,67 +33347,67 @@
    "offer_count": 12,
    "min_price_eur": 199.0,
    "max_price_eur": 349.0,
-   "last_date": "2026-12-31",
+   "last_date": "2027-01-01",
    "offers": [
     {
      "merchant": "carrefourfr",
      "price_eur": 199.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "cdiscount",
      "price_eur": 199.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "galaxusfr",
-     "price_eur": 222.29,
-     "date": "2026-12-31"
+     "price_eur": 226.62,
+     "date": "2027-01-01"
     },
     {
      "merchant": "darty",
      "price_eur": 247.66,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 247.92,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "fnac",
-     "price_eur": 249.3,
-     "date": "2026-12-31"
+     "price_eur": 248.74,
+     "date": "2027-01-01"
     },
     {
      "merchant": "helloedgefr",
      "price_eur": 254.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "manomanofr",
-     "price_eur": 274.02,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "pixmaniafr",
-     "price_eur": 279.72,
-     "date": "2026-12-31"
+     "price_eur": 287.68,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "manomanofr",
+     "price_eur": 299.19,
+     "date": "2027-01-01"
     },
     {
      "merchant": "boulanger",
      "price_eur": 349.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "carrefourfrmarketpla",
      "price_eur": 349.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "dysonfr",
      "price_eur": 349.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     }
    ],
    "history": [
@@ -33209,6 +33433,10 @@
     },
     {
      "date": "2026-12-31",
+     "min_price_eur": 199.0
+    },
+    {
+     "date": "2027-01-01",
      "min_price_eur": 199.0
     }
    ]
@@ -33563,107 +33791,6 @@
     {
      "date": "2027-01-01",
      "min_price_eur": 667.49
-    }
-   ]
-  },
-  {
-   "id": "dyson-v8-cyclone",
-   "name": "Dyson V8 Cyclone",
-   "brand": "Dyson",
-   "category": "aspirateur",
-   "category_label": "Aspirateurs",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 12,
-   "min_price_eur": 249.0,
-   "max_price_eur": 399.0,
-   "last_date": "2026-12-31",
-   "offers": [
-    {
-     "merchant": "carrefourfr",
-     "price_eur": 249.0,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pccomponentesfr",
-     "price_eur": 297.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 319.9,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "darty",
-     "price_eur": 338.74,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 342.83,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "manomanofr",
-     "price_eur": 346.85,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "kauflandfr",
-     "price_eur": 355.72,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "helloedgefr",
-     "price_eur": 380.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "boulanger",
-     "price_eur": 399.0,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 399.0,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 399.0,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "dysonfr",
-     "price_eur": 399.0,
-     "date": "2026-12-31"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-26",
-     "min_price_eur": 249.0
-    },
-    {
-     "date": "2026-12-27",
-     "min_price_eur": 249.0
-    },
-    {
-     "date": "2026-12-28",
-     "min_price_eur": 249.0
-    },
-    {
-     "date": "2026-12-29",
-     "min_price_eur": 249.0
-    },
-    {
-     "date": "2026-12-30",
-     "min_price_eur": 249.0
-    },
-    {
-     "date": "2026-12-31",
-     "min_price_eur": 249.0
     }
    ]
   },
@@ -35398,6 +35525,111 @@
    ]
   },
   {
+   "id": "xiaomi-robot-vacuum-5-pro",
+   "name": "Xiaomi Robot Vacuum 5 Pro",
+   "brand": "Xiaomi",
+   "category": "aspirateur",
+   "category_label": "Aspirateurs",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 12,
+   "min_price_eur": 453.0,
+   "max_price_eur": 666.1,
+   "last_date": "2027-01-01",
+   "offers": [
+    {
+     "merchant": "aliexpress",
+     "price_eur": 453.0,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "kauflandfr",
+     "price_eur": 467.89,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "pccomponentesfr",
+     "price_eur": 499.0,
+     "date": "2026-12-30"
+    },
+    {
+     "merchant": "cdiscount",
+     "price_eur": 509.0,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 512.08,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "carrefourfrmarketpla",
+     "price_eur": 527.84,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 531.02,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 544.46,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "reicheltcomfr",
+     "price_eur": 565.65,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "manomanofr",
+     "price_eur": 601.55,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "galaxusfr",
+     "price_eur": 620.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "sanitinofr",
+     "price_eur": 666.1,
+     "date": "2027-01-01"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-26",
+     "min_price_eur": 467.89
+    },
+    {
+     "date": "2026-12-27",
+     "min_price_eur": 467.89
+    },
+    {
+     "date": "2026-12-28",
+     "min_price_eur": 467.89
+    },
+    {
+     "date": "2026-12-29",
+     "min_price_eur": 468.7
+    },
+    {
+     "date": "2026-12-30",
+     "min_price_eur": 468.26
+    },
+    {
+     "date": "2026-12-31",
+     "min_price_eur": 467.89
+    },
+    {
+     "date": "2027-01-01",
+     "min_price_eur": 453.0
+    }
+   ]
+  },
+  {
    "id": "zelda-ocarina-of-time-switch-2",
    "name": "Zelda: Ocarina of Time (Switch 2)",
    "brand": "Nintendo",
@@ -36376,43 +36608,43 @@
    "image_credit": null,
    "offer_count": 11,
    "min_price_eur": 593.45,
-   "max_price_eur": 825.15,
-   "last_date": "2026-12-31",
+   "max_price_eur": 836.11,
+   "last_date": "2027-01-01",
    "offers": [
     {
      "merchant": "galaxusfr",
      "price_eur": 593.45,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "cdiscount",
-     "price_eur": 737.84,
-     "date": "2026-12-31"
+     "price_eur": 742.32,
+     "date": "2027-01-01"
     },
     {
      "merchant": "darty",
      "price_eur": 744.91,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 748.5,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "boulanger",
      "price_eur": 749.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "easyloungecom",
      "price_eur": 749.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 749.0,
+     "date": "2027-01-01"
     },
     {
      "merchant": "kauflandfr",
      "price_eur": 749.0,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "pccomponentesfr",
@@ -36421,18 +36653,18 @@
     },
     {
      "merchant": "carrefourfrmarketpla",
-     "price_eur": 764.54,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "manomanofr",
-     "price_eur": 822.08,
-     "date": "2026-12-31"
+     "price_eur": 761.2,
+     "date": "2027-01-01"
     },
     {
      "merchant": "pixmaniafr",
      "price_eur": 825.15,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "manomanofr",
+     "price_eur": 836.11,
+     "date": "2027-01-01"
     }
    ],
    "history": [
@@ -36458,6 +36690,10 @@
     },
     {
      "date": "2026-12-31",
+     "min_price_eur": 593.45
+    },
+    {
+     "date": "2027-01-01",
      "min_price_eur": 593.45
     }
    ]
@@ -37984,198 +38220,6 @@
    ]
   },
   {
-   "id": "super-mario-bros-wonder-switch-2",
-   "name": "Super Mario Bros. Wonder + Parc Bellabel (Switch 2)",
-   "brand": "Nintendo",
-   "category": "accessoire-switch-jeu",
-   "category_label": "High-Tech",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 11,
-   "min_price_eur": 58.95,
-   "max_price_eur": 96.42,
-   "last_date": "2026-12-31",
-   "offers": [
-    {
-     "merchant": "cdiscount",
-     "price_eur": 58.95,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "joybuyfr",
-     "price_eur": 58.95,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 59.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "carrefourfr",
-     "price_eur": 62.99,
-     "date": "2026-12-28"
-    },
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 64.84,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pccomponentesfr",
-     "price_eur": 66.43,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "rueducommercefrmarke",
-     "price_eur": 73.12,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 85.82,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "darty",
-     "price_eur": 89.28,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 93.51,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "ebay",
-     "price_eur": 96.42,
-     "date": "2026-12-31"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-26",
-     "min_price_eur": 58.95
-    },
-    {
-     "date": "2026-12-27",
-     "min_price_eur": 58.95
-    },
-    {
-     "date": "2026-12-28",
-     "min_price_eur": 58.95
-    },
-    {
-     "date": "2026-12-29",
-     "min_price_eur": 58.95
-    },
-    {
-     "date": "2026-12-30",
-     "min_price_eur": 58.95
-    },
-    {
-     "date": "2026-12-31",
-     "min_price_eur": 58.95
-    }
-   ]
-  },
-  {
-   "id": "xiaomi-robot-vacuum-5-pro",
-   "name": "Xiaomi Robot Vacuum 5 Pro",
-   "brand": "Xiaomi",
-   "category": "aspirateur",
-   "category_label": "Aspirateurs",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 11,
-   "min_price_eur": 467.89,
-   "max_price_eur": 666.1,
-   "last_date": "2026-12-31",
-   "offers": [
-    {
-     "merchant": "kauflandfr",
-     "price_eur": 467.89,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "aliexpress",
-     "price_eur": 499.0,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pccomponentesfr",
-     "price_eur": 499.0,
-     "date": "2026-12-30"
-    },
-    {
-     "merchant": "cdiscount",
-     "price_eur": 509.0,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 512.08,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "carrefourfrmarketpla",
-     "price_eur": 522.27,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "darty",
-     "price_eur": 531.02,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 532.62,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "manomanofr",
-     "price_eur": 597.09,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "galaxusfr",
-     "price_eur": 620.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "sanitinofr",
-     "price_eur": 666.1,
-     "date": "2026-12-31"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-26",
-     "min_price_eur": 467.89
-    },
-    {
-     "date": "2026-12-27",
-     "min_price_eur": 467.89
-    },
-    {
-     "date": "2026-12-28",
-     "min_price_eur": 467.89
-    },
-    {
-     "date": "2026-12-29",
-     "min_price_eur": 468.7
-    },
-    {
-     "date": "2026-12-30",
-     "min_price_eur": 468.26
-    },
-    {
-     "date": "2026-12-31",
-     "min_price_eur": 467.89
-    }
-   ]
-  },
-  {
    "id": "bose-quietcomfort-ultra-2",
    "name": "Bose QuietComfort Ultra Headphones (2e génération)",
    "brand": "Bose",
@@ -38443,13 +38487,13 @@
    "image_credit": null,
    "offer_count": 10,
    "min_price_eur": 349.99,
-   "max_price_eur": 454.99,
-   "last_date": "2026-12-31",
+   "max_price_eur": 469.25,
+   "last_date": "2027-01-01",
    "offers": [
     {
      "merchant": "boulanger",
      "price_eur": 349.99,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
     },
     {
      "merchant": "cdiscount",
@@ -38457,44 +38501,44 @@
      "date": "2026-12-31"
     },
     {
-     "merchant": "darty",
-     "price_eur": 349.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 349.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "manomanofr",
-     "price_eur": 349.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "rueducommercefrmarke",
-     "price_eur": 386.67,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pixmaniafr",
-     "price_eur": 393.29,
-     "date": "2026-12-31"
-    },
-    {
      "merchant": "kauflandfr",
-     "price_eur": 411.17,
-     "date": "2026-12-31"
+     "price_eur": 403.13,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "darty",
+     "price_eur": 415.0,
+     "date": "2027-01-01"
     },
     {
      "merchant": "xtremeinnfr",
      "price_eur": 449.99,
-     "date": "2026-12-31"
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "manomanofr",
+     "price_eur": 450.5,
+     "date": "2027-01-01"
     },
     {
      "merchant": "pccomponentesfr",
      "price_eur": 454.99,
      "date": "2026-12-30"
+    },
+    {
+     "merchant": "pixmaniafr",
+     "price_eur": 459.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 469.01,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "rueducommercefrmarke",
+     "price_eur": 469.25,
+     "date": "2027-01-01"
     }
    ],
    "history": [
@@ -38520,6 +38564,10 @@
     },
     {
      "date": "2026-12-31",
+     "min_price_eur": 349.99
+    },
+    {
+     "date": "2027-01-01",
      "min_price_eur": 349.99
     }
    ]
@@ -41876,6 +41924,86 @@
    ]
   },
   {
+   "id": "jbl-grip",
+   "name": "JBL Grip",
+   "brand": "JBL",
+   "category": "enceinte",
+   "category_label": "Enceintes",
+   "image": "",
+   "image_credit": null,
+   "offer_count": 7,
+   "min_price_eur": 67.99,
+   "max_price_eur": 69.99,
+   "last_date": "2027-01-01",
+   "offers": [
+    {
+     "merchant": "boulanger",
+     "price_eur": 67.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "eleclerchightechfr",
+     "price_eur": 67.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "carrefourfr",
+     "price_eur": 68.99,
+     "date": "2026-12-29"
+    },
+    {
+     "merchant": "fnac",
+     "price_eur": 68.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "xtremeinnfr",
+     "price_eur": 68.99,
+     "date": "2027-01-01"
+    },
+    {
+     "merchant": "culturacom",
+     "price_eur": 69.99,
+     "date": "2026-12-31"
+    },
+    {
+     "merchant": "pccomponentesfr",
+     "price_eur": 69.99,
+     "date": "2026-12-31"
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-26",
+     "min_price_eur": 67.99
+    },
+    {
+     "date": "2026-12-27",
+     "min_price_eur": 67.99
+    },
+    {
+     "date": "2026-12-28",
+     "min_price_eur": 67.99
+    },
+    {
+     "date": "2026-12-29",
+     "min_price_eur": 67.99
+    },
+    {
+     "date": "2026-12-30",
+     "min_price_eur": 67.99
+    },
+    {
+     "date": "2026-12-31",
+     "min_price_eur": 67.99
+    },
+    {
+     "date": "2027-01-01",
+     "min_price_eur": 67.99
+    }
+   ]
+  },
+  {
    "id": "roborock-qrevo-curv",
    "name": "Roborock Qrevo Curv",
    "brand": "Roborock",
@@ -42604,77 +42732,6 @@
     {
      "date": "2026-12-31",
      "min_price_eur": 179.95
-    }
-   ]
-  },
-  {
-   "id": "jbl-grip",
-   "name": "JBL Grip",
-   "brand": "JBL",
-   "category": "enceinte",
-   "category_label": "Enceintes",
-   "image": "",
-   "image_credit": null,
-   "offer_count": 6,
-   "min_price_eur": 67.99,
-   "max_price_eur": 69.99,
-   "last_date": "2026-12-31",
-   "offers": [
-    {
-     "merchant": "boulanger",
-     "price_eur": 67.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "carrefourfr",
-     "price_eur": 68.99,
-     "date": "2026-12-29"
-    },
-    {
-     "merchant": "fnac",
-     "price_eur": 68.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "xtremeinnfr",
-     "price_eur": 68.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "culturacom",
-     "price_eur": 69.99,
-     "date": "2026-12-31"
-    },
-    {
-     "merchant": "pccomponentesfr",
-     "price_eur": 69.99,
-     "date": "2026-12-31"
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-26",
-     "min_price_eur": 67.99
-    },
-    {
-     "date": "2026-12-27",
-     "min_price_eur": 67.99
-    },
-    {
-     "date": "2026-12-28",
-     "min_price_eur": 67.99
-    },
-    {
-     "date": "2026-12-29",
-     "min_price_eur": 67.99
-    },
-    {
-     "date": "2026-12-30",
-     "min_price_eur": 67.99
-    },
-    {
-     "date": "2026-12-31",
-     "min_price_eur": 67.99
     }
    ]
   },
