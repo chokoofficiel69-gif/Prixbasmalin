@@ -495,7 +495,7 @@ ORIGINAL_PICKS = [
     ("awin-gtin-7630055904935", "Jowissa Safira 12 dorée", "La montre automatique suisse"),
     ("awin-gtin-810142852760", "DREO 712S", "Le ventilateur de plafond lumineux"),
     ("awin-awin-85523-brand-name-fiido-fr-fiido-x-velo-electrique-pliant", "Fiido X", "Le vélo électrique qui se plie"),
-    ("awin-gtin-6971927235704", "Imou AOV PT solaire", "La caméra 4G avec panneau solaire"),
+    ("2-4ghz-wi-fi-aov-pt-pro-ultra-low-light-night-vision-5mp-3k-with-solar-panel-none", "Imou AOV PT solaire", "La caméra 4G avec panneau solaire"),
     ("awin-gtin-7630055909169", "Jowissa Facet Brilliant", "La montre suisse au cadran rose"),
     ("awin-gtin-810225959225", "DREO 706S", "Chauffage et ventilateur en une colonne"),
     ("fiido-air-velo-electrique-ultraleger-en-fibre-de-carbon-l-", "Fiido Air carbone", "Le vélo électrique ultraléger"),
