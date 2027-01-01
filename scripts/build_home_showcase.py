@@ -27,11 +27,25 @@ START, END = "<!-- pm-showcase -->", "<!-- /pm-showcase -->"
 ANCHOR = '<main class="wrap" id="main-content" tabindex="-1">'
 e = lambda s: html.escape(str(s), quote=True)
 
-TOP_IDS = ["airpods-4", "manette-switch-pro", "macbook-air-13-m5", "playstation-vr2", "iphone-17", "switch"]
+TOP_IDS = ["airpods-4", "manette-switch-pro", "macbook-air-13-m5", "playstation-vr2", "iphone-17"]
+TOP_COUNT = 6
 COMPARE_ID = "airpods-4"
-# Classement observé dans les consultations humaines des 30 derniers jours.
-# Les deux premiers produits sans photo autorisée sont volontairement écartés.
-POPULAR_FALLBACK_IDS = ["ps5-slim", "playstation-portal", "switch"]
+# Rubrique « s'arrache » : sélections éditoriales qui tournent chaque semaine pour que l'accueil ne se fige pas.
+# Demande du propriétaire (01/01/2027) : ne plus laisser en permanence PS5 Slim, PlayStation Portal et Switch.
+POPULAR_ROTATION = [
+    ["iphone-fold", "ecovacs-deebot-t90-pro-omni", "jbl-xtreme-5", "dualsense-edge", "rowenta-x-force-flex-16-60", "galaxy-s26"],
+    ["galaxy-s26-plus", "joy-con-2", "jbl-clip-5", "switch-2-mario-kart", "ecovacs-deebot-t90-pro-omni", "rowenta-silence-force-ro7457ea"],
+    ["galaxy-s26-ultra", "jbl-go-5", "manette-switch-2-pro", "iphone-fold", "rowenta-x-force-flex-16-60", "dualsense"],
+]
+# iPhone 15 : photos amateur, écartées de l’accueil (consigne du propriétaire du 23/11/2026).
+RESTED_IDS = {"ps5-slim", "playstation-portal", "switch", "iphone-15", "iphone-15-pro", "iphone-15-pro-max"}
+
+
+def popular_ids(ref_date):
+    """Sélection de la semaine, calée sur la date du dernier relevé (résultat reproductible)."""
+    monday = dt.date.fromisoformat(ref_date).toordinal() - 1
+    first = dt.date(2026, 12, 28).toordinal() - 1
+    return POPULAR_ROTATION[((monday // 7) - (first // 7)) % len(POPULAR_ROTATION)]
 # Écarts et « plus bas prix » calculés uniquement sur des relevés récents : un prix vieux de
 # plusieurs semaines ou un produit reconditionné fausserait la comparaison avec le neuf.
 FRESH_DAYS = 3
@@ -255,6 +269,13 @@ CSS = """<style id="pm-showcase-style">
  .pmx-hero-banner .pmx-trust i{flex:none;width:24px;height:24px;border:1px solid #ff8a2b;color:#ffb347;font-size:12px}
 }
 @media(max-width:380px){.pmx-hero-banner{grid-template-columns:minmax(0,1.08fr) minmax(102px,.92fr);gap:0 7px;padding:12px}.pmx-hero-media{height:160px}.pmx-hero-mobile-copy h1{font-size:20px}.pmx-hero-mobile-copy p:last-child{font-size:10px}.pmx-hero-banner .pmx-cta .pmx-btn{padding:7px 6px;font-size:11px}.pmx-hero-banner .pmx-trust{font-size:9px}}
+/* Photos harmonisées : même fond doux et mêmes marges dans toutes les rubriques. */
+.pmx .pmx-card .pmx-ph{background:radial-gradient(circle at 50% 38%,#fff 0,#f4f6fa 52%,#dbe2ec 100%)}
+.pmx .pmx-card .pmx-ph img{padding:7%;background:transparent!important;mix-blend-mode:multiply!important}
+#new-arrivals .new-arrival{background:#121a26!important;border-color:#263142!important;color:#fff!important}
+#new-arrivals .new-arrival h3{color:#fff!important}#new-arrivals .new-arrival p{color:#9aa6b8!important}
+#new-arrivals .new-arrival-media{background:radial-gradient(circle at 50% 38%,#fff 0,#f4f6fa 52%,#dbe2ec 100%)!important}
+#new-arrivals .new-arrival-media img{background:transparent!important;mix-blend-mode:multiply!important}
 </style>"""
 
 
@@ -553,26 +574,28 @@ def original_section():
             f'<div class="pmx-rail pmx-offers">{cards}</div></section>')
 
 
-def popular_section(products):
-    eligible = {}
-    for product in products:
-        image = str(product.get("image") or "")
-        if image.startswith("/assets/produits/") and (ROOT / image.lstrip("/")).is_file():
-            eligible[product["id"]] = product
-    fallback = [eligible[i] for i in POPULAR_FALLBACK_IDS if i in eligible]
-    if not fallback:
+def popular_views(sheets, ref_date):
+    """Produits de la semaine avec photo locale et au moins deux relevés neufs récents."""
+    return [sheets[i] for i in popular_ids(ref_date) if i in sheets
+            and str(sheets[i].get("image") or "").startswith("/assets/produits/")
+            and (ROOT / sheets[i]["image"].lstrip("/")).is_file()]
+
+
+def popular_section(views):
+    if len(views) < 3:
         return ""
-    def card(product):
-        pid = e(product["id"])
-        name = e(product.get("name") or product["id"])
-        image = e(product["image"])
+
+    def card(p):
+        pid, name = e(p["id"]), e(p["name"])
+        best = p["offers"][0]
         return (f'<article class="pmx-card pmx-popular-card" data-product-id="{pid}">'
-                f'<a class="pmx-ph" href="/prix/{pid}.html"><img src="{image}" alt="{name}" loading="lazy" decoding="async"></a>'
-                f'<h3>{name}</h3><small>Très consulté · prix et marchands à comparer</small>'
-                f'<a class="pmx-go" href="/prix/{pid}.html">Voir le produit →</a></article>')
-    markup = "".join(card(product) for product in fallback)
-    return f'''<section class="pmx-sec" aria-labelledby="pmx-popular-t"><div class="pmx-head"><h2 id="pmx-popular-t">👀 Les produits que tout le monde <span>s’arrache</span></h2><small>Sélection fondée sur les consultations des fiches et les clics vers les marchands observés sur les 30 derniers jours. Les ventes ne sont pas attribuées par produit dans les rapports partenaires disponibles.</small></div>
-<div class="pmx-rail pmx-offers">{markup}</div></section>'''
+                f'<a class="pmx-ph" href="/prix/{pid}.html"><img src="{e(p["image"])}" alt="{name}" loading="lazy" decoding="async"></a>'
+                f'<h3>{name}</h3><small>Plus bas prix relevé</small><strong>{seo.euro(best["price_eur"])}</strong>'
+                f'<small>{p["offer_count"]} marchands · le {seo.date_fr(best["date"])}</small>'
+                f'<a class="pmx-go" href="/prix/{pid}.html">Comparer les prix →</a></article>')
+    return (f'<section class="pmx-sec" id="pm-popular" aria-labelledby="pmx-popular-t"><div class="pmx-head"><h2 id="pmx-popular-t">👀 Les produits que tout le monde <span>s’arrache</span></h2>'
+            f'<a href="/prix/">Tous les produits →</a><small>Notre sélection de la semaine, avec le plus bas prix relevé</small></div>'
+            f'<div class="pmx-rail pmx-offers">{"".join(card(p) for p in views)}</div></section>')
 
 
 def gta_feature_section():
@@ -605,10 +628,15 @@ def build_block():
         if v:
             sheets[p["id"]] = v
     top = [sheets[i] for i in TOP_IDS if i in sheets]
-    for v in sorted(sheets.values(), key=lambda v: (-v["offer_count"], v["id"])):
-        if len(top) >= len(TOP_IDS):
-            break
-        if v not in top:
+    popular = popular_views(sheets, ref_date)
+    # Compléter avec un produit par catégorie, sans répéter la sélection de la semaine.
+    shown = {p["id"] for p in popular} | RESTED_IDS
+    for one_per_category in (True, False):
+        for v in sorted(sheets.values(), key=lambda v: (-v["offer_count"], v["id"])):
+            if len(top) >= TOP_COUNT:
+                break
+            if v in top or v["id"] in shown or (one_per_category and v.get("category") in {t.get("category") for t in top}):
+                continue
             top.append(v)
     compare = sheets.get(COMPARE_ID) or top[0]
     cats = "".join(
@@ -629,7 +657,7 @@ def build_block():
 {original_section()}
 {promo_codes_section()}
 {gta_feature_section()}
-{popular_section(all_sheets)}
+{popular_section(popular)}
 <section class="pmx-sec" aria-labelledby="pmx-top-t"><div class="pmx-head"><h2 id="pmx-top-t">🔥 Top offres <span>relevées</span></h2><a href="/prix/">Tous les produits →</a><small>Les produits les plus recherchés, avec le plus bas prix relevé et les marchands les moins chers (dernier relevé : {seo.date_fr(latest)})</small></div>
 <div class="pmx-rail pmx-offers">{"".join(offer_card(p) for p in top)}</div></section>
 <section class="pmx-sec" aria-labelledby="pmx-noel-t"><div class="pmx-head"><h2 id="pmx-noel-t">🏷️ Guides soldes <span>et achats</span></h2><a href="/guides.html">Tous les guides →</a><small>Soldes d’hiver du 6 janvier au 9 février 2027 : préparez vos achats</small></div>
