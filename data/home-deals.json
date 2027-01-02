@@ -3,7 +3,7 @@
  "awin_fetched_at": "2027-01-02T11:48:38.422Z",
  "sheets_period": {
   "from": "2026-10-09",
-  "to": "2027-01-01"
+  "to": "2027-01-02"
  },
  "price_policy": "Les prix listés des flux marchands sont affichés avec la date du flux et « à confirmer » pendant 7 jours (hors marchands HT). Seuls les prix vérifiés exigent une date marchande de moins de 48 h et une TVA TTC explicitement confirmée. Les données PrixTracker sont historiques, jamais des offres en direct.",
  "top": [
@@ -15,7 +15,7 @@
    "category_label": "Écouteurs & casques",
    "image": "https://www.apple.com/newsroom/images/2026/09/get-ready-to-experience-iphone-18-pro-the-new-apple-watch-lineup-and-airpods-5/article/Apple-AirPods-5_inline.jpg.large.jpg",
    "image_credit": null,
-   "min_price_eur": 135.0,
+   "min_price_eur": 132.99,
    "max_price_eur": 169.0,
    "offer_count": 22,
    "last_date": "2027-01-01",
@@ -37,7 +37,7 @@
    "min_price_eur": 1085.59,
    "max_price_eur": 1559.0,
    "offer_count": 22,
-   "last_date": "2027-01-01",
+   "last_date": "2027-01-02",
    "price_kind": "historical"
   },
   {
@@ -73,9 +73,9 @@
     "match": "verifie_visuellement"
    },
    "min_price_eur": 599.0,
-   "max_price_eur": 1100.98,
+   "max_price_eur": 1071.85,
    "offer_count": 20,
-   "last_date": "2027-01-01",
+   "last_date": "2027-01-02",
    "price_kind": "historical"
   },
   {
@@ -89,7 +89,7 @@
    "min_price_eur": 1316.0,
    "max_price_eur": 1479.0,
    "offer_count": 15,
-   "last_date": "2027-01-01",
+   "last_date": "2027-01-02",
    "price_kind": "historical"
   },
   {
@@ -108,7 +108,7 @@
    "min_price_eur": 2329.0,
    "max_price_eur": 2820.96,
    "offer_count": 10,
-   "last_date": "2027-01-01",
+   "last_date": "2027-01-02",
    "price_kind": "historical"
   },
   {
@@ -127,7 +127,7 @@
    "min_price_eur": 789.0,
    "max_price_eur": 1735.83,
    "offer_count": 8,
-   "last_date": "2027-01-01",
+   "last_date": "2027-01-02",
    "price_kind": "historical"
   }
  ],
@@ -1240,7 +1240,7 @@
  "rotation": {
   "interval_hours": 48,
   "last_rotated_at": "2027-01-02T11:48:41.026915Z",
-  "status": "rotated",
+  "status": "waiting_48h",
   "selected_count": 48
  },
  "rotation_history": [
